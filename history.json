@@ -1,9 +1,5 @@
 [
   {
-    "topic": "O perigo de aceitar qualquer conexão no LinkedIn",
-    "funnel": "topo"
-  },
-  {
     "topic": "Bastidores da consultoria: como funciona o diagnóstico de LinkedIn",
     "funnel": "meio"
   },
@@ -1661,5 +1657,22 @@
     "angle": "constância nos estudos",
     "reel_formato": "pare",
     "cover": "Pare de estudar só quando sobra tempo"
+  },
+  {
+    "topic": "Mitos engraçados sobre reuniões que podiam ser mensagens",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 1,
+    "format": "mitos_trabalho",
+    "hook": "observação engraçada do dia a dia no trabalho",
+    "cta": "convidar a marcar ou mandar para um colega que se identifica",
+    "keyword": "QUERO",
+    "cover": "A famosa reunião que podia ser só uma mensagem",
+    "opener": "Entrar em uma reunião marcada como alinhamento rápido e descobrir que ela vai durar uma hora inteira é um teste de paciê",
+    "story_format": "checklist",
+    "story_mode": "paralela",
+    "story_title": "Checklist de sobrevivência para o fim de semana:",
+    "pillar": "leve_mundo",
+    "angle": "reunião que podia ser mensagem"
   }
 ]

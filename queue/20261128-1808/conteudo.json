@@ -1,0 +1,48 @@
+{
+  "topic": "Mitos engraçados sobre reuniões que podiam ser mensagens",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "A famosa reunião que podia ser só uma mensagem",
+      "body": "Todo mundo já entrou em uma chamada só para ouvir alguém dizer que não tinha novidades."
+    },
+    {
+      "kind": "versus",
+      "title": "O grande malentendido das 10h",
+      "left": "Uma conversa rápida de cinco minutos antes do almoço",
+      "left_label": "O MITO",
+      "right": "Quarenta e cinco minutos de debate sobre a cor do logotipo",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "O mito da pauta clara",
+      "left": "O convite dizia apenas alinhamento rápido de rotina",
+      "left_label": "O MITO",
+      "right": "Três apresentações em PowerPoint e nenhuma conclusão",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "A ilusão do horário comercial",
+      "left": "Vamos resolver isso rapidinho em uma call coletiva",
+      "left_label": "O MITO",
+      "right": "Ninguém lembra mais quem marcou a reunião nem o motivo",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "quote",
+      "title": "Tem dias que o melhor relatório da semana é fechar o navegador e fingir que o computador nem liga.",
+      "body": "Pelo menos até a segunda-feira decidir aparecer de novo."
+    },
+    {
+      "kind": "cta",
+      "title": "Quem precisa ver isso?",
+      "body": "Manda este post para aquele colega que passa o dia inteiro preso em reuniões vazias.",
+      "show_link": false
+    }
+  ]
+}
