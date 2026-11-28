@@ -575,6 +575,42 @@
      "total": 36
     }
    }
+  },
+  "2026-11-28": {
+   "28": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 62,
+      "NON_FOLLOWER": 292
+     },
+     "total": 356
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 174,
+      "REEL": 241,
+      "STORY": 151
+     },
+     "total": 356
+    }
+   },
+   "7": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 23,
+      "NON_FOLLOWER": 5
+     },
+     "total": 28
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 14,
+      "REEL": 14,
+      "STORY": 13
+     },
+     "total": 28
+    }
+   }
   }
  },
  "midias": {
@@ -3232,6 +3268,21 @@
       "total_interactions": 1,
       "views": 22
      }
+    },
+    {
+     "em": "2026-11-28T15:45:03+0000",
+     "idade": 7.86,
+     "metricas": {
+      "comments": 0,
+      "ig_reels_avg_watch_time": 1789,
+      "likes": 1,
+      "reach": 15,
+      "reels_skip_rate": 92.9,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 22
+     }
     }
    ],
    "media_id": "18103873418653117",
@@ -3317,6 +3368,19 @@
       "total_interactions": 1,
       "views": 29
      }
+    },
+    {
+     "em": "2026-11-28T15:45:03+0000",
+     "idade": 7.06,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 29
+     }
     }
    ],
    "media_id": "17980585347140470",
@@ -3389,6 +3453,19 @@
       "total_interactions": 1,
       "views": 26
      }
+    },
+    {
+     "em": "2026-11-28T15:45:03+0000",
+     "idade": 6.78,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 26
+     }
     }
    ],
    "media_id": "18121592309084335",
@@ -3448,6 +3525,19 @@
       "total_interactions": 2,
       "views": 49
      }
+    },
+    {
+     "em": "2026-11-28T15:45:03+0000",
+     "idade": 5.79,
+     "metricas": {
+      "comments": 0,
+      "likes": 2,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 49
+     }
     }
    ],
    "media_id": "18227310613351328",
@@ -3468,7 +3558,21 @@
     "topic": "Sinais de que seu título e Sobre do LinkedIn estão confusos para quem lê",
     "variant": 0
    },
-   "coletas": [],
+   "coletas": [
+    {
+     "em": "2026-11-28T15:45:03+0000",
+     "idade": 2.84,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 28
+     }
+    }
+   ],
    "media_id": "17943945390391659",
    "permalink": "https://www.instagram.com/p/DgLTUdJFJTJ/",
    "post_id": "20261124-2059",
