@@ -1,0 +1,48 @@
+{
+  "topic": "Reencontrar alguém",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "A única máquina do tempo que a gente tem é reencontrar aquele amigo que não via há anos",
+      "body": "Parece que o relógio resolveu fazer uma pausa só para vocês dois."
+    },
+    {
+      "kind": "versus",
+      "title": "A diferença de ritmo",
+      "left": "O sofá parece imenso, a TV não tem nada e o silêncio da sala faz o relógio andar em câmera lenta.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "A bateria do celular apita, o alarme toca sem dó e a gente já tenta lembrar onde deixou o sapato.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "versus",
+      "title": "O papo na mesa de bar",
+      "left": "A última mensagem foi em dois mil e dezenove e o assunto começa exatamente de onde parou.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "A caixa de entrada já tem trinta e sete mensagens e o café ainda está frio na xícara.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "versus",
+      "title": "A sensação ao deitar",
+      "left": "A cabeça repassa as risadas, as histórias antigas e aquela velha mania que continuou igual.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "O pensamento já corre para a reunião das nove e para os prazos da semana.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "content",
+      "title": "Um respiro na rotina",
+      "body": "Tem encontros que são como um abraço na nossa própria história, mostrando que algumas amizades simplesmente não mudam."
+    },
+    {
+      "kind": "cta",
+      "title": "Guarde este momento para ler na segunda",
+      "body": "Salve este post para lembrar que a semana tem pausas boas. Quem você vai reencontrar logo?",
+      "show_link": false
+    }
+  ]
+}
