@@ -611,6 +611,42 @@
      "total": 28
     }
    }
+  },
+  "2026-11-29": {
+   "28": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 62,
+      "NON_FOLLOWER": 292
+     },
+     "total": 356
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 174,
+      "REEL": 241,
+      "STORY": 151
+     },
+     "total": 356
+    }
+   },
+   "7": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 20,
+      "NON_FOLLOWER": 3
+     },
+     "total": 23
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 13,
+      "REEL": 11,
+      "STORY": 7
+     },
+     "total": 23
+    }
+   }
   }
  },
  "midias": {
@@ -3283,6 +3319,21 @@
       "total_interactions": 1,
       "views": 22
      }
+    },
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 8.86,
+     "metricas": {
+      "comments": 0,
+      "ig_reels_avg_watch_time": 1789,
+      "likes": 1,
+      "reach": 15,
+      "reels_skip_rate": 92.9,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 22
+     }
     }
    ],
    "media_id": "18103873418653117",
@@ -3381,6 +3432,19 @@
       "total_interactions": 1,
       "views": 29
      }
+    },
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 8.06,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 29
+     }
     }
    ],
    "media_id": "17980585347140470",
@@ -3466,6 +3530,19 @@
       "total_interactions": 1,
       "views": 26
      }
+    },
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 7.78,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 26
+     }
     }
    ],
    "media_id": "18121592309084335",
@@ -3538,6 +3615,19 @@
       "total_interactions": 2,
       "views": 49
      }
+    },
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 6.79,
+     "metricas": {
+      "comments": 0,
+      "likes": 2,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2,
+      "views": 49
+     }
     }
    ],
    "media_id": "18227310613351328",
@@ -3571,6 +3661,19 @@
       "total_interactions": 1,
       "views": 28
      }
+    },
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 3.84,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 28
+     }
     }
    ],
    "media_id": "17943945390391659",
@@ -3591,7 +3694,21 @@
     "topic": "topo",
     "variant": 2
    },
-   "coletas": [],
+   "coletas": [
+    {
+     "em": "2026-11-29T15:46:22+0000",
+     "idade": 2.84,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 16
+     }
+    }
+   ],
    "media_id": "17923238754465746",
    "permalink": "https://www.instagram.com/p/DgN3NLGDxI6/",
    "post_id": "20261126-1629",
