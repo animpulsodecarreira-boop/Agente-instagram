@@ -1,9 +1,5 @@
 [
   {
-    "topic": "Bastidores da consultoria: como funciona o diagnóstico de LinkedIn",
-    "funnel": "meio"
-  },
-  {
     "topic": "O que muda na prática quando ajustamos o seu LinkedIn",
     "funnel": "meio",
     "theme": "escuro"
@@ -1674,5 +1670,22 @@
     "story_title": "Checklist de sobrevivência para o fim de semana:",
     "pillar": "leve_mundo",
     "angle": "reunião que podia ser mensagem"
+  },
+  {
+    "topic": "Coisas que ninguém avisa na primeira semana de um trabalho novo",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 2,
+    "format": "primeira_semana",
+    "hook": "exagero de brincadeira (deixe claro que é brincadeira)",
+    "cta": "perguntar o que a pessoa vai fazer no fim de semana",
+    "keyword": "PERFIL",
+    "cover": "Aviso oficial: morrer de rir na primeira semana de emprego novo é quase um esporte olímpico",
+    "opener": "A sensação de sobreviver aos primeiros dias em um lugar novo deveria garantir férias remuneradas na semana seguinte. De ",
+    "story_format": "nota",
+    "story_mode": "acompanha",
+    "story_title": "Lista de sexta",
+    "pillar": "leve_carreira",
+    "angle": "comemorar pequenas vitórias"
   }
 ]

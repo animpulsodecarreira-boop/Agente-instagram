@@ -1,0 +1,39 @@
+{
+  "topic": "Coisas que ninguém avisa na primeira semana de um trabalho novo",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Aviso oficial: morrer de rir na primeira semana de emprego novo é quase um esporte olímpico",
+      "body": "Deixe claro que você entendeu tudo errado nas primeiras horas."
+    },
+    {
+      "kind": "content",
+      "title": "A senha do Wi-Fi corporativo",
+      "body": "Ninguém te avisa que adivinhar a senha secreta vai exigir mais esforço do que a entrevista técnica inteira."
+    },
+    {
+      "kind": "content",
+      "title": "O crachá que não abre a porta",
+      "body": "Você vai passar os primeiros três dias fingindo que é muito popular porque precisa esperar alguém abrir a catraca para você."
+    },
+    {
+      "kind": "content",
+      "title": "A gaveta de canetas misteriosas",
+      "body": "Sempre tem uma gaveta herdada de quem passou por ali antes que parece um museu arqueológico de clipes e adesivos."
+    },
+    {
+      "kind": "content",
+      "title": "A famosa xícara sem dono",
+      "body": "Você escolhe uma caneca no armário da copa e passa a defender o território com unhas e dentes pelo resto do ano."
+    },
+    {
+      "kind": "cta",
+      "title": "O que você vai fazer no fim de semana?",
+      "body": "Me conta aqui embaixo se o plano é descansar muito ou fingir que vai arrumar a casa.",
+      "show_link": false
+    }
+  ]
+}
