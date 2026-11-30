@@ -18,10 +18,13 @@ Configuração (variáveis do repositório, em Settings > Secrets and variables 
 Os modelos de voz do Gemini ainda estão em prévia e mudam de nome: por isso o robô lista os modelos da sua conta em vez de fixar um nome.
 """
 import argparse
+import array
 import base64
+import math
 import os
 import re
 import subprocess
+import sys
 import time
 import wave
 from pathlib import Path
@@ -166,6 +169,62 @@ def _niveis(arquivo):
     return (float(m.group(1)), float(x.group(1))) if m and x else (-91.0, -91.0)
 
 
+def _tira_ruido_final(caminho):
+    """Corta um estouro de ruído isolado no FIM do clipe: um trecho curto (até 250 ms), mais baixo que a fala (5 dB ou mais abaixo do pico),
+    separado do resto por pelo menos 150 ms de quase silêncio. Esse trecho soava como \"TV de tubo trocando de canal\" entre as falas do Reel.
+    Devolve quantos milissegundos cortou (0 se não havia nada)."""
+    try:
+        with wave.open(str(caminho), "rb") as w:
+            taxa, nch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
+            bruto = w.readframes(w.getnframes())
+        if nch != 1 or sw != 2:
+            return 0
+        a = array.array("h")
+        a.frombytes(bruto)
+        if sys.byteorder == "big":
+            a.byteswap()
+        fr = max(1, int(taxa * 0.01))
+        nf = len(a) // fr
+        if nf < 40:
+            return 0
+        db = []
+        for i in range(nf):
+            blk = a[i * fr:(i + 1) * fr]
+            db.append(10 * math.log10(sum(x * x for x in blk) / fr + 1.0))
+        pico = max(db)
+        ativo = [d > pico - 30 for d in db]
+        runs, i = [], 0                      # trechos com som, juntando os separados por menos de 150 ms
+        while i < nf:
+            if ativo[i]:
+                j = i
+                while j < nf and ativo[j]:
+                    j += 1
+                if runs and i - runs[-1][1] < 15:
+                    runs[-1][1] = j
+                else:
+                    runs.append([i, j])
+                i = j
+            else:
+                i += 1
+        if len(runs) < 2:
+            return 0
+        ini, fim = runs[-1]
+        if (fim - ini) > 25 or max(db[ini:fim]) > pico - 5:
+            return 0
+        corte = runs[-2][1] + 5              # guarda 50 ms depois da fala
+        novo = a[:corte * fr]
+        if sys.byteorder == "big":
+            novo.byteswap()
+        with wave.open(str(caminho), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(taxa)
+            w.writeframes(novo.tobytes())
+        return int(round((len(a) - corte * fr) * 1000 / taxa))
+    except (OSError, EOFError, wave.Error, ValueError):
+        return 0
+
+
 def _forca_desser():
     try:
         return min(1.0, max(0.0, float(os.getenv("TTS_DESSER", "") or 0.6)))
@@ -191,6 +250,9 @@ def _limpa(entrada, saida, grave=1.0, tempo=1.0):
     corte = f"silenceremove=start_periods=1:start_threshold={th:.0f}dB:start_silence=0.05"
     p1t = saida.with_suffix(".p1t.wav")
     _ffmpeg(["-i", str(p1), "-af", ",".join([corte, "areverse", corte, "areverse"]), "-ar", "24000", "-ac", "1", str(p1t)])
+    cortado = _tira_ruido_final(p1t)
+    if cortado:
+        print(f"[voz] cortei {cortado} ms de ruído no fim do clipe", flush=True)
     # 2) tira o chiado dos "s"
     f = _forca_desser()
     fonte = p1t
