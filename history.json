@@ -1,10 +1,5 @@
 [
   {
-    "topic": "O erro de escrever o Sobre do LinkedIn em terceira pessoa",
-    "funnel": "topo",
-    "theme": "escuro"
-  },
-  {
     "topic": "Como eu organizo a sua história profissional no LinkedIn para gerar clareza",
     "funnel": "meio",
     "theme": "claro"
@@ -1728,5 +1723,15 @@
     "angle": null,
     "reel_formato": "pare",
     "cover": "Pare de começar o dia sem uma lista"
+  },
+  {
+    "topic": "Como aplicar o que aprendeu em um curso na prática do trabalho",
+    "funnel": "topo",
+    "theme": "geometrico",
+    "variant": 2,
+    "pillar": "aprendizado",
+    "angle": "mostrar o que aprendeu",
+    "reel_formato": "resposta_rapida",
+    "cover": "Fez curso novo e não sabe como aplicar?"
   }
 ]

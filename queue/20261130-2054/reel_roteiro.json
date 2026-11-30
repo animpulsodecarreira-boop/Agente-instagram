@@ -1,0 +1,30 @@
+{
+ "formato": "resposta_rapida",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Fez curso novo e não sabe como aplicar?",
+  "destaque": "aplicar",
+  "cenas": [
+   {
+    "rotulo": "RESPOSTA CURTA",
+    "texto": "Escolha apenas um conceito por semana",
+    "antes": "",
+    "apoio": "Tentar mudar tudo de uma vez trava a rotina."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Teoria sem uso vira anotação esquecida",
+    "antes": "",
+    "apoio": "O aprendizado fixa quando vira rotina diária."
+   },
+   {
+    "rotulo": "DICA",
+    "texto": "Teste a ideia nova no próximo projeto",
+    "antes": "",
+    "apoio": "Observe o resultado e ajuste o que for preciso."
+   }
+  ],
+  "chamada": "Comenta QUERO e eu te mando"
+ }
+}
