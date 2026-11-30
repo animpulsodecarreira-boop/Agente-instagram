@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de começar o dia sem uma lista",
+  "destaque": "lista",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Anote apenas três tarefas centrais",
+    "apoio": "Escolha o que realmente importa para hoje."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Excesso de abas gera confusão mental",
+    "apoio": "Focar em menos coisas acelera a entrega."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Abra um papel e defina o trio",
+    "apoio": "Faça isso antes de abrir o e-mail."
+   }
+  ],
+  "chamada": "Comenta TITULO e eu te mando"
+ }
+}

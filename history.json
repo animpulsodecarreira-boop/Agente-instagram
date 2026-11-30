@@ -1,10 +1,5 @@
 [
   {
-    "topic": "O erro de tentar parecer bom em tudo no perfil do LinkedIn",
-    "funnel": "topo",
-    "theme": "geometrico"
-  },
-  {
     "topic": "O erro de escrever o Sobre do LinkedIn em terceira pessoa",
     "funnel": "topo",
     "theme": "escuro"
@@ -1723,5 +1718,15 @@
     "story_title": "Título do LinkedIn",
     "pillar": "linkedin",
     "angle": null
+  },
+  {
+    "topic": "Como organizar as tarefas do dia no trabalho",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 1,
+    "pillar": "produtividade",
+    "angle": null,
+    "reel_formato": "pare",
+    "cover": "Pare de começar o dia sem uma lista"
   }
 ]
