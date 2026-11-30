@@ -1,10 +1,5 @@
 [
   {
-    "topic": "O que eu vejo no seu perfil que você não consegue enxergar sozinho",
-    "funnel": "meio",
-    "theme": "azul"
-  },
-  {
     "topic": "O erro de tentar parecer bom em tudo no perfil do LinkedIn",
     "funnel": "topo",
     "theme": "geometrico"
@@ -1711,5 +1706,22 @@
     "story_title": "Fechar todas as abas do navegador na sexta-feira deveria valer como folga extra",
     "pillar": "leve_rotina",
     "angle": "abas abertas"
+  },
+  {
+    "topic": "Educativo",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 0,
+    "format": "checklist",
+    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
+    "cta": "convidar a salvar para consultar na hora de aplicar a dica",
+    "keyword": "AJUDA",
+    "cover": "Antes de achar que o seu perfil é invisível",
+    "opener": "Abriu a sua página no LinkedIn, olhou para o título e pensou se aquilo realmente faz sentido para quem contrata? Acontec",
+    "story_format": "riscar",
+    "story_mode": "paralela",
+    "story_title": "Título do LinkedIn",
+    "pillar": "linkedin",
+    "angle": null
   }
 ]

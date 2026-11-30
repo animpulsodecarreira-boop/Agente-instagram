@@ -1,0 +1,48 @@
+{
+  "topic": "Educativo",
+  "funnel": "topo",
+  "theme": "claro",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Antes de achar que o seu perfil é invisível",
+      "body": "Faça este teste rápido para ver o que está faltando no seu LinkedIn."
+    },
+    {
+      "kind": "check",
+      "title": "Checklist do perfil no ar",
+      "items": [
+        "O título diz exatamente qual é a sua área hoje",
+        "A seção Sobre conta sua trajetória sem rodeios",
+        "As experiências mostram o que você resolveu",
+        "As palavras-chave da sua função aparecem no texto"
+      ],
+      "note": "Marcou menos de três? Vamos resolver isso agora."
+    },
+    {
+      "kind": "content",
+      "title": "O título que confunde quem lê",
+      "body": "Colocar apenas frases vagas ou provisórias não ajuda quem busca profissionais como você.",
+      "highlight": "Quem chega precisa entender sua especialidade em segundos."
+    },
+    {
+      "kind": "content",
+      "title": "Um resumo que parece resumo escolar",
+      "body": "Listar adjetivos genéricos no Sobre não diz nada sobre a sua capacidade real de entrega.",
+      "highlight": "Substitua elogios vazios por exemplos do que você faz de melhor."
+    },
+    {
+      "kind": "content",
+      "title": "Experiências descritas como lista de tarefas",
+      "body": "Ninguém quer ler a descrição burocrática do cargo que você copiou do manual de procedimentos.",
+      "highlight": "Mostre os problemas que você destravou no dia a dia."
+    },
+    {
+      "kind": "cta",
+      "title": "Guarde para checar depois",
+      "body": "Toque no ícone de salvar para consultar este passo a passo na hora de atualizar o seu perfil.",
+      "show_link": false
+    }
+  ]
+}
