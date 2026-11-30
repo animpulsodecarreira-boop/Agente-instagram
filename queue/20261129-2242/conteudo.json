@@ -1,0 +1,39 @@
+{
+  "topic": "Abas abertas no navegador e pequenos hábitos de descanso no fim de semana",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Ninguém fala, mas fechar as trinta abas do navegador na sexta é um ritual sagrado",
+      "body": "Uma confissão sobre a nossa relação de amor e ódio com o navegador."
+    },
+    {
+      "kind": "list",
+      "title": "Quatro passos para recuperar a paz mental do seu computador e da sua mente",
+      "items": [
+        "Salvar tudo o que importa em favoritos",
+        "Fechar de uma vez sem olhar para trás",
+        "Deixar o computador descansar",
+        "Trocar a tela por um café sem pressa"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "A ilusão de que vamos ler todas aquelas páginas depois",
+      "body": "Tem aba ali desde terça-feira passada esperando o momento ideal. Spoiler: esse momento não vai chegar hoje."
+    },
+    {
+      "kind": "content",
+      "title": "O alívio imediato de ver a barra limpa",
+      "body": "Deixar a tela limpa no fim de semana é como abrir a janela de casa depois de um dia inteiro com tudo fechado. O ar circula e a cabeça descansa."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual palavra resume a sua semana até agora?",
+      "body": "Deixe nos comentários como foi o ritmo por aí.",
+      "show_link": false
+    }
+  ]
+}

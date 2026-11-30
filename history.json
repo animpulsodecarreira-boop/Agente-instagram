@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Como funciona a consultoria da AN Impulso de Carreira e a oferta de diagnóstico gratuito",
-    "funnel": "fundo",
-    "theme": "claro"
-  },
-  {
     "topic": "O que eu vejo no seu perfil que você não consegue enxergar sozinho",
     "funnel": "meio",
     "theme": "azul"
@@ -1699,5 +1694,22 @@
     "story_title": "Qual foi a última vez que você reencontrou alguém e parecia que o tempo não tinha passado?",
     "pillar": "leve_fora",
     "angle": "reencontrar alguém"
+  },
+  {
+    "topic": "Abas abertas no navegador e pequenos hábitos de descanso no fim de semana",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 1,
+    "format": "descanso",
+    "hook": "confissão leve ('ninguém fala, mas...')",
+    "cta": "pedir uma palavra que resuma a semana da pessoa",
+    "keyword": "CHECK",
+    "cover": "Ninguém fala, mas fechar as trinta abas do navegador na sexta é um ritual sagrado",
+    "opener": "A quantidade de abas abertas no seu navegador neste momento diz muito sobre a sua semana. Tem artigo técnico, site de re",
+    "story_format": "digitar",
+    "story_mode": "acompanha",
+    "story_title": "Fechar todas as abas do navegador na sexta-feira deveria valer como folga extra",
+    "pillar": "leve_rotina",
+    "angle": "abas abertas"
   }
 ]
