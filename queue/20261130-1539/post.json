@@ -1,6 +1,6 @@
 {
   "id": "20261130-1539",
-  "status": "pending",
+  "status": "published",
   "funnel": "topo",
   "theme": "claro",
   "variant": 0,
@@ -12,5 +12,7 @@
   "story_mode": "paralela",
   "pillar": "linkedin",
   "angle": null,
-  "media_base": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261130-1539"
+  "media_base": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261130-1539",
+  "media_id": "17954888991057765",
+  "stories_published": 1
 }
