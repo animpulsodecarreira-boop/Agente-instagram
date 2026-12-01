@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Como o excesso de informação pode prejudicar o perfil profissional e o papel da consultoria",
-    "funnel": "fundo",
-    "theme": "geometrico",
-    "variant": 1,
-    "format": "caso_hipotetico",
-    "hook": "afirmação contraintuitiva que quebra uma crença comum",
-    "cta": "convidar a comentar {kw} para receber o diagnóstico",
-    "keyword": "PERFIL",
-    "cover": "Imagine: ter muita experiência pode afastar oportunidades",
-    "opener": "Colocar cada detalhe da sua trajetória no perfil costuma gerar mais confusão do que credibilidade."
-  },
-  {
     "topic": "Apresentação da oferta de posicionamento profissional e diagnóstico",
     "funnel": "fundo",
     "theme": "escuro",
@@ -1736,5 +1724,22 @@
     "angle": "como falar de uma saída ou lacuna",
     "reel_formato": "mito",
     "cover": "Explicar lacuna no currículo é o maior mito"
+  },
+  {
+    "topic": "Reorganizar a rotina de busca de emprego dividindo o dia em blocos claros para evitar o esgotamento na recolocação",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 2,
+    "format": "antes_depois",
+    "hook": "observação do dia a dia de quem procura emprego",
+    "cta": "fazer uma pergunta que a pessoa responde nos comentários (ex.: qual é a sua maior dúvida sobre o tema?)",
+    "keyword": "QUERO",
+    "cover": "Passar o dia inteiro buscando emprego cansa mais do que trabalhar",
+    "opener": "Passar oito horas seguidas olhando para portais de vagas parece dedicação. Na prática, costuma ser só uma forma rápida d",
+    "story_format": "pergunta",
+    "story_mode": "acompanha",
+    "story_title": "Qual é a parte mais cansativa da sua rotina de busca por emprego?",
+    "pillar": "transicao",
+    "angle": "reorganizar a rotina de busca"
   }
 ]

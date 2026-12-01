@@ -1,0 +1,39 @@
+{
+  "topic": "Reorganizar a rotina de busca de emprego dividindo o dia em blocos claros para evitar o esgotamento na recolocação",
+  "funnel": "topo",
+  "theme": "azul",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Passar o dia inteiro buscando emprego cansa mais do que trabalhar",
+      "body": "Abrir dez abas de vagas, atualizar o currículo de novo e fechar o notebook exausto sem ver resultado."
+    },
+    {
+      "kind": "versus",
+      "title": "Como era vs Como fica o seu dia",
+      "left": "Acordar sem plano, enviar currículo para tudo o que aparece e terminar a noite esgotado",
+      "left_label": "O DIA TODO",
+      "right": "Separar duas horas produtivas para a busca e o resto do dia para cuidar da mente",
+      "right_label": "EM BLOCOS"
+    },
+    {
+      "kind": "content",
+      "title": "Busca longa não é maratona sem pausas",
+      "body": "Ficar o dia inteiro focado em vagas gera ansiedade e faz você perder o critério. O cérebro precisa de pausas para manter o foco na sua trajetória.",
+      "highlight": "Defina um horário para começar e, o mais importante, para fechar a aba de vagas."
+    },
+    {
+      "kind": "content",
+      "title": "O papel do posicionamento nessa rotina",
+      "body": "Quando você organiza a rotina, sobra energia para ajustar o seu perfil profissional com calma. É isso que dá clareza para quem lê sua trajetória no LinkedIn.",
+      "highlight": "Menos volume cego, mais intenção em cada envio."
+    },
+    {
+      "kind": "cta",
+      "title": "Como você tem organizado os seus dias de busca?",
+      "body": "Conta aqui nos comentários como está sendo a sua rotina atual de recolocação.",
+      "show_link": false
+    }
+  ]
+}
