@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Oferta de Diagnóstico Gratuito do LinkedIn",
-    "funnel": "fundo",
-    "theme": "azul",
-    "variant": 0,
-    "format": "comparativo",
-    "hook": "pergunta direta que gera identificação",
-    "cta": "apontar o link na bio para o diagnóstico",
-    "keyword": "QUERO",
-    "cover": "Você sente que seu LinkedIn atrai as oportunidades certas?",
-    "opener": "Muitos profissionais capricham na experiência, mas esquecem que a vitrine precisa ser simples de entender. Se o seu perf"
-  },
-  {
     "topic": "Como o excesso de informação pode prejudicar o perfil profissional e o papel da consultoria",
     "funnel": "fundo",
     "theme": "geometrico",
@@ -1738,5 +1726,15 @@
     "angle": "networking sem constrangimento",
     "reel_formato": "lista",
     "cover": "3 erros ao falar com antigos colegas"
+  },
+  {
+    "topic": "Como explicar lacuna no currículo na entrevista",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 1,
+    "pillar": "entrevista",
+    "angle": "como falar de uma saída ou lacuna",
+    "reel_formato": "mito",
+    "cover": "Explicar lacuna no currículo é o maior mito"
   }
 ]
