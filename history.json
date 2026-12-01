@@ -1,17 +1,5 @@
 [
   {
-    "topic": "3 mitos sobre o LinkedIn que você precisa deixar para trás",
-    "funnel": "topo",
-    "theme": "claro",
-    "variant": 0,
-    "format": "mito_verdade",
-    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
-    "cta": "convidar a comentar a palavra-chave {kw}",
-    "keyword": "CHECK",
-    "cover": "Pare de acreditar nestes 3 mitos sobre o LinkedIn",
-    "opener": "Circulam dezenas de manuais não oficiais sobre o que supostamente funciona ou não no LinkedIn. O problema é que a maiori"
-  },
-  {
     "topic": "Bastidores e método da consultoria de LinkedIn mostrando um antes e depois prático",
     "funnel": "meio",
     "theme": "azul",
@@ -1739,5 +1727,15 @@
     "angle": "conquistas sem inventar números",
     "reel_formato": "erro",
     "cover": "O erro nº 1 no currículo"
+  },
+  {
+    "topic": "Metas pequenas para organizar o trabalho diario",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 1,
+    "pillar": "produtividade",
+    "angle": "metas pequenas",
+    "reel_formato": "antes_depois",
+    "cover": "Metas pequenas: veja a diferença"
   }
 ]
