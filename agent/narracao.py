@@ -207,10 +207,10 @@ def _analisa(caminho):
 
 
 def _tira_ruido_final(caminho):
-    """Remove estouros de ruído isolados no clipe (soavam como \"TV de tubo trocando de canal\" entre as falas do Reel): um trecho curto
-    (até 250 ms), pelo menos 5 dB abaixo do pico da fala e separado do resto por 150 ms ou mais de quase silêncio.
-    No começo ou no fim do clipe o trecho é cortado; no meio, vira silêncio (a duração do clipe não muda).
-    Também imprime no log um mapa dos trechos com som de cada clipe (\"[voz-diag]\"), para diagnosticar. Devolve os ms removidos."""
+    """Remove o estouro de ruído que o Gemini TTS deixa no FIM de cada clipe: um trecho de uns 160 ms, o mais ALTO do clipe, separado da fala
+    por 150 ms ou mais de quase silêncio (soava como \"TV de tubo trocando de canal\" entre as falas do Reel). Corta esse trecho final
+    (de 100 a 220 ms) e a pausa antes dele, guardando 50 ms depois da fala.
+    Imprime no log um mapa dos trechos com som de cada clipe (\"[voz-diag]\"). Devolve os ms cortados (0 se não havia nada)."""
     r = _analisa(caminho)
     if not r:
         return 0
@@ -219,24 +219,13 @@ def _tira_ruido_final(caminho):
     print(f"[voz-diag] clipe de {len(a) / taxa:.2f}s, trechos com som: {mapa}", flush=True)
     if len(runs) < 2:
         return 0
-    lixo = [(ini, fim) for ini, fim in runs if (fim - ini) <= 25 and max(db[ini:fim]) <= pico - 5]
-    if not lixo:
+    ini, fim = runs[-1]
+    if not (10 <= fim - ini <= 22):
         return 0
-    novo = array.array("h", a)
-    corte_ini, corte_fim = 0, len(a)
-    for ini, fim in lixo:
-        if (ini, fim) == tuple(runs[-1]):
-            corte_fim = min(corte_fim, (runs[-2][1] + 5) * fr)
-        elif (ini, fim) == tuple(runs[0]):
-            corte_ini = max(corte_ini, max(0, runs[1][0] - 5) * fr)
-        else:
-            for k in range(max(0, ini - 2) * fr, min(len(novo), (fim + 2) * fr)):
-                novo[k] = 0
-    novo = novo[corte_ini:corte_fim]
-    removido = len(a) - len(novo)
-    for ini, fim in lixo:
-        if (ini, fim) not in (tuple(runs[0]), tuple(runs[-1])):
-            removido += (fim - ini) * fr
+    corte = (runs[-2][1] + 5) * fr
+    if (len(a) - corte) / taxa > 0.8:       # trava de segurança: nunca corta mais de 0,8 s
+        return 0
+    novo = array.array("h", a[:corte])
     try:
         if sys.byteorder == "big":
             novo.byteswap()
@@ -247,7 +236,7 @@ def _tira_ruido_final(caminho):
             w.writeframes(novo.tobytes())
     except (OSError, wave.Error):
         return 0
-    return int(round(removido * 1000 / taxa))
+    return int(round((len(a) - corte) * 1000 / taxa))
 
 
 def _forca_desser():
