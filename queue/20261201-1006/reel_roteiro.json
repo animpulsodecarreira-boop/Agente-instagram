@@ -1,0 +1,27 @@
+{
+ "formato": "resposta_rapida",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "O que perguntar no fim da entrevista?",
+  "destaque": "fim",
+  "cenas": [
+   {
+    "rotulo": "RESPOSTA CURTA",
+    "texto": "Pergunte sobre os desafios da vaga",
+    "apoio": "Mostra interesse real pelo dia a dia."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Entrevista é uma via de mão dupla",
+    "apoio": "Você também precisa avaliar se o lugar serve para voce."
+   },
+   {
+    "rotulo": "DICA",
+    "texto": "Fuja de perguntas sobre benefícios no início",
+    "apoio": "Deixe esse assunto para quando houver uma proposta."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}

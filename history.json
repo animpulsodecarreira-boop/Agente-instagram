@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Bastidores e método da consultoria de LinkedIn mostrando um antes e depois prático",
-    "funnel": "meio",
-    "theme": "azul",
-    "variant": 1,
-    "format": "antes_depois",
-    "hook": "observação do dia a dia de quem procura emprego",
-    "cta": "convidar a mandar uma DM com a palavra {kw}",
-    "keyword": "AJUDA",
-    "cover": "Quando a sua história profissional fica confusa na vitrine",
-    "opener": "Passar horas olhando para a própria tela tentando resumir anos de carreira é um desafio comum na transição. No dia a dia"
-  },
-  {
     "topic": "Analogia do painel de bordo para estruturar o perfil no LinkedIn",
     "funnel": "meio",
     "theme": "geometrico",
@@ -1737,5 +1725,15 @@
     "angle": "metas pequenas",
     "reel_formato": "antes_depois",
     "cover": "Metas pequenas: veja a diferença"
+  },
+  {
+    "topic": "O que perguntar ao final da entrevista de emprego",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 2,
+    "pillar": "entrevista",
+    "angle": null,
+    "reel_formato": "resposta_rapida",
+    "cover": "O que perguntar no fim da entrevista?"
   }
 ]
