@@ -169,16 +169,15 @@ def _niveis(arquivo):
     return (float(m.group(1)), float(x.group(1))) if m and x else (-91.0, -91.0)
 
 
-def _tira_ruido_final(caminho):
-    """Corta um estouro de ruído isolado no FIM do clipe: um trecho curto (até 250 ms), mais baixo que a fala (5 dB ou mais abaixo do pico),
-    separado do resto por pelo menos 150 ms de quase silêncio. Esse trecho soava como \"TV de tubo trocando de canal\" entre as falas do Reel.
-    Devolve quantos milissegundos cortou (0 se não havia nada)."""
+def _analisa(caminho):
+    """Lê o clipe (WAV 16 bits mono) e devolve (amostras, taxa, tamanho do bloco, dB por bloco de 10 ms, pico, trechos com som).
+    Trechos com som = blocos acima de pico-30 dB; os separados por menos de 150 ms viram um trecho só. None se não der para ler."""
     try:
         with wave.open(str(caminho), "rb") as w:
             taxa, nch, sw = w.getframerate(), w.getnchannels(), w.getsampwidth()
             bruto = w.readframes(w.getnframes())
         if nch != 1 or sw != 2:
-            return 0
+            return None
         a = array.array("h")
         a.frombytes(bruto)
         if sys.byteorder == "big":
@@ -186,18 +185,14 @@ def _tira_ruido_final(caminho):
         fr = max(1, int(taxa * 0.01))
         nf = len(a) // fr
         if nf < 40:
-            return 0
-        db = []
-        for i in range(nf):
-            blk = a[i * fr:(i + 1) * fr]
-            db.append(10 * math.log10(sum(x * x for x in blk) / fr + 1.0))
+            return None
+        db = [10 * math.log10(sum(x * x for x in a[i * fr:(i + 1) * fr]) / fr + 1.0) for i in range(nf)]
         pico = max(db)
-        ativo = [d > pico - 30 for d in db]
-        runs, i = [], 0                      # trechos com som, juntando os separados por menos de 150 ms
+        runs, i = [], 0
         while i < nf:
-            if ativo[i]:
+            if db[i] > pico - 30:
                 j = i
-                while j < nf and ativo[j]:
+                while j < nf and db[j] > pico - 30:
                     j += 1
                 if runs and i - runs[-1][1] < 15:
                     runs[-1][1] = j
@@ -206,13 +201,43 @@ def _tira_ruido_final(caminho):
                 i = j
             else:
                 i += 1
-        if len(runs) < 2:
-            return 0
-        ini, fim = runs[-1]
-        if (fim - ini) > 25 or max(db[ini:fim]) > pico - 5:
-            return 0
-        corte = runs[-2][1] + 5              # guarda 50 ms depois da fala
-        novo = a[:corte * fr]
+        return a, taxa, fr, db, pico, runs
+    except (OSError, EOFError, wave.Error, ValueError):
+        return None
+
+
+def _tira_ruido_final(caminho):
+    """Remove estouros de ruído isolados no clipe (soavam como \"TV de tubo trocando de canal\" entre as falas do Reel): um trecho curto
+    (até 250 ms), pelo menos 5 dB abaixo do pico da fala e separado do resto por 150 ms ou mais de quase silêncio.
+    No começo ou no fim do clipe o trecho é cortado; no meio, vira silêncio (a duração do clipe não muda).
+    Também imprime no log um mapa dos trechos com som de cada clipe (\"[voz-diag]\"), para diagnosticar. Devolve os ms removidos."""
+    r = _analisa(caminho)
+    if not r:
+        return 0
+    a, taxa, fr, db, pico, runs = r
+    mapa = " | ".join(f"{ini * 0.01:.2f}-{fim * 0.01:.2f}s ({max(db[ini:fim]) - pico:+.0f} dB)" for ini, fim in runs)
+    print(f"[voz-diag] clipe de {len(a) / taxa:.2f}s, trechos com som: {mapa}", flush=True)
+    if len(runs) < 2:
+        return 0
+    lixo = [(ini, fim) for ini, fim in runs if (fim - ini) <= 25 and max(db[ini:fim]) <= pico - 5]
+    if not lixo:
+        return 0
+    novo = array.array("h", a)
+    corte_ini, corte_fim = 0, len(a)
+    for ini, fim in lixo:
+        if (ini, fim) == tuple(runs[-1]):
+            corte_fim = min(corte_fim, (runs[-2][1] + 5) * fr)
+        elif (ini, fim) == tuple(runs[0]):
+            corte_ini = max(corte_ini, max(0, runs[1][0] - 5) * fr)
+        else:
+            for k in range(max(0, ini - 2) * fr, min(len(novo), (fim + 2) * fr)):
+                novo[k] = 0
+    novo = novo[corte_ini:corte_fim]
+    removido = len(a) - len(novo)
+    for ini, fim in lixo:
+        if (ini, fim) not in (tuple(runs[0]), tuple(runs[-1])):
+            removido += (fim - ini) * fr
+    try:
         if sys.byteorder == "big":
             novo.byteswap()
         with wave.open(str(caminho), "wb") as w:
@@ -220,9 +245,9 @@ def _tira_ruido_final(caminho):
             w.setsampwidth(2)
             w.setframerate(taxa)
             w.writeframes(novo.tobytes())
-        return int(round((len(a) - corte * fr) * 1000 / taxa))
-    except (OSError, EOFError, wave.Error, ValueError):
+    except (OSError, wave.Error):
         return 0
+    return int(round(removido * 1000 / taxa))
 
 
 def _forca_desser():
@@ -252,7 +277,7 @@ def _limpa(entrada, saida, grave=1.0, tempo=1.0):
     _ffmpeg(["-i", str(p1), "-af", ",".join([corte, "areverse", corte, "areverse"]), "-ar", "24000", "-ac", "1", str(p1t)])
     cortado = _tira_ruido_final(p1t)
     if cortado:
-        print(f"[voz] cortei {cortado} ms de ruído no fim do clipe", flush=True)
+        print(f"[voz] removi {cortado} ms de ruído do clipe", flush=True)
     # 2) tira o chiado dos "s"
     f = _forca_desser()
     fonte = p1t
