@@ -1,10 +1,5 @@
 [
   {
-    "topic": "Como eu organizo a sua história profissional no LinkedIn para gerar clareza",
-    "funnel": "meio",
-    "theme": "claro"
-  },
-  {
     "topic": "Oferta de Diagnóstico Gratuito do LinkedIn",
     "funnel": "fundo",
     "theme": "azul",
@@ -1733,5 +1728,15 @@
     "angle": "mostrar o que aprendeu",
     "reel_formato": "resposta_rapida",
     "cover": "Fez curso novo e não sabe como aplicar?"
+  },
+  {
+    "topic": "Como retomar contato profissional sem parecer interesseiro",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 0,
+    "pillar": "comunicacao",
+    "angle": "networking sem constrangimento",
+    "reel_formato": "lista",
+    "cover": "3 erros ao falar com antigos colegas"
   }
 ]

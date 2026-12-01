@@ -1,0 +1,25 @@
+{
+  "id": "20261130-2118",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "escuro",
+  "variant": 0,
+  "topic": "Como retomar contato profissional sem parecer interesseiro",
+  "caption": "Retomar contato com quem já trabalhou pede cuidado e tempo. Mostre interesse genuíno por como a pessoa está antes de falar de emprego. Comente abaixo qual dessas situações você acha mais chata.\n\n#transicaodecarreira #recolocacaoprofissional #networking #mercadodetrabalho #carreira #desenvolvimentoprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "comunicacao",
+  "angle": "networking sem constrangimento",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "lista",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 2: “contato” não está no dicionário (sugestões: contacto, contrato, contado)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261130-2118/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261130-2118/reel.mp4"
+}
