@@ -1,6 +1,6 @@
 {
   "id": "20261202-1016",
-  "status": "pending",
+  "status": "published",
   "funnel": "meio",
   "theme": "escuro",
   "variant": 2,
@@ -12,5 +12,7 @@
   "story_mode": "paralela",
   "pillar": "entrevista",
   "angle": "primeiros minutos da conversa",
-  "media_base": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261202-1016"
+  "media_base": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261202-1016",
+  "media_id": "18113894135263999",
+  "stories_published": 1
 }
