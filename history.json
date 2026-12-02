@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Perfil A vs. Perfil B e oferta de Diagnóstico Gratuito de LinkedIn",
-    "funnel": "fundo",
-    "theme": "escuro",
-    "variant": 0,
-    "format": "comparativo",
-    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
-    "cta": "apontar o link na bio para o diagnóstico",
-    "keyword": "PERFIL",
-    "cover": "Mesma bagagem, resultados opostos: por que isso acontece?",
-    "opener": "Duas pessoas com a mesma senioridade podem ser vistas de formas completamente distintas dependendo apenas da estrutura d"
-  },
-  {
     "topic": "3 erros comuns ao descrever suas entregas no LinkedIn e como corrigir cada um",
     "funnel": "topo",
     "theme": "claro",
@@ -1733,5 +1721,15 @@
     "angle": null,
     "reel_formato": "mito",
     "cover": "Postar todo dia é o maior mito do LinkedIn"
+  },
+  {
+    "topic": "Transformar experiências em conquistas reais no LinkedIn",
+    "funnel": "topo",
+    "theme": "geometrico",
+    "variant": 1,
+    "pillar": "linkedin",
+    "angle": "experiências e conquistas",
+    "reel_formato": "pov",
+    "cover": "POV: seu histórico no LinkedIn parece uma lista de tarefas"
   }
 ]

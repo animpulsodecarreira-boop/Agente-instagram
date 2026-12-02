@@ -1,0 +1,28 @@
+{
+  "id": "20261202-0527",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 1,
+  "topic": "Transformar experiências em conquistas reais no LinkedIn",
+  "caption": "Descrever o que voce fazia sem mostrar o impacto esconde seu valor. Mude o foco das tarefas para a solucao que voce entregou. Comente aqui o que achou ou deixe salvo para revisar seu perfil.\n\n#transicaoprofissional #recolocacao #curriculo #linkedin #carreira #vagas",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "experiências e conquistas",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "pov",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 1: “nao” não está no dicionário (sugestões: não, no, na)",
+    "cena 2: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "cena 2: “funcao” não está no dicionário (sugestões: nunca, fundo, função)",
+    "legenda: “solucao” não está no dicionário (sugestões: solução, soluçar, soluço)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261202-0527/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261202-0527/reel.mp4"
+}
