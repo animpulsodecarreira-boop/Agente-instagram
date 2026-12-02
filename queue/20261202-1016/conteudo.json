@@ -1,0 +1,45 @@
+{
+  "topic": "Os primeiros minutos da entrevista de emprego e como alinhar com o posicionamento profissional",
+  "funnel": "meio",
+  "theme": "escuro",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Entrevista de emprego e café frio",
+      "body": "Parece que o começo de uma conversa profissional é igual a um primeiro encontro, mas tem um jeito mais simples de destravar."
+    },
+    {
+      "kind": "list",
+      "title": "O passo a passo dos primeiros minutos",
+      "items": [
+        "1. Cumprimento e quebra do gelo natural",
+        "2. O gancho inicial sobre quem você é",
+        "3. Conectar sua fala ao que o perfil mostra"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "O começo não precisa ser um monólogo",
+      "body": "Ninguém espera que você recite o currículo decorado nos primeiros segundos. A conversa começa de verdade quando você responde ao que perguntam com calma, sem pressa de mostrar tudo de uma vez.",
+      "highlight": "Respire antes de começar a falar."
+    },
+    {
+      "kind": "content",
+      "title": "O que você diz precisa combinar com a sua marca",
+      "body": "Se a sua apresentação pessoal fala de organização e foco, mas a primeira história que você conta é sobre um projeto caótico sem final, o recrutador confunde. A consistência começa no tom de voz."
+    },
+    {
+      "kind": "content",
+      "title": "Bastidores de como a consultoria ajuda nisso",
+      "body": "Nosso diagnóstico funciona exatamente aqui: mapeamos o que está escrito no seu perfil profissional e o que você fala na entrevista para garantir que a sua história seja a mesma em todos os lugares.",
+      "highlight": "Alinhamento gera confiança."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual é a sua maior dúvida sobre o início da entrevista?",
+      "body": "Deixe sua pergunta nos comentários. A melhor dúvida vai virar tema do nosso próximo post.",
+      "show_link": false
+    }
+  ]
+}
