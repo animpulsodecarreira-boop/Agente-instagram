@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Analogia do painel de bordo para estruturar o perfil no LinkedIn",
-    "funnel": "meio",
-    "theme": "geometrico",
-    "variant": 2,
-    "format": "mini_aula",
-    "hook": "comparação inesperada entre duas coisas",
-    "cta": "convidar a responder o story do dia",
-    "keyword": "QUERO",
-    "cover": "Seu perfil é um porta-malas cheio ou um painel de bordo?",
-    "opener": "Abra o porta-malas de quem acabou de voltar de uma viagem longa: cada item ali dentro teve utilidade, mas encontrar um o"
-  },
-  {
     "topic": "Perfil A vs. Perfil B e oferta de Diagnóstico Gratuito de LinkedIn",
     "funnel": "fundo",
     "theme": "escuro",
@@ -1735,5 +1723,15 @@
     "angle": null,
     "reel_formato": "resposta_rapida",
     "cover": "O que perguntar no fim da entrevista?"
+  },
+  {
+    "topic": "O mito de ter que produzir conteúdo diário no LinkedIn",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 0,
+    "pillar": "transicao",
+    "angle": null,
+    "reel_formato": "mito",
+    "cover": "Postar todo dia é o maior mito do LinkedIn"
   }
 ]
