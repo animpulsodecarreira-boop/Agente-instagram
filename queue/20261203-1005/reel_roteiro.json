@@ -1,0 +1,27 @@
+{
+ "formato": "pergunta_recrutador",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Recrutador pergunta: qual é a sua experiência nisso",
+  "destaque": "experiência",
+  "cenas": [
+   {
+    "rotulo": "O QUE ELE QUER SABER",
+    "texto": "Se você resolve problemas parecidos",
+    "apoio": "O recrutador busca padrões que dão certo na vaga."
+   },
+   {
+    "rotulo": "COMO RESPONDER",
+    "texto": "Mostre o que você já fez de similar",
+    "apoio": "Ligue uma tarefa antiga à nova função."
+   },
+   {
+    "rotulo": "EVITE",
+    "texto": "Dizer que nunca fez nada igual",
+    "apoio": "Isso fecha a porta antes da hora."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}
