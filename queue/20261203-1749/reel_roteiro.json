@@ -1,0 +1,27 @@
+{
+ "formato": "antes_de",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Antes de responder perguntas difíceis, confira 3 coisas",
+  "destaque": "perguntas difíceis",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Ouça a pergunta até o fim",
+    "apoio": "Evita cortar o recrutador e ganhar tempo."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Use uma situação real e curta",
+    "apoio": "Exemplos reais dão segurança na resposta."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Foque no que você aprendeu",
+    "apoio": "Mostra evolução diante de um problema."
+   }
+  ],
+  "chamada": "Comenta TITULO e eu te mando"
+ }
+}
