@@ -1,0 +1,48 @@
+{
+  "topic": "Tamanho e formato do currículo",
+  "funnel": "topo",
+  "theme": "azul",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Por que o seu currículo de quatro páginas está indo direto para o arquivo morto",
+      "body": "A resposta não é a quantidade de cursos que você fez."
+    },
+    {
+      "kind": "versus",
+      "title": "Mais páginas significam mais valor?",
+      "left": "Achar que precisa listar cada curso dos últimos dez anos.",
+      "left_label": "MITO",
+      "right": "Escolher o que realmente importa para a vaga desejada.",
+      "right_label": "VERDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "O design cheio de elementos visuais",
+      "left": "Usar gráficos de barras para mostrar o nível de cada habilidade.",
+      "left_label": "MITO",
+      "right": "Deixar o texto limpo para quem lê entender rápido a sua trajetória.",
+      "right_label": "VERDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "A ordem das informações",
+      "left": "Colocar os cursos técnicos antes da experiência profissional.",
+      "left_label": "MITO",
+      "right": "Destacar o que você realizou logo nos primeiros blocos da leitura.",
+      "right_label": "VERDADE"
+    },
+    {
+      "kind": "quote",
+      "title": "Um documento claro resume quem você é sem precisar de manual de instruções.",
+      "body": "Menos ruído visual, mais clareza sobre o seu momento profissional."
+    },
+    {
+      "kind": "cta",
+      "title": "Conhece alguém na busca?",
+      "body": "Mande este post para um amigo que precisa rever o formato do currículo hoje.",
+      "show_link": false
+    }
+  ]
+}

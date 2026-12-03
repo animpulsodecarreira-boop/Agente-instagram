@@ -1,17 +1,5 @@
 [
   {
-    "topic": "Como organizar uma trajetória longa com foco e a oferta de diagnóstico gratuito",
-    "funnel": "fundo",
-    "theme": "geometrico",
-    "variant": 0,
-    "format": "caso_hipotetico",
-    "hook": "número concreto + promessa moderada (sem garantir resultado)",
-    "cta": "convidar a comentar {kw} para receber o diagnóstico",
-    "keyword": "AJUDA",
-    "cover": "Imagine: 12 anos de carreira traduzidos com precisão",
-    "opener": "Ter uma bagagem profissional rica nem sempre significa ter um perfil fácil de compreender."
-  },
-  {
     "topic": "Sinais de desalinhamento no perfil do LinkedIn",
     "funnel": "topo",
     "theme": "escuro",
@@ -1734,5 +1722,22 @@
     "angle": "habilidades transferíveis",
     "reel_formato": "pergunta_recrutador",
     "cover": "Recrutador pergunta: qual é a sua experiência nisso"
+  },
+  {
+    "topic": "Tamanho e formato do currículo",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 1,
+    "format": "mito_verdade",
+    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
+    "cta": "convidar a mandar o post para alguém que está buscando recolocação",
+    "keyword": "TITULO",
+    "cover": "Por que o seu currículo de quatro páginas está indo direto para o arquivo morto",
+    "opener": "Abrir o editor de texto e ver o documento passar de duas páginas costuma dar uma sensação estranha de dever cumprido. Na",
+    "story_format": "digitar",
+    "story_mode": "acompanha",
+    "story_title": "Curriculo longo nao substitui clareza na hora da candidatura.",
+    "pillar": "curriculo",
+    "angle": "tamanho e formato"
   }
 ]
