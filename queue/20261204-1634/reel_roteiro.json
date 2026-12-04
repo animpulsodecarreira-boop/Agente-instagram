@@ -1,0 +1,27 @@
+{
+ "formato": "lista",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "3 erros na mensagem ao recrutador que bloqueiam sua vaga",
+  "destaque": "bloqueiam",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Enviar um oi solto no chat",
+    "apoio": "A pessoa perde tempo abrindo o seu perfil para adivinhar o motivo."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Colocar um texto longo e sem espaçamento",
+    "apoio": "Ninguém lê blocos gigantes de texto na correria do dia a dia."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Pedir emprego logo na primeira linha",
+    "apoio": "Falta contexto sobre a sua vaga de interesse e suas habilidades."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}
