@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Por que seu perfil atrai curiosos em vez de quem decide contratar",
-    "funnel": "topo",
-    "theme": "geometrico",
-    "variant": 1,
-    "format": "pergunta",
-    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
-    "cta": "fazer uma pergunta que a pessoa responde nos comentários (ex.: qual é o seu título hoje?)",
-    "keyword": "CHECK",
-    "cover": "Por que seu perfil atrai muitas visitas, mas nenhuma mensagem de quem decide?",
-    "opener": "Muitas pessoas chegam até a nossa consultoria frustradas porque o perfil recebe visitas, mas o chat continua vazio. A qu",
-    "story_format": "riscar",
-    "story_mode": "paralela",
-    "story_title": "Falar sobre café no trabalho"
-  },
-  {
     "topic": "Sinais silenciosos de que o seu LinkedIn precisa de revisão",
     "funnel": "topo",
     "theme": "escuro",
@@ -1730,5 +1715,22 @@
     "angle": "mensagens a recrutadores",
     "reel_formato": "lista",
     "cover": "3 erros na mensagem ao recrutador que bloqueiam sua vaga"
+  },
+  {
+    "topic": "Diagnóstico gratuito de LinkedIn para fortalecer sua rede de contatos e posicionamento",
+    "funnel": "fundo",
+    "theme": "azul",
+    "variant": 2,
+    "format": "oferta",
+    "hook": "pergunta direta que gera identificação",
+    "cta": "apontar o link na bio para o diagnóstico",
+    "keyword": "CHECK",
+    "cover": "Sua rede de contatos sabe exatamente o que você faz hoje?",
+    "opener": "Um colega de longa data te manda mensagem perguntando se você conhece alguém para indicar. A vaga tem tudo a ver com voc",
+    "story_format": "nota",
+    "story_mode": "paralela",
+    "story_title": "Lembretes de expediente",
+    "pillar": "linkedin",
+    "angle": "rede de contatos"
   }
 ]

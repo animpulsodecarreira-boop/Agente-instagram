@@ -1,0 +1,39 @@
+{
+  "topic": "Diagnóstico gratuito de LinkedIn para fortalecer sua rede de contatos e posicionamento",
+  "funnel": "fundo",
+  "theme": "azul",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Sua rede de contatos sabe exatamente o que você faz hoje?",
+      "body": "Se até quem já trabalhou com você tem dúvida na hora de te indicar, o problema pode estar no seu perfil."
+    },
+    {
+      "kind": "content",
+      "title": "Para quem é o diagnóstico",
+      "body": "Para quem tem sólida bagagem profissional, mas nota que as conexões no LinkedIn não viram conversas. Ou para quem mudou de foco e a rede ainda associa seu nome a funções antigas."
+    },
+    {
+      "kind": "list",
+      "title": "O que você recebe na análise",
+      "items": [
+        "Avaliação do título profissional para pesquisas de mercado",
+        "Leitura crítica do Sobre e da mensagem principal",
+        "Destaque das experiências mais fortes do seu histórico",
+        "Orientação prática do que ajustar primeiro no perfil"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "Como o processo funciona",
+      "body": "Você acessa o formulário, informa seu momento de carreira e envia o perfil. Eu avalio cada seção com calma e respondo por e-mail com os pontos fortes e o que precisa ser corrigido."
+    },
+    {
+      "kind": "cta",
+      "title": "Dê o próximo passo no seu perfil",
+      "body": "O diagnóstico gratuito do LinkedIn leva poucos minutos para solicitar. O formulário está disponível no link da minha bio.",
+      "show_link": true
+    }
+  ]
+}
