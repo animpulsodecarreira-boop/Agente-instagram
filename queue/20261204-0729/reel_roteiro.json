@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "banco",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de escrever mensagens longas no trabalho",
+  "destaque": "longas",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Comece pelo ponto principal",
+    "apoio": "Depois dê o contexto, se precisar."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Texto enorme perde a atenção",
+    "apoio": "Quem lê quer saber o que fazer."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Reescreva a última em duas linhas",
+    "apoio": ""
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
