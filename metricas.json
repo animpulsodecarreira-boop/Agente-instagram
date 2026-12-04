@@ -755,6 +755,42 @@
      "total": 183
     }
    }
+  },
+  "2026-12-04": {
+   "28": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 60,
+      "NON_FOLLOWER": 301
+     },
+     "total": 361
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 58,
+      "REEL": 324,
+      "STORY": 150
+     },
+     "total": 361
+    }
+   },
+   "7": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 41,
+      "NON_FOLLOWER": 153
+     },
+     "total": 194
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 10,
+      "REEL": 194,
+      "STORY": 12
+     },
+     "total": 194
+    }
+   }
   }
  },
  "midias": {
@@ -3847,6 +3883,19 @@
       "total_interactions": 1,
       "views": 28
      }
+    },
+    {
+     "em": "2026-12-04T15:13:33+0000",
+     "idade": 8.82,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 28
+     }
     }
    ],
    "media_id": "17943945390391659",
@@ -3919,6 +3968,19 @@
       "total_interactions": 1,
       "views": 17
      }
+    },
+    {
+     "em": "2026-12-04T15:13:33+0000",
+     "idade": 7.82,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 17
+     }
     }
    ],
    "media_id": "17923238754465746",
@@ -3952,6 +4014,19 @@
       "total_interactions": 0,
       "views": 19
      }
+    },
+    {
+     "em": "2026-12-04T15:13:33+0000",
+     "idade": 3.85,
+     "metricas": {
+      "comments": 0,
+      "likes": 0,
+      "reach": 7,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "views": 19
+     }
     }
    ],
    "media_id": "17954888991057765",
@@ -3972,7 +4047,21 @@
     "topic": "Os primeiros minutos da entrevista de emprego e como alinhar com o posicionamento profissional",
     "variant": 2
    },
-   "coletas": [],
+   "coletas": [
+    {
+     "em": "2026-12-04T15:13:33+0000",
+     "idade": 2.08,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 19
+     }
+    }
+   ],
    "media_id": "18113894135263999",
    "permalink": "https://www.instagram.com/p/Dgcpffglu0j/",
    "post_id": "20261202-1016",
