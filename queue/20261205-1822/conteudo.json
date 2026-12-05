@@ -1,0 +1,42 @@
+{
+  "topic": "Um passeio sem objetivo para recarregar a cabeça no fim de semana",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Time andar sem rumo ou time rota milimetricamente calculada?",
+      "body": "Colocar o sapato e sair pela porta sem ter um lugar certo para chegar virou quase um ato de rebeldia."
+    },
+    {
+      "kind": "content",
+      "title": "A tirania do trajeto perfeito",
+      "body": "A semana inteira é calculada: o caminho mais rápido, o desvio do trânsito, a hora exata de chegar. No sábado, isso cansa.",
+      "highlight": "Nem todo passo precisa ser produtivo."
+    },
+    {
+      "kind": "content",
+      "title": "A arte de virar na esquina errada",
+      "body": "Escolher uma rua só porque tinha uma árvore bonita ou uma padaria diferente. Sem mapa aberto e sem pressa de voltar.",
+      "highlight": "Descobrir novidades no próprio bairro."
+    },
+    {
+      "kind": "content",
+      "title": "Deixar o cérebro em marcha lenta",
+      "body": "Quando você não precisa resolver nada nas próximas duas horas, a mente finalmente baixa o volume das pendências da rotina.",
+      "highlight": "Descanso também é não ter meta."
+    },
+    {
+      "kind": "quote",
+      "title": "Passear sem destino não é perda de tempo: é devolver espaço para a cabeça respirar.",
+      "body": "Segunda-feira a correria volta. Hoje, vá pelo caminho mais longo só por vontade."
+    },
+    {
+      "kind": "cta",
+      "title": "Agora é com você",
+      "body": "Aproveitando o clima mais leve: qual foi a situação mais engraçada ou inusitada que já aconteceu com você no trabalho? Conta aqui nos comentários.",
+      "show_link": false
+    }
+  ]
+}

@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Como transformamos o título e o resumo de um perfil no diagnóstico",
-    "funnel": "meio",
-    "theme": "claro",
-    "variant": 0,
-    "format": "antes_depois",
-    "hook": "afirmação contraintuitiva que quebra uma crença comum",
-    "cta": "convidar a responder o story do dia",
-    "keyword": "QUERO",
-    "cover": "Experiência de sobra nem sempre gera clareza imediata",
-    "opener": "Achar que quanto mais palavras você usar para explicar o seu trabalho, mais inteligente o seu perfil vai parecer é um en",
-    "story_format": "chat",
-    "story_mode": "paralela",
-    "story_title": "Café da tarde"
-  },
-  {
     "topic": "Comparativo prático de perfis e oferta do diagnóstico gratuito",
     "funnel": "fundo",
     "theme": "azul",
@@ -1727,5 +1712,22 @@
     "angle": "acompanhamento depois da entrevista",
     "reel_formato": "erro",
     "cover": "O erro nº 1 após a entrevista"
+  },
+  {
+    "topic": "Um passeio sem objetivo para recarregar a cabeça no fim de semana",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 2,
+    "format": "recomendacao",
+    "hook": "convite para escolher um lado ('time X ou time Y?')",
+    "cta": "convidar a contar nos comentários a situação mais engraçada que já viveu no trabalho (sem citar empresas ou pessoas)",
+    "keyword": "AJUDA",
+    "cover": "Time andar sem rumo ou time rota milimetricamente calculada?",
+    "opener": "A gente passa cinco dias no piloto automático, calculando o minuto exato de sair para fugir do trânsito e o caminho mais",
+    "story_format": "riscar",
+    "story_mode": "paralela",
+    "story_title": "Recado de ausência no chat",
+    "pillar": "leve_descanso",
+    "angle": "um passeio sem objetivo"
   }
 ]
