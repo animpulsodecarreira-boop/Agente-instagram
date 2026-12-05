@@ -1,0 +1,27 @@
+{
+ "formato": "erro",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "O erro nº 1 após a entrevista",
+  "destaque": "erro",
+  "cenas": [
+   {
+    "rotulo": "O ERRO",
+    "texto": "Cobrar resposta no dia seguinte",
+    "apoio": "Processos seletivos quase nunca fecham com tanta rapidez."
+   },
+   {
+    "rotulo": "POR QUE ATRAPALHA",
+    "texto": "Demonstra afobação desnecessária com a vaga",
+    "apoio": "A equipe interna ainda avalia outros candidatos com calma."
+   },
+   {
+    "rotulo": "CORRIJA ASSIM",
+    "texto": "Respeite o prazo combinado na conversa",
+    "apoio": "Se não falaram em prazo, aguarde cinco dias úteis."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
