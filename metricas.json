@@ -791,6 +791,42 @@
      "total": 194
     }
    }
+  },
+  "2026-12-05": {
+   "28": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 60,
+      "NON_FOLLOWER": 301
+     },
+     "total": 361
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 54,
+      "REEL": 324,
+      "STORY": 150
+     },
+     "total": 361
+    }
+   },
+   "7": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 42,
+      "NON_FOLLOWER": 153
+     },
+     "total": 195
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 11,
+      "REEL": 195,
+      "STORY": 12
+     },
+     "total": 195
+    }
+   }
   }
  },
  "midias": {
@@ -3981,6 +4017,19 @@
       "total_interactions": 1,
       "views": 17
      }
+    },
+    {
+     "em": "2026-12-05T15:52:11+0000",
+     "idade": 8.85,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 6,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 17
+     }
     }
    ],
    "media_id": "17923238754465746",
@@ -4027,6 +4076,19 @@
       "total_interactions": 0,
       "views": 19
      }
+    },
+    {
+     "em": "2026-12-05T15:52:11+0000",
+     "idade": 4.88,
+     "metricas": {
+      "comments": 0,
+      "likes": 0,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 0,
+      "views": 21
+     }
     }
    ],
    "media_id": "17954888991057765",
@@ -4059,6 +4121,19 @@
       "shares": 0,
       "total_interactions": 1,
       "views": 19
+     }
+    },
+    {
+     "em": "2026-12-05T15:52:11+0000",
+     "idade": 3.11,
+     "metricas": {
+      "comments": 0,
+      "likes": 1,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 25
      }
     }
    ],
