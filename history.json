@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Desmentindo mitos comuns sobre como funciona o LinkedIn na transição de carreira",
-    "funnel": "topo",
-    "theme": "geometrico",
-    "variant": 2,
-    "format": "mito_verdade",
-    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
-    "cta": "convidar a comentar a palavra-chave {kw}",
-    "keyword": "TITULO",
-    "cover": "Pare de seguir estas regras falsas do LinkedIn",
-    "opener": "Muitas das orientações que circulam sobre o LinkedIn acabam gerando mais confusão do que clareza na hora da transição. T",
-    "story_format": "pergunta",
-    "story_mode": "paralela",
-    "story_title": "Qual foi a melhor dica de carreira que você recebeu nos últimos anos?"
-  },
-  {
     "topic": "Como transformamos uma trajetória complexa em um perfil claro na consultoria",
     "funnel": "meio",
     "theme": "escuro",
@@ -1731,5 +1716,22 @@
     "story_title": "Mudar de direção nunca é recomeçar do zero absoluto.",
     "pillar": "leve_carreira",
     "angle": "recomeçar não é voltar à estaca zero"
+  },
+  {
+    "topic": "A lista de tarefas que nunca zera",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 1,
+    "format": "pergunta_leve",
+    "hook": "observação engraçada do dia a dia no trabalho",
+    "cta": "convidar a marcar ou mandar para um colega que se identifica",
+    "keyword": "PERFIL",
+    "cover": "A famosa lista de tarefas que nunca zera",
+    "opener": "Sexta-feira, final do expediente. Você olha para a sua lista de tarefas e percebe que ela tem mais itens do que na segun",
+    "story_format": "chat",
+    "story_mode": "paralela",
+    "story_title": "Lista infinita",
+    "pillar": "leve_rotina",
+    "angle": "a lista de tarefas que nunca zera"
   }
 ]

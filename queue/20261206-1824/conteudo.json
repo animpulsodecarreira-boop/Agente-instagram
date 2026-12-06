@@ -1,0 +1,34 @@
+{
+  "topic": "A lista de tarefas que nunca zera",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "A famosa lista de tarefas que nunca zera",
+      "body": "Você risca três itens e aparecem outros cinco no lugar. Conhece essa?"
+    },
+    {
+      "kind": "content",
+      "title": "A ilusão do fim",
+      "body": "Você chega no fim do dia achando que zerou tudo. Na manhã seguinte, a lista dobrou de tamanho."
+    },
+    {
+      "kind": "content",
+      "title": "O item eterno",
+      "body": "Sabe aquela tarefa que está lá desde terça-feira passada? Ela já ganhou apelido e faz parte da mobília."
+    },
+    {
+      "kind": "content",
+      "title": "A trégua necessária",
+      "body": "O segredo não é zerar a lista, mas aceitar que o trabalho continua amanhã e você merece descansar hoje."
+    },
+    {
+      "kind": "cta",
+      "title": "Quem aí vive nessa rotina?",
+      "body": "Manda este post para aquele colega que também coleciona pendências na lista.",
+      "show_link": false
+    }
+  ]
+}
