@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Comparativo prático de perfis e oferta do diagnóstico gratuito",
-    "funnel": "fundo",
-    "theme": "azul",
-    "variant": 1,
-    "format": "comparativo",
-    "hook": "número concreto + promessa moderada (sem garantir resultado)",
-    "cta": "apontar o link na bio para o diagnóstico",
-    "keyword": "PERFIL",
-    "cover": "2 decisões de apresentação que trazem clareza ao seu LinkedIn",
-    "opener": "Quando você tenta falar sobre absolutamente tudo no LinkedIn, a impressão imediata é de dispersão.",
-    "story_format": "nota",
-    "story_mode": "acompanha",
-    "story_title": "Anotação de bancada"
-  },
-  {
     "topic": "Desmentindo mitos comuns sobre como funciona o LinkedIn na transição de carreira",
     "funnel": "topo",
     "theme": "geometrico",
@@ -1729,5 +1714,22 @@
     "story_title": "Recado de ausência no chat",
     "pillar": "leve_descanso",
     "angle": "um passeio sem objetivo"
+  },
+  {
+    "topic": "Tradutor de corporativês sobre recomeços",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 0,
+    "format": "tradutor_corporativo",
+    "hook": "pergunta bem-humorada que gera identificação",
+    "cta": "pedir para comentar qual opção ou time a pessoa é",
+    "keyword": "QUERO",
+    "cover": "Você também precisa de legenda para certas conversas de trabalho?",
+    "opener": "Segunda-feira de manhã, reunião das dez. Alguém solta que o plano mudou e que o time precisa voltar à estaca zero.",
+    "story_format": "teaser",
+    "story_mode": "acompanha",
+    "story_title": "Mudar de direção nunca é recomeçar do zero absoluto.",
+    "pillar": "leve_carreira",
+    "angle": "recomeçar não é voltar à estaca zero"
   }
 ]

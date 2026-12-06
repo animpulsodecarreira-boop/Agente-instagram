@@ -1,0 +1,43 @@
+{
+  "topic": "Tradutor de corporativês sobre recomeços",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Você também precisa de legenda para certas conversas de trabalho?",
+      "body": "Pequeno dicionário de bolso para quando dizem que você precisa começar tudo de novo."
+    },
+    {
+      "kind": "versus",
+      "title": "A prancheta mágica",
+      "left": "Vamos precisar voltar para a prancheta de desenho e recomeçar.",
+      "left_label": "ELE DISSE",
+      "right": "O plano mudou, mas agora a gente já sabe exatamente por onde não pisar.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "versus",
+      "title": "O ajuste de rumo",
+      "left": "Estamos recalibrando a nossa rota estratégica neste trimestre.",
+      "left_label": "ELE DISSE",
+      "right": "Trocamos de caminho no meio da viagem, levando toda a bagagem que já acumulamos.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "versus",
+      "title": "A famosa pivotada",
+      "left": "A decisão da liderança é pivotar o projeto do zero absoluto.",
+      "left_label": "ELE DISSE",
+      "right": "Do zero nada: a experiência continua com a gente, só mudou o endereço de entrega.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "cta",
+      "title": "Hora de escolher seu lado",
+      "body": "Você é do time que tenta decifrar o corporativês na hora ou do time que só balança a cabeça e finge que entendeu tudo? Conta aqui nos comentários.",
+      "show_link": false
+    }
+  ]
+}
