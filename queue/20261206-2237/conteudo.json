@@ -1,0 +1,37 @@
+{
+  "topic": "Cozinhar sem pressa no fim de semana",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Atenção: perigo iminente de passar quatro horas picando cebola no sábado",
+      "body": "Você é do time que cozinha com calma ou do time que apela para o delivery?"
+    },
+    {
+      "kind": "content",
+      "title": "Time ingrediente por ingrediente",
+      "body": "Você lava, descasca, corta em cubos perfeitos e separa em cumbuquinhas antes de acender o fogo, parecendo um chef de programa de TV.",
+      "highlight": "Demora duas horas para fazer um macarrão simples."
+    },
+    {
+      "kind": "content",
+      "title": "Time panela única",
+      "body": "A filosofia é simples: quanto menos louça suja no final, melhor. Tudo vai na mesma panela, sem frescura e sem drama.",
+      "highlight": "A pia agradece na segunda-feira."
+    },
+    {
+      "kind": "content",
+      "title": "Time improviso total",
+      "body": "Você abre a geladeira, olha para os restos da semana e decide criar um prato inédito que nunca mais vai conseguir repetir na vida.",
+      "highlight": "Ou fica incrível ou vira pedido de pizza."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual desses times é o seu na cozinha?",
+      "body": "Conta aqui nos comentários e aproveita para me contar qual vai ser o cardápio do seu fim de semana.",
+      "show_link": false
+    }
+  ]
+}
