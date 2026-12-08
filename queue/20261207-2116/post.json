@@ -1,0 +1,31 @@
+{
+  "id": "20261207-2116",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "escuro",
+  "variant": 1,
+  "topic": "Sinais de confusao no titulo e Sobre do LinkedIn",
+  "caption": "Um titulo confuso atrapalha quem tenta entender sua experiencia rapidamente. Deixe claro o seu papel no dia a dia. Comente abaixo qual e a sua funcao atual.\n\n#transicaodecarreira #recolocacao #mercadodetrabalho #curriculo #carreira #entrevista #profissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "título e Sobre",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "antes_depois",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "cena 1: “Disponivel” não está no dicionário (sugestões: disponível)",
+    "cena 1: “transicao” não está no dicionário (sugestões: transição, transito, transitai)",
+    "cena 1: “funcao” não está no dicionário (sugestões: nunca, fundo, função)",
+    "cena 2: “logisticos” não está no dicionário (sugestões: logísticos)",
+    "cena 2: “area” não está no dicionário (sugestões: arma, área, areia)",
+    "legenda: “experiencia” não está no dicionário (sugestões: experiência, experiencial)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261207-2116/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261207-2116/reel.mp4"
+}

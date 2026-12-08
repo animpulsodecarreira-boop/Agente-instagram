@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Bastidores e método do nosso diagnóstico e posicionamento profissional",
-    "funnel": "meio",
-    "theme": "claro",
-    "variant": 1,
-    "format": "passo_a_passo",
-    "hook": "comparação inesperada entre duas coisas",
-    "cta": "convidar a mandar uma DM com a palavra {kw}",
-    "keyword": "AJUDA",
-    "cover": "Arrumar a própria carreira é como tentar enxergar as costas sem espelho",
-    "opener": "Tentar explicar anos de dedicação em poucos parágrafos na internet parece tarefa de outro mundo. No dia a dia da consult",
-    "story_format": "digitar",
-    "story_mode": "paralela",
-    "story_title": "Às vezes a gente gasta mais energia explicando o que faz do que fazendo o trabalho em si."
-  },
-  {
     "topic": "Apresentação da consultoria e oferta de diagnóstico gratuito com caso fictício",
     "funnel": "fundo",
     "theme": "azul",
@@ -1735,5 +1720,15 @@
     "story_title": "Plano do sábado",
     "pillar": "leve_fora",
     "angle": "cozinhar sem pressa"
+  },
+  {
+    "topic": "Sinais de confusao no titulo e Sobre do LinkedIn",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 1,
+    "pillar": "linkedin",
+    "angle": "título e Sobre",
+    "reel_formato": "antes_depois",
+    "cover": "Seu perfil mostra o que voce faz?"
   }
 ]

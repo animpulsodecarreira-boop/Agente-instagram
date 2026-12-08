@@ -1,0 +1,24 @@
+{
+ "formato": "antes_depois",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Seu perfil mostra o que voce faz?",
+  "destaque": "perfil",
+  "cenas": [
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Disponivel para o mercado",
+    "antes": "Em transicao",
+    "apoio": "Troque frases vagas por sua funcao real."
+   },
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Gestor de projetos logisticos",
+    "antes": "Profissional dedicado",
+    "apoio": "Escreva exatamente o nome da sua area."
+   }
+  ],
+  "chamada": "Comenta QUERO e eu te mando"
+ }
+}
