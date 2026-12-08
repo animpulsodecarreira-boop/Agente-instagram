@@ -1,0 +1,27 @@
+{
+ "formato": "mito",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Foto e banner dizem tudo na primeira olhada",
+  "destaque": "primeira",
+  "cenas": [
+   {
+    "rotulo": "MITO",
+    "texto": "Capa bonita basta para atrair recrutadores",
+    "apoio": ""
+   },
+   {
+    "rotulo": "VERDADE",
+    "texto": "O topo precisa mostrar sua área exata",
+    "apoio": "Quem busca profissionais lê o título com atenção."
+   },
+   {
+    "rotulo": "NA PRÁTICA",
+    "texto": "Atualize o título com seu cargo atual",
+    "apoio": ""
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}

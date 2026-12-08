@@ -1,0 +1,25 @@
+{
+  "id": "20261208-1911",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 1,
+  "topic": "A primeira impressão gerada pelo topo do perfil no LinkedIn",
+  "caption": "O topo do seu perfil é a primeira coisa que aparece para quem visita sua página. Deixe claro o que você faz sem enrolação. Comente se seu perfil está atualizado.\n\n#transicaodecarreira #recolocacao #linkedin #posicionamentoprofissional #mercadodetrabalho #carreira",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "foto, banner e primeira impressão",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "mito",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "legenda: “enrolação” não está no dicionário (sugestões: enrolarão)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261208-1911/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261208-1911/reel.mp4"
+}
