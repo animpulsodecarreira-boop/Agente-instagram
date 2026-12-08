@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Manias e rituais engraçados da rotina de trabalho",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 0,
-    "format": "time_quiz",
-    "hook": "pergunta bem-humorada que gera identificação",
-    "cta": "pedir para comentar qual opção ou time a pessoa é",
-    "keyword": "QUERO",
-    "cover": "Você é de qual time na rotina de trabalho?",
-    "opener": "A verdade é que todo mundo tem um ritual curioso para conseguir produzir.",
-    "story_format": "digitar",
-    "story_mode": "acompanha",
-    "story_title": "Fechar todas as janelas do computador no fim da semana é puro alívio mental",
-    "pillar": "leve_rotina"
-  },
-  {
     "topic": "Mitos engraçados sobre ter a vida profissional sob controle",
     "funnel": "leve",
     "theme": "azul",
@@ -1732,5 +1716,15 @@
     "story_title": "Mais um curso na gaveta?",
     "pillar": "aprendizado",
     "angle": "escolher o que aprender"
+  },
+  {
+    "topic": "Como explicar lacunas no histórico profissional no currículo",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 0,
+    "pillar": "curriculo",
+    "angle": "lacunas no histórico",
+    "reel_formato": "resposta_rapida",
+    "cover": "Como colocar lacunas no currículo?"
   }
 ]

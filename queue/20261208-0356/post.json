@@ -1,0 +1,32 @@
+{
+  "id": "20261208-0356",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "azul",
+  "variant": 0,
+  "topic": "Como explicar lacunas no histórico profissional no currículo",
+  "caption": "Explicar periodos sem trabalho no curriculo gera duvida em muita gente. Foque no que importa e mantenha o documento direto. Comente se voce tem lacunas no seu historico.\n\n#curriculo #transicaoprofissional #recolocacao #carreira #mercadodetrabalho #curriculoprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "curriculo",
+  "angle": "lacunas no histórico",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "resposta_rapida",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "sem narração: limite de uso da voz do Gemini atingido: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more inf",
+  "revisao": [
+    "cena 1: “Periodos” não está no dicionário (sugestões: períodos)",
+    "cena 1: “nao” não está no dicionário (sugestões: não, no, na)",
+    "cena 2: “experiencias” não está no dicionário (sugestões: experiências, experiencial)",
+    "cena 3: “periodo” não está no dicionário (sugestões: período)",
+    "cena 3: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "legenda: “periodos” não está no dicionário (sugestões: períodos)",
+    "legenda: “curriculo” não está no dicionário (sugestões: currículo)",
+    "legenda: “historico” não está no dicionário (sugestões: histórico, histérico, historio)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261208-0356/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261208-0356/reel.mp4"
+}

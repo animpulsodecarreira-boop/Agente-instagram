@@ -1,0 +1,27 @@
+{
+ "formato": "resposta_rapida",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Como colocar lacunas no currículo?",
+  "destaque": "lacunas",
+  "cenas": [
+   {
+    "rotulo": "RESPOSTA CURTA",
+    "texto": "Coloque o ano de inicio e fim",
+    "apoio": "Periodos sem emprego nao precisam de justificativa longa no papel."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Detalhes excessivos tiram o foco",
+    "apoio": "O recrutador busca ver suas experiencias principais com rapidez."
+   },
+   {
+    "rotulo": "DICA",
+    "texto": "Foque no que aprendeu no periodo",
+    "apoio": "Cursos e projetos extras mostram que voce continuou ativo."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
