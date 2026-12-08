@@ -1,0 +1,44 @@
+{
+  "topic": "Como escolher o que estudar sem cair na armadilha de abraçar o mundo",
+  "funnel": "topo",
+  "theme": "claro",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Estudar mais não vai resolver a falta de foco na sua carreira",
+      "body": "O erro de acumular cursos sem saber para onde ir."
+    },
+    {
+      "kind": "quote",
+      "title": "Quem tenta aprender tudo ao mesmo tempo acaba virando especialista em lugar nenhum.",
+      "body": "Escolher um caminho exige coragem para recusar outras dez opções."
+    },
+    {
+      "kind": "content",
+      "title": "A prateleira infinita de cursos",
+      "body": "Imagine entrar em uma livraria gigante e querer ler todos os livros da primeira prateleira em uma semana. É o que acontece quando a gente compra três cursos na mesma promoção."
+    },
+    {
+      "kind": "content",
+      "title": "O prato cheio que sobra na mesa",
+      "body": "Colocar comida demais no prato não demonstra apetite, só faz sobrar. Nos estudos é igual: excesso de conteúdo acumulado gera peso na consciência e pouco aprendizado real."
+    },
+    {
+      "kind": "list",
+      "title": "Filtros práticos para escolher o próximo tema",
+      "items": [
+        "Olhe para a dor real da sua rotina atual",
+        "Pergunte se isso resolve um problema de hoje",
+        "Confirme se dá para aplicar em até trinta dias",
+        "Conclua um tema antes de abrir a próxima aba"
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Gostou da reflexão?",
+      "body": "Siga o perfil para receber mais dicas práticas de carreira e posicionamento toda semana.",
+      "show_link": false
+    }
+  ]
+}
