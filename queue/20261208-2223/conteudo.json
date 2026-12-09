@@ -1,0 +1,45 @@
+{
+  "topic": "O que fazer nas primeiras semanas de transição de carreira e recolocação",
+  "funnel": "topo",
+  "theme": "escuro",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "3 erros ao recomeçar a carreira",
+      "body": "O que fazer e o que evitar nas primeiras semanas de busca"
+    },
+    {
+      "kind": "versus",
+      "title": "A pressa de mudar tudo de uma vez",
+      "left": "Tentar reescrever o currículo, mudar de área e abordar dez pessoas no primeiro dia.",
+      "left_label": "O ERRO",
+      "right": "Escolher uma única prioridade por dia para não travar com tanta informação.",
+      "right_label": "FAÇA ASSIM"
+    },
+    {
+      "kind": "versus",
+      "title": "Atirar para todos os lados",
+      "left": "Candidatar-se a qualquer vaga que apareça só para ver se alguém chama.",
+      "left_label": "O ERRO",
+      "right": "Mapear o que combina com a sua trajetória e ajustar o perfil profissional com clareza.",
+      "right_label": "FAÇA ASSIM"
+    },
+    {
+      "kind": "list",
+      "title": "Plano simples para começar",
+      "items": [
+        "Organize suas experiências anteriores em um papel",
+        "Defina o tipo de função que faz sentido agora",
+        "Converse com colegas antes de disparar candidaturas",
+        "Ajuste seu perfil no LinkedIn para refletir seu foco"
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ajuda para organizar sua trajetória?",
+      "body": "Comente QUERO abaixo que eu te envio os detalhes para estruturar o seu perfil profissional e dar o próximo passo.",
+      "show_link": false
+    }
+  ]
+}

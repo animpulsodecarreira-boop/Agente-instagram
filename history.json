@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Como reposicionar sua bagagem profissional na transição e a nossa oferta de diagnóstico",
-    "funnel": "fundo",
-    "theme": "geometrico",
-    "variant": 0,
-    "format": "oferta",
-    "hook": "pergunta direta que gera identificação",
-    "cta": "convidar a mandar DM com a palavra {kw}",
-    "keyword": "PERFIL",
-    "cover": "Está difícil resumir sua trajetória sem parecer que começou do zero?",
-    "opener": "A sensação de recomeçar do zero ao buscar um novo caminho profissional quase sempre é ilusória.",
-    "story_format": "nota",
-    "story_mode": "paralela",
-    "story_title": "Sobre rotina e pausas",
-    "pillar": "transicao"
-  },
-  {
     "topic": "Bastidores do método da consultoria de LinkedIn",
     "funnel": "meio",
     "theme": "escuro",
@@ -1720,5 +1704,22 @@
     "angle": "foto, banner e primeira impressão",
     "reel_formato": "mito",
     "cover": "Foto e banner dizem tudo na primeira olhada"
+  },
+  {
+    "topic": "O que fazer nas primeiras semanas de transição de carreira e recolocação",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 2,
+    "format": "erro_correcao",
+    "hook": "número concreto + promessa moderada (sem garantir resultado)",
+    "cta": "convidar a comentar a palavra-chave {kw}",
+    "keyword": "QUERO",
+    "cover": "3 erros ao recomeçar a carreira",
+    "opener": "Segunda-feira de recomeço. Você abre a aba do documento em branco, respira fundo e percebe que não faz ideia de por onde",
+    "story_format": "teaser",
+    "story_mode": "paralela",
+    "story_title": "3 erros ao recomeçar a carreira",
+    "pillar": "transicao",
+    "angle": "o que fazer nas primeiras semanas"
   }
 ]
