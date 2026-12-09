@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Bastidores do método da consultoria de LinkedIn",
-    "funnel": "meio",
-    "theme": "escuro",
-    "variant": 1,
-    "format": "bastidor",
-    "hook": "afirmação contraintuitiva que quebra uma crença comum",
-    "cta": "convidar a responder o story do dia",
-    "keyword": "TITULO",
-    "cover": "Um bom perfil no LinkedIn não nasce na tela do computador",
-    "opener": "A maior parte das pessoas abre o LinkedIn disposta a reescrever o perfil na base da tentativa e erro.",
-    "story_format": "pergunta",
-    "story_mode": "acompanha",
-    "story_title": "Se você pudesse destravar apenas uma parte do seu perfil agora, qual seria?",
-    "pillar": "linkedin"
-  },
-  {
     "topic": "3 respostas que travam sua entrevista e como destravar",
     "funnel": "topo",
     "theme": "claro",
@@ -1721,5 +1705,15 @@
     "story_title": "3 erros ao recomeçar a carreira",
     "pillar": "transicao",
     "angle": "o que fazer nas primeiras semanas"
+  },
+  {
+    "topic": "Perguntas para fazer ao recrutador no fim da entrevista",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 0,
+    "pillar": "entrevista",
+    "angle": "perguntas para fazer ao recrutador",
+    "reel_formato": "pov",
+    "cover": "POV: a entrevista acaba e você só diz obrigado"
   }
 ]

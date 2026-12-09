@@ -1,0 +1,27 @@
+{
+ "formato": "pov",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "POV: a entrevista acaba e você só diz obrigado",
+  "destaque": "entrevista",
+  "cenas": [
+   {
+    "rotulo": "A VIRADA",
+    "texto": "O fim da conversa é o seu momento",
+    "apoio": ""
+   },
+   {
+    "rotulo": "FAÇA ISSO",
+    "texto": "Pergunte sobre os desafios reais da vaga",
+    "apoio": "Exemplo: qual o maior obstáculo do setor hoje."
+   },
+   {
+    "rotulo": "DEPOIS",
+    "texto": "A conversa muda de tom e mostra interesse real",
+    "apoio": "Você entende a rotina antes de aceitar qualquer proposta."
+   }
+  ],
+  "chamada": "Comenta PERFIL e eu te mando"
+ }
+}
