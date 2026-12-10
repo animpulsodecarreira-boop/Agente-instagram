@@ -1,0 +1,27 @@
+{
+ "formato": "antes_de",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Antes de estudar sozinho, confira 3 coisas",
+  "destaque": "estudar sozinho",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Busque quem já passou pelo mesmo",
+    "apoio": "A experiência de outro economiza meses de erro."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Leve suas dúvidas para um mentor",
+    "apoio": "Conversas francas abrem sua visão sobre os problemas."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Compartilhe o que você está aprendendo",
+    "apoio": "Ensinar fixa o conhecimento e gera novas conexões."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
