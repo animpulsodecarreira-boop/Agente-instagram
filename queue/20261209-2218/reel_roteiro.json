@@ -1,0 +1,27 @@
+{
+ "formato": "pergunta_recrutador",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Recrutador pergunta: quais ferramentas você domina?",
+  "destaque": "ferramentas",
+  "cenas": [
+   {
+    "rotulo": "O QUE ELE QUER SABER",
+    "texto": "Se seu vocabulário bate com a vaga",
+    "apoio": "Ele checa os termos que buscou no seu perfil."
+   },
+   {
+    "rotulo": "COMO RESPONDER",
+    "texto": "Cite os programas e métodos que usa",
+    "apoio": "Diga o nome técnico exato de cada um."
+   },
+   {
+    "rotulo": "EVITE",
+    "texto": "Dizer apenas que você aprende tudo rápido",
+    "apoio": "Respostas vagas enfraquecem o seu histórico profissional."
+   }
+  ],
+  "chamada": "Comenta TITULO e eu te mando"
+ }
+}
