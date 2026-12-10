@@ -1,0 +1,53 @@
+{
+  "topic": "Sinais de erro ao contar a história da transição de carreira",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Pare de pedir desculpas pela sua mudança de carreira",
+      "body": "4 sinais de que a forma como você conta sua trajetória está enfraquecendo seu posicionamento."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 1: Você começa falando do que ainda falta",
+      "body": "Em qualquer apresentação, você destaca a pouca prática na área nova antes de mostrar o que domina. Exemplo: 'Ainda não tenho projetos grandes nisso, mas...'.",
+      "highlight": "Apresente o que você entrega, não a lista do que falta."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 2: Você apaga o passado em vez de conectar",
+      "body": "Tratar anos de carreira anterior como tempo perdido deixa um buraco no seu valor. Quem vem do atendimento para tecnologia, por exemplo, já domina a dor real do cliente.",
+      "highlight": "Sua bagagem prévia é diferencial, não estorvo."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 3: O motivo da mudança parece um desabafo",
+      "body": "Dizer que trocou de rumo porque 'a área antiga saturou' soa passivo. O mercado quer saber o que atraiu você para o novo desafio, não só daquilo de que você quis fugir.",
+      "highlight": "Mostre intenção e direção no seu movimento."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 4: Cada espaço conta uma versão diferente",
+      "body": "No perfil você usa um cargo, no currículo foca em outro e na conversa fala como estagiário. Essa oscilação passa insegurança para quem tenta entender seu momento.",
+      "highlight": "Coerência no discurso gera confiança imediata."
+    },
+    {
+      "kind": "check",
+      "title": "Alinhe sua história em 3 pontos",
+      "items": [
+        "Defina o fio condutor que une sua bagagem ao objetivo atual",
+        "Destaque resultados anteriores aplicáveis ao novo cenário",
+        "Mantenha o mesmo foco no currículo e nas conversas"
+      ],
+      "note": "Quem ouve sua trajetória precisa entender a lógica em trinta segundos."
+    },
+    {
+      "kind": "cta",
+      "title": "Construa uma narrativa firme",
+      "body": "Salve este post para consultar quando for atualizar suas apresentações e falar sobre sua mudança profissional.",
+      "show_link": false
+    }
+  ]
+}
