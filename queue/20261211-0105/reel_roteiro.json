@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de improvisar valores se você busca emprego",
+  "destaque": "improvisar valores",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Defina sua faixa mínima e ideal antes.",
+    "apoio": "Pesquise a média de remuneração para o cargo."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Quem sabe o número negocia com firmeza.",
+    "apoio": "Falar com certeza evita aceitar propostas baixas demais."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Anote seus gastos fixos e a meta.",
+    "apoio": "Descubra o menor valor que você aceita receber."
+   }
+  ],
+  "chamada": "Comenta QUERO e eu te mando"
+ }
+}
