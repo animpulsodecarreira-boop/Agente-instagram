@@ -1,0 +1,30 @@
+{
+ "formato": "lista",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "3 erros ao responder fale sobre você",
+  "destaque": "fale sobre você",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Contar a vida desde a infância",
+    "antes": "",
+    "apoio": "O recrutador quer saber da sua trajetória profissional atual."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Ler o currículo inteiro em voz alta",
+    "antes": "",
+    "apoio": "Quem entrevista já leu o papel e busca contexto novo."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Focar apenas em gostos pessoais",
+    "antes": "",
+    "apoio": "Mostre resultados e projetos que conectam com a vaga."
+   }
+  ],
+  "chamada": "Comenta CHECK e eu te mando"
+ }
+}

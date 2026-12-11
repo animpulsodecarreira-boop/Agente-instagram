@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como as palavras-chave no LinkedIn ajudam recrutadores a encontrarem seu perfil e a importância do diagnóstico gratuito",
-    "funnel": "fundo",
-    "theme": "claro",
-    "variant": 0,
-    "format": "oferta",
-    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
-    "cta": "convidar a mandar DM com a palavra {kw}",
-    "keyword": "TITULO",
-    "cover": "Por que o seu perfil não aparece nas buscas de quem contrata?",
-    "opener": "Muitas pessoas capricham na trajetória, mas esquecem que as palavras certas são a ponte para serem encontradas no Linked",
-    "story_format": "chat",
-    "story_mode": "paralela",
-    "story_title": "Dúvida no trabalho",
-    "pillar": "linkedin",
-    "angle": "palavras-chave"
-  },
-  {
     "topic": "Uma música para o fim de semana e desligar da rotina",
     "funnel": "leve",
     "theme": "claro",
@@ -1695,5 +1678,15 @@
     "angle": "preparar a conversa sobre salário",
     "reel_formato": "pare",
     "cover": "Pare de improvisar valores se você busca emprego"
+  },
+  {
+    "topic": "Como responder à pergunta fale sobre você na entrevista",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 2,
+    "pillar": "entrevista",
+    "angle": "'fale sobre você'",
+    "reel_formato": "lista",
+    "cover": "3 erros ao responder fale sobre você"
   }
 ]
