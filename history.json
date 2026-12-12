@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Feriado com fim de semana e a arte de desligar de verdade",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 1,
-    "format": "descanso",
-    "hook": "confissão leve ('ninguém fala, mas...')",
-    "cta": "pedir uma palavra que resuma a semana da pessoa",
-    "keyword": "AJUDA",
-    "cover": "Ninguém fala, mas feriado colado no fim de semana dá até uma ponta de culpa",
-    "opener": "Parece ironia: a gente espera semanas por um feriado colado no sábado e domingo, mas quando ele finalmente chega, o cére",
-    "story_format": "nota",
-    "story_mode": "acompanha",
-    "story_title": "Nota mental de folga prolongada",
-    "pillar": "leve_rotina",
-    "angle": null
-  },
-  {
     "topic": "Sábado de tarde e a arte de descansar sem pressa",
     "funnel": "leve",
     "theme": "azul",
@@ -1681,5 +1664,15 @@
     "story_title": "Você abre a vaga e parece que seu histórico sumiu da tela",
     "pillar": "linkedin",
     "angle": "experiências e conquistas"
+  },
+  {
+    "topic": "Como responder sobre saída anterior na entrevista de emprego",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 2,
+    "pillar": "entrevista",
+    "angle": "como falar de uma saída ou lacuna",
+    "reel_formato": "antes_depois",
+    "cover": "Explicar sua demissão: veja a diferença"
   }
 ]

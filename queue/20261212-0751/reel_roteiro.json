@@ -1,0 +1,24 @@
+{
+ "formato": "antes_depois",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Explicar sua demissão: veja a diferença",
+  "destaque": "Explicar sua demissão",
+  "cenas": [
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Houve reestruturação que encerrou a área.",
+    "antes": "Fui demitido porque cortaram custos lá.",
+    "apoio": "Foque no contexto geral do negócio."
+   },
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Foquei o intervalo em cursos técnicos.",
+    "antes": "Passei meses sem trabalhar procurando vaga.",
+    "apoio": "Mostre como usou o tempo disponível."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
