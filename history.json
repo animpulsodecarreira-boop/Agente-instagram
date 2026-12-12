@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Uma música para o fim de semana e desligar da rotina",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 2,
-    "format": "primeira_semana",
-    "hook": "exagero de brincadeira (deixe claro que é brincadeira)",
-    "cta": "perguntar o que a pessoa vai fazer no fim de semana",
-    "keyword": "TITULO",
-    "cover": "Aviso oficial: proibido pensar em trabalho nos proximos dois dias",
-    "opener": "A unica playlist valida para este momento e aquela que faz a gente esquecer qualquer boleto ou pendencia. O fim de seman",
-    "story_format": "chat",
-    "story_mode": "acompanha",
-    "story_title": "Plano para o sabado",
-    "pillar": "leve_fora",
-    "angle": "uma música para o fim de semana"
-  },
-  {
     "topic": "Domingo à noite vs. segunda cedo",
     "funnel": "leve",
     "theme": "azul",
@@ -1688,5 +1671,15 @@
     "angle": "'fale sobre você'",
     "reel_formato": "lista",
     "cover": "3 erros ao responder fale sobre você"
+  },
+  {
+    "topic": "Como falar sobre conquistas profissionais sem exagerar",
+    "funnel": "topo",
+    "theme": "geometrico",
+    "variant": 0,
+    "pillar": "comunicacao",
+    "angle": "falar de conquistas sem exagero",
+    "reel_formato": "erro",
+    "cover": "O erro nº 1 ao falar de conquistas"
   }
 ]
