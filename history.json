@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Domingo à noite vs. segunda cedo",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 0,
-    "format": "domingo_segunda",
-    "hook": "comparação inesperada entre duas situações",
-    "cta": "convidar a salvar para ler na segunda-feira",
-    "keyword": "CHECK",
-    "cover": "A mente no domingo à noite parece um filme de suspense",
-    "opener": "Se a gente acreditasse em tudo o que a mente inventa no domingo depois das seis da tarde, ninguém nem levantava da cama.",
-    "story_format": "checklist",
-    "story_mode": "paralela",
-    "story_title": "Pequenas vitórias do fim de expediente",
-    "pillar": "leve_descanso",
-    "angle": "domingo sem a ansiedade de segunda"
-  },
-  {
     "topic": "Feriado com fim de semana e a arte de desligar de verdade",
     "funnel": "leve",
     "theme": "claro",
@@ -1681,5 +1664,22 @@
     "angle": "falar de conquistas sem exagero",
     "reel_formato": "erro",
     "cover": "O erro nº 1 ao falar de conquistas"
+  },
+  {
+    "topic": "Como descrever experiências no LinkedIn sem parecer uma lista de tarefas",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 1,
+    "format": "comparativo",
+    "hook": "observação do dia a dia de quem procura emprego",
+    "cta": "fazer uma pergunta que a pessoa responde nos comentários (ex.: qual é a sua maior dúvida sobre o tema?)",
+    "keyword": "TITULO",
+    "cover": "Você abre a vaga e parece que seu histórico sumiu da tela",
+    "opener": "x",
+    "story_format": "teaser",
+    "story_mode": "paralela",
+    "story_title": "Você abre a vaga e parece que seu histórico sumiu da tela",
+    "pillar": "linkedin",
+    "angle": "experiências e conquistas"
   }
 ]

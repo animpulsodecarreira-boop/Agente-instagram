@@ -1,0 +1,41 @@
+{
+  "topic": "Como descrever experiências no LinkedIn sem parecer uma lista de tarefas",
+  "funnel": "topo",
+  "theme": "escuro",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Você abre a vaga e parece que seu histórico sumiu da tela",
+      "body": "Dois profissionais com a mesma bagagem contam a história de formas opostas. Veja a diferença na prática."
+    },
+    {
+      "kind": "versus",
+      "title": "Na hora de resumir a função",
+      "left": "Responsável por atender clientes, preencher relatórios diários e atualizar o sistema interno da equipe.",
+      "left_label": "LISTA DE TAREFAS",
+      "right": "Reduziu o tempo de resposta aos clientes em 30% após reestruturar o fluxo de chamados no sistema.",
+      "right_label": "FOCO NO IMPACTO"
+    },
+    {
+      "kind": "versus",
+      "title": "Ao falar de projetos concluídos",
+      "left": "Participação ativa na implementação de um novo processo interno junto com a liderança.",
+      "left_label": "GENÉRICO",
+      "right": "Liderou a transição da equipe para a nova ferramenta de gestão, concluindo o prazo sem atrasos.",
+      "right_label": "PAPEL CLARO"
+    },
+    {
+      "kind": "content",
+      "title": "Recrutador não busca rotina, busca contexto",
+      "body": "Quem lê seu perfil quer entender o que mudou no setor depois da sua passagem por lá. Diga o desafio que encontrou e como entregou a solução.",
+      "highlight": "O valor está no resultado, não na obrigação contratual."
+    },
+    {
+      "kind": "cta",
+      "title": "Como está o seu perfil hoje?",
+      "body": "Olhando as suas experiências agora: elas parecem mais uma descrição de cargo ou um resumo das suas entregas reais? Conta aqui nos comentários.",
+      "show_link": false
+    }
+  ]
+}
