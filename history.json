@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Sábado de tarde e a arte de descansar sem pressa",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 2,
-    "format": "recomendacao",
-    "hook": "convite para escolher um lado ('time X ou time Y?')",
-    "cta": "convidar a contar nos comentários a situação mais engraçada que já viveu no trabalho (sem citar empresas ou pessoas)",
-    "keyword": "QUERO",
-    "cover": "Time soneca no sofá ou time passeio na rua?",
-    "opener": "Chega essa hora do sábado e parece que o tempo finalmente resolve andar no ritmo certo.",
-    "story_format": "pergunta",
-    "story_mode": "paralela",
-    "story_title": "Qual café ou lanche salva o seu humor numa tarde qualquer?",
-    "pillar": "leve_fora",
-    "angle": null
-  },
-  {
     "topic": "Tradutor sincero das mensagens no grupo do trabalho",
     "funnel": "leve",
     "theme": "claro",
@@ -1674,5 +1657,22 @@
     "angle": "como falar de uma saída ou lacuna",
     "reel_formato": "antes_depois",
     "cover": "Explicar sua demissão: veja a diferença"
+  },
+  {
+    "topic": "Mitos engraçados da primeira semana em um trabalho novo",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 0,
+    "format": "mitos_trabalho",
+    "hook": "comparação inesperada entre duas situações",
+    "cta": "convidar a salvar para ler na segunda-feira",
+    "keyword": "CHECK",
+    "cover": "Entrar em uma empresa nova é como tentar entender a regra de um jogo",
+    "opener": "A sensação de usar crachá novo pela primeira vez mistura a pose de executivo do ano com a leve tontura de quem não sabe ",
+    "story_format": "checklist",
+    "story_mode": "paralela",
+    "story_title": "Kit sobrevivência para segunda de manhã:",
+    "pillar": "leve_mundo",
+    "angle": "a primeira semana em um trabalho novo"
   }
 ]

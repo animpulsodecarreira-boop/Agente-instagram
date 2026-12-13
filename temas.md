@@ -116,10 +116,10 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 
 | Ângulo | Vezes | Última vez |
 |---|---|---|
+| a primeira semana em um trabalho novo | 1 | 2026-12-13 |
 | o grupo do trabalho | 1 | 2026-10-31 |
 | reunião que podia ser mensagem | 1 | 2026-11-28 |
 | segunda-feira | 1 | 2026-11-21 |
-| a primeira semana em um trabalho novo | 0 | - |
 | frases de corporativês | 0 | - |
 | o silêncio na chamada de vídeo | 0 | - |
 

@@ -1,0 +1,48 @@
+{
+  "topic": "Mitos engraçados da primeira semana em um trabalho novo",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Entrar em uma empresa nova é como tentar entender a regra de um jogo",
+      "body": "Enquanto todo mundo joga xadrez, você ainda está descobrindo onde fica o banheiro."
+    },
+    {
+      "kind": "versus",
+      "title": "A teoria versus a prática nos primeiros dias",
+      "left": "O crachá sai com uma foto linda e séria de profissional experiente.",
+      "left_label": "O MITO",
+      "right": "Você trava na catraca porque esqueceu em qual bolso guardou o cartão.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "O primeiro e-mail oficial para o time",
+      "left": "Você escreve um texto impecável, polido e cheio de termos corporativos.",
+      "left_label": "O MITO",
+      "right": "O colega da mesa ao lado responde com um emoji de joinha e um café.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "A famosa reunião de integração",
+      "left": "Você vai anotar cada sigla nova em um caderno com capa de couro.",
+      "left_label": "O MITO",
+      "right": "No minuto dez, você já está tentando decifrar o que significa aquela sopa de letrinas.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "quote",
+      "title": "Sobreviver à primeira semana sem fingir que sabe tudo é uma vitória silenciosa.",
+      "body": "Ninguém espera que você conheça a empresa inteira nos primeiros cinco dias."
+    },
+    {
+      "kind": "cta",
+      "title": "Lembra de alguém que vai começar algo novo?",
+      "body": "Toque no ícone de salvamento para reler esta conversa na segunda-feira e sorrir um pouco.",
+      "show_link": false
+    }
+  ]
+}
