@@ -1,0 +1,43 @@
+{
+  "topic": "Coisas que ninguém avisa na primeira semana de um trabalho novo",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Ninguém fala, mas começar de novo dá um nó na cabeça",
+      "body": "Quatro situações clássicas dos primeiros dias em um lugar novo (e por que tudo bem não ter tudo resolvido logo de cara)."
+    },
+    {
+      "kind": "content",
+      "title": "A senha provisória que não funciona",
+      "body": "Você recebe cinco acessos diferentes, três links com erro e passa a manhã sorrindo enquanto finge ler um arquivo institucional de cem páginas.",
+      "highlight": "Ninguém espera que você decore o sistema no primeiro dia."
+    },
+    {
+      "kind": "content",
+      "title": "A dança dos nomes e das funções",
+      "body": "Apresentam quinze pessoas em dez minutos. Você balança a cabeça com simpatia, grava dois nomes e passa os dias seguintes chamando quase todo mundo de 'oi, tudo bem?'.",
+      "highlight": "Aprender quem é quem leva tempo. Vá com calma."
+    },
+    {
+      "kind": "content",
+      "title": "A pergunta que parece boba demais",
+      "body": "Onde guarda a marmita? Como liga a cafeteira? Pode sentar em qualquer lugar? As dúvidas mais importantes nunca estão no manual oficial de integração.",
+      "highlight": "Perguntar o básico economiza horas de confusão silenciosa."
+    },
+    {
+      "kind": "content",
+      "title": "A sensação de não dominar o ritmo",
+      "body": "Todo mundo fala com abreviações que parecem outro idioma. Dá uma vontade súbita de adivinhar tudo, mas ninguém começa sabendo a dinâmica inteira.",
+      "highlight": "Não ter tudo resolvido agora é a ordem natural das coisas."
+    },
+    {
+      "kind": "cta",
+      "title": "O expediente acabou e o fim de semana chegou",
+      "body": "Deixe as dúvidas pendentes na gaveta e descanse a cabeça. Se você pudesse definir a sua semana em apenas uma palavra, qual seria?",
+      "show_link": false
+    }
+  ]
+}
