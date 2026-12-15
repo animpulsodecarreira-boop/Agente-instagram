@@ -1,0 +1,36 @@
+{
+  "topic": "Como receber e usar feedback sem levar para o lado pessoal",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Feedback no trabalho parece exame de sangue ou manual de instrução?",
+      "body": "A maioria das pessoas recebe um retorno como se fosse um diagnóstico definitivo sobre quem elas são."
+    },
+    {
+      "kind": "content",
+      "title": "Ouvir não significa concordar na hora",
+      "body": "Quando alguém aponta uma falha na sua entrega, a reação imediata costuma ser a defesa. Em vez de rebater na reunião, anote o ponto e avalie com calma meia hora depois.",
+      "highlight": "Separe o que você fez de quem você é."
+    },
+    {
+      "kind": "quote",
+      "title": "Feedback vago não ajuda ninguém a melhorar.",
+      "body": "Se o retorno for genérico, peça um exemplo prático da última semana para entender o que realmente precisa mudar."
+    },
+    {
+      "kind": "content",
+      "title": "Filtre o que serve para o seu próximo passo",
+      "body": "Nem todo comentário tem a mesma relevância. Guarde as orientações sobre comportamento e processo, descarte implicâncias e foque no ajuste fino das suas entregas.",
+      "highlight": "A mesma clareza vale para como você apresenta seus resultados."
+    },
+    {
+      "kind": "cta",
+      "title": "Conhece alguém em busca de recolocação?",
+      "body": "Mande este post para quem está participando de processos e precisa lidar melhor com as respostas do mercado.",
+      "show_link": false
+    }
+  ]
+}
