@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Dia das bruxas e o descanso no fim de semana",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 1,
-    "format": "pergunta_leve",
-    "hook": "observação engraçada do dia a dia no trabalho",
-    "cta": "convidar a marcar ou mandar para um colega que se identifica",
-    "keyword": "TITULO",
-    "cover": "Qual monstro assombra o seu fim de semana?",
-    "opener": "A verdade é que descansar de verdade deveria contar como habilidade essencial no currículo da vida. Quem foi que invento",
-    "story_format": "digitar",
-    "story_mode": "paralela",
-    "story_title": "A unica bruxaria que a gente queria dominar agora era a arte de sumir com os boletos",
-    "pillar": "leve_descanso",
-    "angle": null
-  },
-  {
     "topic": "leve: rituais e manias engraçadas do expediente",
     "funnel": "leve",
     "theme": "claro",
@@ -1674,5 +1657,15 @@
     "story_title": "Qual detalhe bobo você demorou semanas para descobrir no trabalho?",
     "pillar": "leve_carreira",
     "angle": "não ter tudo resolvido"
+  },
+  {
+    "topic": "Tamanho ideal do resumo profissional no currículo",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 0,
+    "pillar": "curriculo",
+    "angle": "resumo profissional",
+    "reel_formato": "resposta_rapida",
+    "cover": "Qual o tamanho ideal do resumo no currículo?"
   }
 ]
