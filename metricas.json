@@ -1121,34 +1121,34 @@
     "follow_type": {
      "partes": {
       "FOLLOWER": 59,
-      "NON_FOLLOWER": 305
+      "NON_FOLLOWER": 306
      },
-     "total": 362
+     "total": 363
     },
     "superficie": {
      "partes": {
       "CAROUSEL_CONTAINER": 19,
-      "REEL": 326,
+      "REEL": 328,
       "STORY": 143
      },
-     "total": 362
+     "total": 363
     }
    },
    "7": {
     "follow_type": {
      "partes": {
-      "FOLLOWER": 27,
-      "NON_FOLLOWER": 46
+      "FOLLOWER": 29,
+      "NON_FOLLOWER": 60
      },
-     "total": 73
+     "total": 89
     },
     "superficie": {
      "partes": {
       "CAROUSEL_CONTAINER": 10,
-      "REEL": 73,
+      "REEL": 89,
       "STORY": 7
      },
-     "total": 73
+     "total": 89
     }
    }
   }
