@@ -1,0 +1,37 @@
+{
+  "topic": "Bastidores do método: alinhamento de mensagens a recrutadores no LinkedIn",
+  "funnel": "meio",
+  "theme": "azul",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "O que a gente analisa antes de mandar uma mensagem para recrutador",
+      "body": "Não é apenas o texto do recado. Existe uma lógica de bastidores que define se você recebe retorno ou silêncio."
+    },
+    {
+      "kind": "content",
+      "title": "Etapa 1: A checagem do perfil de apoio",
+      "body": "A primeira ação de quem recebe seu contato é clicar na sua foto. Se o título e o resumo não mostram logo o que você resolve, o texto da conversa perde o impacto imediatamente.",
+      "highlight": "O perfil precisa sustentar a promessa do contato."
+    },
+    {
+      "kind": "content",
+      "title": "Etapa 2: A busca pelo gancho em comum",
+      "body": "Na consultoria, ensinamos a fugir do envio em massa. Analisamos a atuação da empresa e definimos um ponto real de contato. Uma linha sobre o contexto vale mais do que cinco parágrafos genéricos.",
+      "highlight": "Personalizar é entender o momento da empresa."
+    },
+    {
+      "kind": "content",
+      "title": "Etapa 3: O corte do excesso",
+      "body": "Revisamos o rascunho cortando rodeios e pedidos de desculpa. Uma mensagem funcional cabe inteira na tela do celular: quem você é, o objetivo da conversa e uma pergunta simples para fechar.",
+      "highlight": "Objetividade demonstra respeito pelo tempo do outro."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer destravar suas conversas profissionais?",
+      "body": "Na consultoria, alinhamos seu perfil e estruturamos sua abordagem para você conversar com segurança. Envie uma DM com a palavra AJUDA para entender os próximos passos.",
+      "show_link": false
+    }
+  ]
+}

@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Coisas que ninguém avisa sobre a semana com 4 dias úteis",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 1,
-    "format": "primeira_semana",
-    "hook": "confissão leve ('ninguém fala, mas...')",
-    "cta": "pedir uma palavra que resuma a semana da pessoa",
-    "keyword": "QUERO",
-    "cover": "Ninguém fala, mas a semana com 4 dias úteis tem seus mistérios",
-    "opener": "Ninguém avisa que encolher a semana útil em quatro dias parece uma ótima ideia até o relógio começar a correr o dobro do",
-    "story_format": "chat",
-    "story_mode": "acompanha",
-    "story_title": "Feriado e confusão mental",
-    "pillar": "leve_carreira",
-    "angle": null
-  },
-  {
     "topic": "Reorganizar a rotina de busca na transição e recolocação de carreira usando método de consultoria",
     "funnel": "meio",
     "theme": "geometrico",
@@ -1653,5 +1636,22 @@
     "angle": "pedir tempo para decidir",
     "reel_formato": "pov",
     "cover": "POV: você recebeu uma proposta e travou"
+  },
+  {
+    "topic": "Bastidores do método: alinhamento de mensagens a recrutadores no LinkedIn",
+    "funnel": "meio",
+    "theme": "azul",
+    "variant": 1,
+    "format": "bastidor",
+    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
+    "cta": "convidar a mandar uma DM com a palavra {kw}",
+    "keyword": "AJUDA",
+    "cover": "O que a gente analisa antes de mandar uma mensagem para recrutador",
+    "opener": "Você gasta vinte minutos lapidando um texto simpático, aperta enviar e a conversa morre no vácuo.",
+    "story_format": "teaser",
+    "story_mode": "paralela",
+    "story_title": "O que a gente analisa antes de mandar uma mensagem para recrutador",
+    "pillar": "linkedin",
+    "angle": "mensagens a recrutadores"
   }
 ]
