@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como funciona o método de bastidores da consultoria de LinkedIn focado em mensagens a recrutadores",
-    "funnel": "meio",
-    "theme": "claro",
-    "variant": 1,
-    "format": "bastidor",
-    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
-    "cta": "convidar a comentar a dúvida para virar tema de um próximo post",
-    "keyword": "PERFIL",
-    "cover": "Pare de enviar mensagens para recrutadores sem antes ajustar esta base",
-    "opener": "Abordar quem decide contratar sem uma estratégia clara de posicionamento costuma gerar apenas vácuo nas respostas. No di",
-    "story_format": "riscar",
-    "story_mode": "paralela",
-    "story_title": "Mensagem para recrutador",
-    "pillar": "linkedin",
-    "angle": "mensagens a recrutadores"
-  },
-  {
     "topic": "Épocas para procurar emprego",
     "funnel": "topo",
     "theme": "azul",
@@ -1639,5 +1622,22 @@
     "angle": "rede de contatos",
     "reel_formato": "antes_de",
     "cover": "Antes de mandar mensagem, confira 3 coisas"
+  },
+  {
+    "topic": "Primeiros minutos da conversa com o recrutador",
+    "funnel": "meio",
+    "theme": "claro",
+    "variant": 1,
+    "format": "caso_hipotetico",
+    "hook": "pergunta direta que gera identificação",
+    "cta": "convidar a responder o story do dia",
+    "keyword": "QUERO",
+    "cover": "Imagine abrir a chamada e travar: já passou por isso?",
+    "opener": "A tela liga, o recrutador sorri e pede um resumo rápido da sua história.",
+    "story_format": "teaser",
+    "story_mode": "acompanha",
+    "story_title": "Imagine abrir a chamada e travar: já passou por isso?",
+    "pillar": "entrevista",
+    "angle": "primeiros minutos da conversa"
   }
 ]

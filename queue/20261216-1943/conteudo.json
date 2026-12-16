@@ -1,0 +1,42 @@
+{
+  "topic": "Primeiros minutos da conversa com o recrutador",
+  "funnel": "meio",
+  "theme": "claro",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Imagine abrir a chamada e travar: já passou por isso?",
+      "body": "Aquele início descontraído parece leve, mas define o tom de todo o resto da entrevista."
+    },
+    {
+      "kind": "content",
+      "title": "O exemplo da Mariana na abertura",
+      "body": "Exemplo fictício: Mariana começou tentando resumir 12 anos em dois minutos. Falou rápido, atropelou datas e terminou sem fôlego antes da primeira pergunta técnica.",
+      "highlight": "Quem tenta falar tudo de uma vez parece inseguro, não experiente."
+    },
+    {
+      "kind": "content",
+      "title": "O que nós ajustamos no método",
+      "body": "Nos bastidores da consultoria, analisamos a gravação simulada dela. O erro não era falta de bagagem: era tentar provar competência logo no primeiro minuto de conversa.",
+      "highlight": "Os minutos iniciais criam conexão. O currículo entra depois."
+    },
+    {
+      "kind": "content",
+      "title": "Como ficou o novo começo",
+      "body": "Mariana passou a usar três blocos diretos: o papel atual, o foco de atuação recente e por que aquela vaga fazia sentido para ela. Tudo calmo e em menos de um minuto.",
+      "highlight": "A conversa começou tranquila e o recrutador conduziu o resto com interesse."
+    },
+    {
+      "kind": "quote",
+      "title": "Os primeiros minutos são um teste de calma, não de memória.",
+      "body": "Quem domina a própria trajetória não precisa correr para falar tudo de uma vez."
+    },
+    {
+      "kind": "cta",
+      "title": "Como você costuma abrir suas entrevistas?",
+      "body": "Abri uma pergunta no story de hoje sobre os primeiros minutos da conversa. Passa lá para me contar qual costuma ser a sua maior dificuldade!",
+      "show_link": false
+    }
+  ]
+}
