@@ -1,0 +1,27 @@
+{
+ "formato": "pergunta_recrutador",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Recrutador pergunta: como você lida com interrupções",
+  "destaque": "interrupções",
+  "cenas": [
+   {
+    "rotulo": "O QUE ELE QUER SABER",
+    "texto": "Sua capacidade de focar no essencial",
+    "apoio": "Como você protege seu tempo de entrega."
+   },
+   {
+    "rotulo": "COMO RESPONDER",
+    "texto": "Separe blocos de tempo para cada tarefa",
+    "apoio": "Mostre que você organiza as demandas do dia."
+   },
+   {
+    "rotulo": "EVITE",
+    "texto": "Dizer que faz tudo ao mesmo tempo",
+    "apoio": ""
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
