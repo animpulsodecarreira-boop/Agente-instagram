@@ -1,0 +1,27 @@
+{
+ "formato": "pov",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "POV: você recebeu uma proposta e travou",
+  "destaque": "travou",
+  "cenas": [
+   {
+    "rotulo": "A VIRADA",
+    "texto": "Pedir tempo para avaliar é normal",
+    "apoio": "Ninguém precisa responder no susto da ligação."
+   },
+   {
+    "rotulo": "FAÇA ISSO",
+    "texto": "Agradeça e combine uma data final",
+    "apoio": "Peça dois dias para analisar a proposta com calma."
+   },
+   {
+    "rotulo": "DEPOIS",
+    "texto": "Você avalia o pacote com calma",
+    "apoio": "E decide sem a pressão do momento."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
