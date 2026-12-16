@@ -1151,6 +1151,42 @@
      "total": 89
     }
    }
+  },
+  "2026-12-15": {
+   "28": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 56,
+      "NON_FOLLOWER": 227
+     },
+     "total": 284
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 17,
+      "REEL": 278,
+      "STORY": 39
+     },
+     "total": 284
+    }
+   },
+   "7": {
+    "follow_type": {
+     "partes": {
+      "FOLLOWER": 33,
+      "NON_FOLLOWER": 61
+     },
+     "total": 93
+    },
+    "superficie": {
+     "partes": {
+      "CAROUSEL_CONTAINER": 10,
+      "REEL": 91,
+      "STORY": 14
+     },
+     "total": 93
+    }
+   }
   }
  },
  "midias": {
