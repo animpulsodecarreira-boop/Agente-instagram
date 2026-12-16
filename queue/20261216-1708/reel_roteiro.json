@@ -1,0 +1,27 @@
+{
+ "formato": "antes_de",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Antes de mandar mensagem, confira 3 coisas",
+  "destaque": "mensagem",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Veja a foto principal",
+    "apoio": "O rosto precisa aparecer bem e sem corte."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Leia seu título atual",
+    "apoio": "Ele diz exatamente o que voce faz hoje."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Confira sua ultima experiencia",
+    "apoio": "Mostra onde voce esta e sua funcao."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}
