@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de repetir o currículo na mensagem",
+  "destaque": "mensagem",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Diga seu ponto forte em uma linha",
+    "apoio": "Conecte sua experiência direto com a vaga."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "O recrutador lê dezenas de textos",
+    "apoio": "Ir direto ao ponto mostra clareza e foco."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Resuma seu histórico em duas frases",
+    "apoio": "Deixe o documento completo para os detalhes."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
