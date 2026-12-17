@@ -1,0 +1,41 @@
+{
+  "topic": "Como avaliar uma proposta de trabalho com segurança",
+  "funnel": "topo",
+  "theme": "escuro",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "A proposta chegou e o coração acelera. Mas calma antes de assinar",
+      "body": "Nem toda oferta que brilha na tela resolve o que você precisa."
+    },
+    {
+      "kind": "check",
+      "title": "Antes de dizer sim, passe por este filtro rápido",
+      "items": [
+        "O salário cobre suas contas sem mágica",
+        "O formato de trabalho cabe na sua rotina",
+        "As expectativas do gestor fazem sentido"
+      ],
+      "note": "Se faltar um item, vale negociar antes."
+    },
+    {
+      "kind": "content",
+      "title": "O papel aceita tudo, mas a sua rotina cobra o preço",
+      "body": "Olhe além do número da folha de pagamento. Pergunte-se se o horário e o modelo de trabalho respeitam o seu tempo fora da tela.",
+      "highlight": "Dinheiro não recompensa burnout."
+    },
+    {
+      "kind": "content",
+      "title": "Quem vai liderar você no dia a dia",
+      "body": "Entender quem será seu gestor imediato importa mais do que a marca da empresa. Alinhe expectativas e descubra como a liderança lida com erros e prazos.",
+      "highlight": "Chefe difícil estraga qualquer vaga."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer receber mais dicas para negociar com segurança?",
+      "body": "Siga o perfil para não perder os próximos conteúdos sobre carreira e mercado.",
+      "show_link": false
+    }
+  ]
+}

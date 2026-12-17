@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como lidar com nervosismo na hora da entrevista",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 2,
-    "format": "domingo_segunda",
-    "hook": "convite para escolher um lado ('time X ou time Y?')",
-    "cta": "convidar a contar nos comentários a situação mais engraçada que já viveu no trabalho (sem citar empresas ou pessoas)",
-    "keyword": "PERFIL",
-    "cover": "Time domingo à noite ou time segunda cedo?",
-    "opener": "Quem inventou que a semana precisa começar logo depois de um domingo tão curto deveria receber uma multa moral. Parece q",
-    "story_format": "checklist",
-    "story_mode": "paralela",
-    "story_title": "Checklist mental para este domingo:",
-    "pillar": "leve_mundo",
-    "angle": null
-  },
-  {
     "topic": "Como transformamos uma mensagem enviada a uma rede de contatos para gerar conversas reais no LinkedIn",
     "funnel": "meio",
     "theme": "escuro",
@@ -1625,5 +1608,22 @@
     "angle": "título e Sobre",
     "reel_formato": "lista",
     "cover": "3 sinais de confusao no titulo e Sobre do LinkedIn"
+  },
+  {
+    "topic": "Como avaliar uma proposta de trabalho com segurança",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 1,
+    "format": "checklist",
+    "hook": "afirmação contraintuitiva que quebra uma crença comum",
+    "cta": "convidar a seguir o perfil para a próxima dica",
+    "keyword": "PERFIL",
+    "cover": "A proposta chegou e o coração acelera. Mas calma antes de assinar",
+    "opener": "Chega a proposta e a vontade é aceitar na mesma hora só para garantir o sim. Respira fundo e olha para os detalhes antes",
+    "story_format": "teaser",
+    "story_mode": "paralela",
+    "story_title": "A proposta chegou e o coração acelera. Mas calma antes de assinar",
+    "pillar": "negociacao",
+    "angle": "avaliar uma proposta"
   }
 ]
