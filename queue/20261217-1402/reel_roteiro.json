@@ -1,0 +1,27 @@
+{
+ "formato": "lista",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "3 sinais de confusao no titulo e Sobre do LinkedIn",
+  "destaque": "confusao",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Titulo com tres cargos diferentes",
+    "apoio": "Quem le nao entende qual e a sua especialidade principal."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Resumo que parece biografia pessoal",
+    "apoio": "Recrutador quer saber o problema que voce resolve no trabalho."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Frases feitas sem dados reais",
+    "apoio": "Mostrar resultados concretos da sua rotina traz clareza imediata."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}

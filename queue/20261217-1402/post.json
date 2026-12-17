@@ -1,0 +1,28 @@
+{
+  "id": "20261217-1402",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 0,
+  "topic": "Sinais de confusao no titulo e Sobre do LinkedIn",
+  "caption": "Manter o perfil claro ajuda quem bate o olho a entender seu valor rapidamente. Comente abaixo qual parte do seu perfil gera mais duvida.\n\n#transicaoprofissional #recolocacao #mercadodetrabalho #carreira #linkedin #curriculo #posicionamentoprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "título e Sobre",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "lista",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “confusao” não está no dicionário (sugestões: confusão, confuso, confusa)",
+    "cena 1: “tres” não está no dicionário (sugestões: três, teres, trás)",
+    "cena 1: “nao” não está no dicionário (sugestões: não, no, na)",
+    "cena 2: “voce” não está no dicionário (sugestões: você, doce, vice)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261217-1402/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261217-1402/reel.mp4"
+}
