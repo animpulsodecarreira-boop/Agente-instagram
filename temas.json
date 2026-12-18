@@ -426,10 +426,11 @@
   },
   "aprendizado": {
     "aprender fazendo": {
-      "vezes": 1,
-      "ultima": "2026-11-11",
+      "vezes": 2,
+      "ultima": "2026-12-17",
       "topicos": [
-        "Desenvolvimento e aprendizado contínuo através da prática"
+        "Desenvolvimento e aprendizado contínuo através da prática",
+        "Aprender uma nova ferramenta praticando no trabalho"
       ]
     },
     "transformar curso em resultado visível": {

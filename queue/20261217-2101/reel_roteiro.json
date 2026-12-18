@@ -1,0 +1,27 @@
+{
+ "formato": "erro",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "O erro nº 1 ao aprender algo novo",
+  "destaque": "erro",
+  "cenas": [
+   {
+    "rotulo": "O ERRO",
+    "texto": "Ver aulas antes de abrir o programa",
+    "apoio": ""
+   },
+   {
+    "rotulo": "POR QUE ATRAPALHA",
+    "texto": "A teoria some se não for usada",
+    "apoio": ""
+   },
+   {
+    "rotulo": "CORRIJA ASSIM",
+    "texto": "Abra a ferramenta e faça um teste hoje",
+    "apoio": "Aprenda resolvendo um problema real do seu dia a dia."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
