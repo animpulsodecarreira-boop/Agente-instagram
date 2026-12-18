@@ -1,0 +1,39 @@
+{
+  "topic": "Diagnóstico do LinkedIn focado em foto, banner e primeira impressão",
+  "funnel": "fundo",
+  "theme": "geometrico",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "3 segundos para o recrutador decidir se continua no seu perfil",
+      "body": "O topo da sua página diz muito antes de qualquer linha de texto."
+    },
+    {
+      "kind": "content",
+      "title": "Para quem é esta análise",
+      "body": "Para quem sente que o perfil está invisível, envia currículos e não vê retorno, ou mudou de área e precisa mostrar a nova direção com clareza."
+    },
+    {
+      "kind": "list",
+      "title": "O que você recebe no diagnóstico",
+      "items": [
+        "Avaliação da foto e do banner atual",
+        "Análise de clareza do seu título profissional",
+        "Revisão da primeira impressão do seu perfil",
+        "Sugestões práticas de melhoria imediata"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "Como funciona o processo",
+      "body": "Você se inscreve, nossa equipe analisa o seu topo do LinkedIn e entrega um panorama direto com pontos de atenção e ajustes para o seu posicionamento."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ver o seu perfil com outros olhos?",
+      "body": "Comente a palavra TITULO aqui embaixo que eu te envio o link para garantir o seu diagnóstico gratuito.",
+      "show_link": true
+    }
+  ]
+}

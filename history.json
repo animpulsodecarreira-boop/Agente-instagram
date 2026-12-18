@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Sexta feira",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 0,
-    "format": "descanso",
-    "hook": "pergunta bem-humorada que gera identificação",
-    "cta": "pedir para comentar qual opção ou time a pessoa é",
-    "keyword": "TITULO",
-    "cover": "Afinal, o que acontece com o cérebro assim que a sexta-feira chega?",
-    "opener": "A sensação de fechar a aba de trabalho na sexta-feira deveria vir com direito a fogos de artifício. De repente, os probl",
-    "story_format": "nota",
-    "story_mode": "acompanha",
-    "story_title": "Modo Sexta",
-    "pillar": "leve_fora",
-    "angle": null
-  },
-  {
     "topic": "Como tamanho e formato do currículo ajudam na clareza da candidatura",
     "funnel": "meio",
     "theme": "azul",
@@ -1611,5 +1594,22 @@
     "angle": "lidar com a ansiedade da busca",
     "reel_formato": "antes_depois",
     "cover": "Busca por emprego: veja a diferença"
+  },
+  {
+    "topic": "Diagnóstico do LinkedIn focado em foto, banner e primeira impressão",
+    "funnel": "fundo",
+    "theme": "geometrico",
+    "variant": 1,
+    "format": "oferta",
+    "hook": "número concreto + promessa moderada (sem garantir resultado)",
+    "cta": "convidar a comentar {kw} para receber o diagnóstico",
+    "keyword": "TITULO",
+    "cover": "3 segundos para o recrutador decidir se continua no seu perfil",
+    "opener": "Você abre o perfil de alguém e repara logo na foto e na imagem de fundo antes de ler qualquer palavra. Com quem avalia a",
+    "story_format": "pergunta",
+    "story_mode": "acompanha",
+    "story_title": "Qual foi a última vez que você olhou para a sua foto e banner do LinkedIn com calma?",
+    "pillar": "linkedin",
+    "angle": "foto, banner e primeira impressão"
   }
 ]
