@@ -1,0 +1,24 @@
+{
+ "formato": "antes_depois",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Busca por emprego: veja a diferença",
+  "destaque": "diferença",
+  "cenas": [
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Olhar as vagas o dia inteiro",
+    "antes": "Ficar checando o status das vagas a cada hora",
+    "apoio": "Defina horários fixos para olhar as mensagens."
+   },
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Focar só no que dá para controlar",
+    "antes": "Esperar a resposta da empresa para seguir o dia",
+    "apoio": "Cuide da sua rotina fora da busca."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "20261218-1336",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "azul",
+  "variant": 0,
+  "topic": "Controlar a ansiedade na busca por emprego",
+  "caption": "A espera por um retorno gera desgaste no dia a dia. Organizar sua rotina ajuda a manter o foco. Comente como você lida com a espera.\n\n#recolocacao #transicaodecarreira #buscadeemprego #carreira #rotinprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "transicao",
+  "angle": "lidar com a ansiedade da busca",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "antes_depois",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 1: “checando” não está no dicionário (sugestões: chegando, chocando)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261218-1336/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261218-1336/reel.mp4"
+}
