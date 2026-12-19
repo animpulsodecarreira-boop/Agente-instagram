@@ -1,0 +1,49 @@
+{
+  "topic": "Domingo à noite vs. segunda cedo na trilha sonora",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Time música calma no domingo ou time trilha de ação na segunda?",
+      "body": "O som que toca no seu fone entrega exatamente o clima de cada momento da semana."
+    },
+    {
+      "kind": "versus",
+      "title": "A trilha sonora de fundo",
+      "left": "Acústico bem suave, violão baixinho e a doce ilusão de que a noite vai durar para sempre.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "Batida acelerada no volume máximo para convencer o cérebro a despertar de vez.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "versus",
+      "title": "O ritmo na cozinha",
+      "left": "Chá preparado em câmera lenta ao som de uma melodia tranquila para desacelerar o corpo.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "Café passado às pressas enquanto a playlist de foco tenta fazer algum milagre.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "versus",
+      "title": "A reação aos alertas sonoros",
+      "left": "Celular esquecido longe e silêncio absoluto para manter a tranquilidade por perto.",
+      "left_label": "DOMINGO À NOITE",
+      "right": "O primeiro bip de notificação soando alto como se fosse um alarme de incêndio.",
+      "right_label": "SEGUNDA CEDO"
+    },
+    {
+      "kind": "content",
+      "title": "Um respiro antes da largada",
+      "body": "Trocar de marcha faz parte do ciclo, mas ninguém precisa começar a semana em ritmo de maratona. Escolha uma música que te faça bem e comece no seu tempo.",
+      "highlight": "O compasso quem escolhe é você."
+    },
+    {
+      "kind": "cta",
+      "title": "E por aí, como funciona?",
+      "body": "Conta aqui nos comentários: qual foi a situação mais engraçada que você já viveu no trabalho logo no início da semana?",
+      "show_link": false
+    }
+  ]
+}

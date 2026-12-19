@@ -138,9 +138,9 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 
 | Ângulo | Vezes | Última vez |
 |---|---|---|
+| uma música para o fim de semana | 2 | 2026-12-19 |
 | caminhar sem fone | 1 | 2026-11-22 |
 | cozinhar sem pressa | 1 | 2026-12-06 |
 | pequenas coisas pelas quais agradecer | 1 | 2026-11-01 |
 | reencontrar alguém | 1 | 2026-11-29 |
 | um hobby novo | 1 | 2026-11-08 |
-| uma música para o fim de semana | 1 | 2026-10-31 |
