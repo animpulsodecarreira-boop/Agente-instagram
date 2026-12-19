@@ -1,0 +1,27 @@
+{
+ "formato": "resposta_rapida",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Como usar termos técnicos no LinkedIn?",
+  "destaque": "termos técnicos",
+  "cenas": [
+   {
+    "rotulo": "RESPOSTA CURTA",
+    "texto": "Use os termos da sua área no perfil",
+    "apoio": "Quem contrata busca por nomes específicos de ferramentas."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Buscas por cargo usam jargão técnico",
+    "apoio": "Se faltar a palavra exata, o perfil fica de fora."
+   },
+   {
+    "rotulo": "DICA",
+    "texto": "Espalhe as palavras chave no seu título",
+    "apoio": "Coloque o que você domina nas experiências recentes."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}

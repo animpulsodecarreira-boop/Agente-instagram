@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como tamanho e formato do currículo ajudam na clareza da candidatura",
-    "funnel": "meio",
-    "theme": "azul",
-    "variant": 0,
-    "format": "caso_hipotetico",
-    "hook": "afirmação contraintuitiva que quebra uma crença comum",
-    "cta": "convidar a responder o story do dia",
-    "keyword": "PERFIL",
-    "cover": "Mais páginas nunca significaram mais clareza para quem lê",
-    "opener": "Resumir uma trajetória inteira em poucas páginas costuma gerar aquela dúvida sobre o que deixar de fora. No dia a dia da",
-    "story_format": "pergunta",
-    "story_mode": "acompanha",
-    "story_title": "Quantas páginas tem o seu currículo hoje em dia?",
-    "pillar": "curriculo",
-    "angle": "tamanho e formato"
-  },
-  {
     "topic": "Foto, banner e primeira impressão no LinkedIn e oferta do diagnóstico gratuito",
     "funnel": "fundo",
     "theme": "geometrico",
@@ -1611,5 +1594,15 @@
     "story_title": "Qual foi a última vez que você olhou para a sua foto e banner do LinkedIn com calma?",
     "pillar": "linkedin",
     "angle": "foto, banner e primeira impressão"
+  },
+  {
+    "topic": "Uso de termos técnicos e vocabulário da sua área no LinkedIn para ser encontrado",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 2,
+    "pillar": "linkedin",
+    "angle": "palavras-chave",
+    "reel_formato": "resposta_rapida",
+    "cover": "Como usar termos técnicos no LinkedIn?"
   }
 ]
