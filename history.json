@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Descanso, recarga de energia no fim de semana e o hábito de dormir sem alarme",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 1,
-    "format": "recomendacao",
-    "hook": "observação engraçada do dia a dia no trabalho",
-    "cta": "convidar a marcar ou mandar para um colega que se identifica",
-    "keyword": "CHECK",
-    "cover": "A única tecnologia de ponta que a gente quer ver no sábado de manhã é o botão de soneca",
-    "opener": "Parece exagero, mas a sensação de programar o alarme para tocar apenas no dia seguinte é uma das pequenas alegrias da vi",
-    "story_format": "pergunta",
-    "story_mode": "paralela",
-    "story_title": "Qual foi a última vez que você acordou sem alarme e sem nenhuma pressa?",
-    "pillar": "leve_descanso",
-    "angle": "dormir sem alarme"
-  },
-  {
     "topic": "Tradutor sincero do que a mesa de trabalho diz sobre você",
     "funnel": "leve",
     "theme": "claro",
@@ -1604,5 +1587,22 @@
     "story_title": "A melhor resposta para um imprevisto de trabalho ainda é respirar fundo",
     "pillar": "leve_fora",
     "angle": "uma música para o fim de semana"
+  },
+  {
+    "topic": "Pequenas manias e rituais do trabalho sob o ângulo de mensagens que poderiam ser e-mails",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 0,
+    "format": "descanso",
+    "hook": "pergunta bem-humorada que gera identificação",
+    "cta": "pedir para comentar qual opção ou time a pessoa é",
+    "keyword": "PERFIL",
+    "cover": "Aviso prévio: o assunto de hoje caberia perfeitamente em duas linhas",
+    "opener": "Sabe aquele e-mail que começa com \"espero que este e-mail te encontre bem\" mas a única coisa que você quer é um café? A ",
+    "story_format": "teaser",
+    "story_mode": "acompanha",
+    "story_title": "Se essa conversa fosse um e-mail, teria três linhas e um pedido de café",
+    "pillar": "leve_rotina",
+    "angle": "mensagem que poderia ser um e-mail"
   }
 ]

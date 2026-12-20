@@ -1,0 +1,40 @@
+{
+  "topic": "Pequenas manias e rituais do trabalho sob o ângulo de mensagens que poderiam ser e-mails",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Aviso prévio: o assunto de hoje caberia perfeitamente em duas linhas",
+      "body": "Sabe aquela mensagem de trabalho que precisava mesmo de uma introdução longa? Pois é."
+    },
+    {
+      "kind": "list",
+      "title": "Três hábitos para recarregar as energias",
+      "items": [
+        "Fechar o bloco de notas e ir tomar uma água",
+        "Olhar pela janela por dois minutos sem culpa",
+        "Ignorar a aba de notificações por um instante"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "O poder de fechar o que está aberto",
+      "body": "A gente acumula tantas abas na cabeça e na tela que esquece que o cérebro também precisa de um botão de reiniciar.",
+      "highlight": "Menos ruído, mais respiro."
+    },
+    {
+      "kind": "content",
+      "title": "A pausa que não estava na agenda",
+      "body": "Parar cinco minutos para tomar um café morno enquanto olha para o nada não é perda de tempo. É o intervalo que mantém a sanidade.",
+      "highlight": "Respirar faz parte do expediente."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual dessas pequenas pausas faz parte da sua rotina?",
+      "body": "Conta aqui nos comentários se você é do time do café sem pressa ou da pausa para olhar o horizonte.",
+      "show_link": false
+    }
+  ]
+}
