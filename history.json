@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Tradutor sincero do que a mesa de trabalho diz sobre você",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 2,
-    "format": "tradutor_corporativo",
-    "hook": "exagero de brincadeira (deixe claro que é brincadeira)",
-    "cta": "perguntar o que a pessoa vai fazer no fim de semana",
-    "keyword": "AJUDA",
-    "cover": "Cientistas afirmam: sua mesa de trabalho revela todos os seus segredos",
-    "opener": "Dizem que o ambiente de trabalho reflete a mente, mas às vezes ele reflete apenas a quantidade de café necessária para c",
-    "story_format": "digitar",
-    "story_mode": "acompanha",
-    "story_title": "A melhor decoração para qualquer mesa de trabalho é um fim de semana inteiro pela frente",
-    "pillar": "leve_rotina",
-    "angle": "o que a mesa diz sobre a pessoa"
-  },
-  {
     "topic": "A tentação de começar um hobby novo no fim de semana",
     "funnel": "leve",
     "theme": "azul",
@@ -1604,5 +1587,22 @@
     "story_title": "Se essa conversa fosse um e-mail, teria três linhas e um pedido de café",
     "pillar": "leve_rotina",
     "angle": "mensagem que poderia ser um e-mail"
+  },
+  {
+    "topic": "Pausa sem culpa no fim de semana",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 1,
+    "format": "recomendacao",
+    "hook": "observação engraçada do dia a dia no trabalho",
+    "cta": "convidar a marcar ou mandar para um colega que se identifica",
+    "keyword": "TITULO",
+    "cover": "O susto de achar que esqueceu uma mensagem urgente no meio do sábado",
+    "opener": "Sábado, três da tarde. Você senta para ver um filme e, do nada, vem aquele frio na barriga achando que esqueceu de envia",
+    "story_format": "riscar",
+    "story_mode": "paralela",
+    "story_title": "Status no chat na folga",
+    "pillar": "leve_descanso",
+    "angle": "pausa sem culpa"
   }
 ]

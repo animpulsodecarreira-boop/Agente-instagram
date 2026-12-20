@@ -1,0 +1,42 @@
+{
+  "topic": "Pausa sem culpa no fim de semana",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "O susto de achar que esqueceu uma mensagem urgente no meio do sábado",
+      "body": "Um lembrete rápido para quem ainda sente uma ponta de culpa só de sentar no sofá e não fazer nada."
+    },
+    {
+      "kind": "content",
+      "title": "A lista de pendências espera",
+      "body": "Repassar mentalmente o que ficou para trás não resolve nada antes das oito de segunda. Deixe as pendências no bloco de notas e a cabeça livre para o almoço em família.",
+      "highlight": "Segunda-feira cuida do que é da segunda."
+    },
+    {
+      "kind": "content",
+      "title": "Descanso não é prêmio de consolação",
+      "body": "Você não precisa bater uma meta heroica só para ter permissão de parar. Ficar duas horas sem produzir nada útil não é tempo perdido, é manutenção do seu fôlego.",
+      "highlight": "Pausar é parte do trabalho bem feito."
+    },
+    {
+      "kind": "content",
+      "title": "A espiadinha no chat custa caro",
+      "body": "Aquela olhada rápida no aplicativo de mensagens no domingo à tarde nunca dura um minuto só. Ela traz as preocupações da semana para dentro da sua folga antes da hora.",
+      "highlight": "Notificação silenciada protege sua paz."
+    },
+    {
+      "kind": "quote",
+      "title": "Descansar sem culpa é a melhor decisão que você toma pela sua cabeça.",
+      "body": "Mente descansada resolve em meia hora o que a mente exausta arrasta a tarde inteira."
+    },
+    {
+      "kind": "cta",
+      "title": "Conhece alguém que não consegue desligar?",
+      "body": "Mande este post para aquele colega de trabalho que vive conferindo mensagens no meio do fim de semana.",
+      "show_link": false
+    }
+  ]
+}
