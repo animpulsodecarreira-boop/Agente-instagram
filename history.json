@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Negociação e limites: como avaliar uma proposta de trabalho com segurança",
-    "funnel": "topo",
-    "theme": "escuro",
-    "variant": 2,
-    "format": "mito_verdade",
-    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
-    "cta": "convidar a comentar a palavra-chave {kw}",
-    "keyword": "CHECK",
-    "cover": "Cuidado ao responder uma proposta de trabalho no impulso",
-    "opener": "A vontade de encerrar logo uma etapa de processos seletivos faz muita gente dizer sim antes da hora.",
-    "story_format": "riscar",
-    "story_mode": "acompanha",
-    "story_title": "Pedir prazo para avaliar proposta",
-    "pillar": "negociacao",
-    "angle": "avaliar uma proposta"
-  },
-  {
     "topic": "segunda-feira de manhã e os estilos de sobrevivência",
     "funnel": "leve",
     "theme": "claro",
@@ -1597,5 +1580,22 @@
     "angle": null,
     "reel_formato": "mito",
     "cover": "Aprender é só fazer cursos? Mito"
+  },
+  {
+    "topic": "Como reposicionar a experiência anterior na transição de carreira",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 1,
+    "format": "antes_depois",
+    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
+    "cta": "convidar a comentar a palavra-chave {kw}",
+    "keyword": "CHECK",
+    "cover": "Antes de escrever o resumo da sua nova fase",
+    "opener": "Você olha para o seu histórico antigo e pensa que ele não serve para a vaga que você quer agora. A verdade é que a sua b",
+    "story_format": "chat",
+    "story_mode": "paralela",
+    "story_title": "Mudança de área",
+    "pillar": "transicao",
+    "angle": "reposicionar a experiência anterior"
   }
 ]

@@ -1,0 +1,37 @@
+{
+  "topic": "Como reposicionar a experiência anterior na transição de carreira",
+  "funnel": "topo",
+  "theme": "azul",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Antes de escrever o resumo da sua nova fase",
+      "body": "Veja como um pequeno ajuste na sua trajetória antiga muda tudo."
+    },
+    {
+      "kind": "versus",
+      "title": "O que você viveu não é um peso",
+      "left": "Atendente de suporte técnico que atendeu mil chamados por mês resolvendo broncas complexas.",
+      "left_label": "ANTES",
+      "right": "Especialista em suporte focada em reter clientes e destravar processos sob pressão.",
+      "right_label": "DEPOIS"
+    },
+    {
+      "kind": "content",
+      "title": "O erro de listar tarefas",
+      "body": "Quando você apenas enumera o que fazia no emprego antigo, quem lê precisa adivinhar o seu valor."
+    },
+    {
+      "kind": "content",
+      "title": "Traduza o seu repertório",
+      "body": "Mostre o problema que você sabia resolver, e não apenas o nome do cargo que ocupava."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ajuda para organizar sua trajetória?",
+      "body": "Comente CHECK para saber como podemos estruturar sua história profissional no seu perfil do LinkedIn.",
+      "show_link": true
+    }
+  ]
+}
