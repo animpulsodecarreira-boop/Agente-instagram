@@ -1,0 +1,27 @@
+{
+ "formato": "pov",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "POV: você usa o mesmo currículo para todas as vagas",
+  "destaque": "mesmo",
+  "cenas": [
+   {
+    "rotulo": "A VIRADA",
+    "texto": "Cada vaga pede palavras diferentes",
+    "apoio": ""
+   },
+   {
+    "rotulo": "FAÇA ISSO",
+    "texto": "Copie termos exigidos na descrição",
+    "apoio": "Use os mesmos nomes que a empresa usa."
+   },
+   {
+    "rotulo": "DEPOIS",
+    "texto": "Seu currículo responde direto ao anúncio",
+    "apoio": "Mostra clareza logo na primeira leitura."
+   }
+  ],
+  "chamada": "Comenta PERFIL e eu te mando"
+ }
+}
