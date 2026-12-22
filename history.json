@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Mitos engraçados sobre a segunda-feira",
-    "funnel": "leve",
-    "theme": "azul",
-    "variant": 2,
-    "format": "mitos_trabalho",
-    "hook": "convite para escolher um lado ('time X ou time Y?')",
-    "cta": "convidar a contar nos comentários a situação mais engraçada que já viveu no trabalho (sem citar empresas ou pessoas)",
-    "keyword": "TITULO",
-    "cover": "Time segunda-feira é o pior dia ou time tanto faz?",
-    "opener": "Quem foi que espalhou a fofoca de que a segunda-feira dura uma eternidade inteira enquanto o fim de semana passa num pis",
-    "story_format": "chat",
-    "story_mode": "paralela",
-    "story_title": "Bate-papo de domingo à noite",
-    "pillar": "leve_descanso",
-    "angle": null
-  },
-  {
     "topic": "Como transformar o histórico de experiências em conquistas reais no LinkedIn",
     "funnel": "fundo",
     "theme": "azul",
@@ -1583,5 +1566,22 @@
     "angle": "transformar curso em resultado visível",
     "reel_formato": "pergunta_recrutador",
     "cover": "Recrutador pergunta: o que você aprendeu e aplicou?"
+  },
+  {
+    "topic": "Mensagens objetivas no trabalho e na busca profissional",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 1,
+    "format": "mito_verdade",
+    "hook": "observação do dia a dia de quem procura emprego",
+    "cta": "convidar a salvar para consultar na hora de aplicar a dica",
+    "keyword": "AJUDA",
+    "cover": "Você passa vinte minutos escrevendo três linhas de mensagem",
+    "opener": "A tela do chat aberta, o cursor piscando e a sensação de que qualquer frase soa agressiva ou prolixa demais.",
+    "story_format": "riscar",
+    "story_mode": "acompanha",
+    "story_title": "Mensagem para pedir informação",
+    "pillar": "comunicacao",
+    "angle": "mensagens objetivas"
   }
 ]

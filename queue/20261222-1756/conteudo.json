@@ -1,0 +1,48 @@
+{
+  "topic": "Mensagens objetivas no trabalho e na busca profissional",
+  "funnel": "topo",
+  "theme": "claro",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Você passa vinte minutos escrevendo três linhas de mensagem",
+      "body": "Apaga, reescreve, pede desculpas pelo incômodo e ainda sente que falou demais. Veja 3 mitos sobre ser direto."
+    },
+    {
+      "kind": "versus",
+      "title": "Mito 1: Mensagem curta parece grosseria",
+      "left": "Dar voltas, pedir perdão pelo incômodo e enrolar dois parágrafos antes de dizer o que precisa.",
+      "left_label": "O MITO",
+      "right": "Cumprimentar, ir direto ao ponto com cordialidade e poupar o tempo de quem está lendo.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "Mito 2: Quanto mais contexto você der, melhor",
+      "left": "Enviar um bloco gigante contando todo o histórico de um problema logo na primeira frase.",
+      "left_label": "O MITO",
+      "right": "Resumir a dúvida central em duas frases e avisar que tem os detalhes caso a pessoa queira.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "Mito 3: Falar 'preciso falar com você' resolve",
+      "left": "Mandar um oi solto e deixar a outra pessoa ansiosa esperando você formular a dúvida.",
+      "left_label": "O MITO",
+      "right": "Mandar a pergunta completa junto com o contexto mínimo para ela conseguir responder rápido.",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "quote",
+      "title": "Objetividade não é falta de educação. É respeito pelo tempo do outro.",
+      "body": "Quem se comunica com clareza transmite segurança na rotina e em qualquer conversa de carreira."
+    },
+    {
+      "kind": "cta",
+      "title": "Guarde para a próxima mensagem",
+      "body": "Salve este post para consultar antes de redigir seu próximo recado de trabalho ou contato profissional.",
+      "show_link": false
+    }
+  ]
+}
