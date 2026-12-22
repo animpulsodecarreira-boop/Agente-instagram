@@ -1,0 +1,27 @@
+{
+ "formato": "pergunta_recrutador",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Recrutador pergunta: o que você aprendeu e aplicou?",
+  "destaque": "aplicou",
+  "cenas": [
+   {
+    "rotulo": "O QUE ELE QUER SABER",
+    "texto": "Se a teoria virou prática na rotina",
+    "apoio": "O certificado importa menos que a mudança na tarefa."
+   },
+   {
+    "rotulo": "COMO RESPONDER",
+    "texto": "Mostre um processo que ficou mais rápido",
+    "apoio": "Exemplo: usei a nova técnica no relatório de ontem."
+   },
+   {
+    "rotulo": "EVITE",
+    "texto": "Falar só o nome do curso e da escola",
+    "apoio": "Isso não prova que o seu trabalho melhorou."
+   }
+  ],
+  "chamada": "Comenta PERFIL e eu te mando"
+ }
+}
