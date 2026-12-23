@@ -1,0 +1,46 @@
+{
+  "topic": "Como organizar experiências no LinkedIn mostrando contexto e impacto real",
+  "funnel": "meio",
+  "theme": "escuro",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Seu LinkedIn parece uma lista de compras ou uma boa conversa?",
+      "body": "Nos bastidores da consultoria, vejo perfis cheios de tarefas anotadas, mas vazios de contexto. Veja como organizamos isso na prática."
+    },
+    {
+      "kind": "list",
+      "title": "3 passos do nosso método de revisão",
+      "items": [
+        "1. Resumir o cenário que você encontrou",
+        "2. Explicar a ação prática na rotina",
+        "3. Destacar o efeito que você gerou"
+      ]
+    },
+    {
+      "kind": "content",
+      "title": "1. O ponto de partida da função",
+      "body": "Em vez de listar dez atribuições genéricas, abra com uma frase direta: qual era a principal necessidade do time quando você assumiu essa cadeira? Isso dá valor imediato ao resto.",
+      "highlight": "Contexto transforma tarefa solta em responsabilidade real."
+    },
+    {
+      "kind": "content",
+      "title": "2. O que você de fato moveu ali",
+      "body": "Mostre as decisões que passaram pela sua mão. Você reorganizou processos, unificou controles ou treinou novos colegas? Conte o que mudou na operação com a sua chegada.",
+      "highlight": "Foque no método de trabalho, não na rotina burocrática."
+    },
+    {
+      "kind": "content",
+      "title": "3. A marca que você deixou",
+      "body": "Se você não tem porcentagens exatas de faturamento, tudo bem. Fale do prazo que encurtou, do retrabalho que sumiu ou da rotina que ficou mais organizada para o setor.",
+      "highlight": "Conquista é sobre utilidade concreta, não sobre métricas infladas."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual parte da sua carreira é mais difícil de resumir?",
+      "body": "Deixe sua dúvida aqui nos comentários. As perguntas mais comuns viram os temas dos nossos próximos posts práticos.",
+      "show_link": false
+    }
+  ]
+}

@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Coisas que ninguém avisa na primeira semana de um trabalho novo",
-    "funnel": "leve",
-    "theme": "claro",
-    "variant": 0,
-    "format": "primeira_semana",
-    "hook": "pergunta bem-humorada que gera identificação",
-    "cta": "pedir para comentar qual opção ou time a pessoa é",
-    "keyword": "CHECK",
-    "cover": "Quem foi que inventou que a primeira semana de trabalho é só sorrisos?",
-    "opener": "A sensação de estrear em um lugar novo sempre mistura aquela curiosidade boa com o frio na barriga de não saber nem onde",
-    "story_format": "checklist",
-    "story_mode": "acompanha",
-    "story_title": "Sobrevivendo aos primeiros dias",
-    "pillar": "leve_carreira",
-    "angle": null
-  },
-  {
     "topic": "Desenvolvimento e aprendizado contínuo através da prática",
     "funnel": "topo",
     "theme": "escuro",
@@ -1569,5 +1552,22 @@
     "angle": "conquistas sem inventar números",
     "reel_formato": "pare",
     "cover": "Pare de inventar porcentagens no seu currículo"
+  },
+  {
+    "topic": "Como organizar experiências no LinkedIn mostrando contexto e impacto real",
+    "funnel": "meio",
+    "theme": "escuro",
+    "variant": 1,
+    "format": "passo_a_passo",
+    "hook": "comparação inesperada entre duas coisas",
+    "cta": "convidar a comentar a dúvida para virar tema de um próximo post",
+    "keyword": "QUERO",
+    "cover": "Seu LinkedIn parece uma lista de compras ou uma boa conversa?",
+    "opener": "Copiar e colar a descrição formal de cargo no histórico profissional é comum, mas quase ninguém para para ler um bloco d",
+    "story_format": "checklist",
+    "story_mode": "paralela",
+    "story_title": "Check-in de sobrevivência da semana",
+    "pillar": "linkedin",
+    "angle": "experiências e conquistas"
   }
 ]
