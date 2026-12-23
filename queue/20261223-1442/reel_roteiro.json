@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de inventar porcentagens no seu currículo",
+  "destaque": "porcentagens",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Conte o problema que você resolveu",
+    "apoio": "Mostre o antes e depois da rotina."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Nem toda entrega tem métrica exata",
+    "apoio": "Melhorias de processo têm valor real."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Troque um número falso por contexto",
+    "apoio": "Explique o que mudou no seu setor."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}

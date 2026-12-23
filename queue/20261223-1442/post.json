@@ -1,0 +1,26 @@
+{
+  "id": "20261223-1442",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 0,
+  "topic": "Como descrever conquistas no currículo sem métricas forçadas",
+  "caption": "Você não precisa criar porcentagens para provar seu valor profissional.\nExplicar como você organizou um fluxo ou facilitou o dia da equipe já mostra competência.\nSalve este post para revisar suas experiências com mais calma.\n\n#curriculo #carreira #processoseletivo #transicaodecarreira #recolocacao #vagasdeemprego",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "curriculo",
+  "angle": "conquistas sem inventar números",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "pare",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “porcentagens” não está no dicionário (sugestões: percentagens)",
+    "legenda: “post” não está no dicionário (sugestões: posto, posta, poste)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261223-1442/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261223-1442/reel.mp4"
+}

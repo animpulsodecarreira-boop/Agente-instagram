@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como usar palavras-chave estratégicas no LinkedIn para ser encontrado por quem contrata",
-    "funnel": "topo",
-    "theme": "geometrico",
-    "variant": 2,
-    "format": "erro_correcao",
-    "hook": "curiosidade que deixa a pessoa querendo saber o motivo",
-    "cta": "convidar a salvar para consultar na hora de aplicar a dica",
-    "keyword": "PERFIL",
-    "cover": "Por que seu perfil no LinkedIn fica invisível para quem busca profissionais?",
-    "opener": "Muitas pessoas acumulam experiências incríveis, mas usam termos internos que o mercado de fora simplesmente não conhece ",
-    "story_format": "nota",
-    "story_mode": "paralela",
-    "story_title": "Papo reto",
-    "pillar": "linkedin",
-    "angle": "palavras-chave"
-  },
-  {
     "topic": "Coisas que ninguém avisa na primeira semana de um trabalho novo",
     "funnel": "leve",
     "theme": "claro",
@@ -1576,5 +1559,15 @@
     "angle": "fechar o dia com clareza",
     "reel_formato": "antes_de",
     "cover": "Antes de fechar o computador, confira 3 coisas"
+  },
+  {
+    "topic": "Como descrever conquistas no currículo sem métricas forçadas",
+    "funnel": "topo",
+    "theme": "geometrico",
+    "variant": 0,
+    "pillar": "curriculo",
+    "angle": "conquistas sem inventar números",
+    "reel_formato": "pare",
+    "cover": "Pare de inventar porcentagens no seu currículo"
   }
 ]
