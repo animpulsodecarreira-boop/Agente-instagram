@@ -1,0 +1,27 @@
+{
+ "formato": "antes_de",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Antes de fechar o computador, confira 3 coisas",
+  "destaque": "fechar o computador",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Anote o que ficou pendente",
+    "apoio": "Você não precisa guardar tudo de cabeça."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Escolha a prioridade de amanhã",
+    "apoio": "O próximo dia já começa com rumo certo."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Feche as abas sem uso",
+    "apoio": "Menos bagunça na tela para recomeçar bem."
+   }
+  ],
+  "chamada": "Comenta CHECK e eu te mando"
+ }
+}

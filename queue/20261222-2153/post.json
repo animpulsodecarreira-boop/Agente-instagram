@@ -1,0 +1,25 @@
+{
+  "id": "20261222-2153",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "azul",
+  "variant": 2,
+  "topic": "Três checagens rápidas para encerrar o expediente em paz",
+  "caption": "Encerrar o trabalho sem organizar o próximo passo cansa em dobro.\nTrês minutos no fim do expediente trazem tranquilidade para a sua noite.\nSalve para testar hoje antes de desligar tudo.\n\n#rotinadetrabalho #produtividade #organizacaopessoal #foconotrabalho #carreira",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "produtividade",
+  "angle": "fechar o dia com clareza",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "antes_de",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 3: “bagunça” não está no dicionário (sugestões: balança, aguça, jagunço)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261222-2153/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261222-2153/reel.mp4"
+}
