@@ -1,0 +1,52 @@
+{
+  "topic": "Por que tantas mensagens para recrutadores ficam no vácuo",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Por que a maioria das mensagens para recrutadores é ignorada?",
+      "body": "O problema quase nunca é falta de educação ou currículo fraco. O motivo é outro e tem a ver com a forma de bater na porta."
+    },
+    {
+      "kind": "quote",
+      "title": "Uma mensagem no LinkedIn funciona como tocar a campainha de alguém.",
+      "body": "Se você só toca e fica parado esperando que adivinhem o que você quer, a pessoa do outro lado hesita em abrir."
+    },
+    {
+      "kind": "content",
+      "title": "A entrega sem pacote",
+      "body": "Imagine receber um entregador que só diz: olá, tudo bem? E fica em silêncio. Você não sabe se precisa descer, assinar algo ou se ele errou o endereço.",
+      "highlight": "Mensagem vaga gera insegurança imediata."
+    },
+    {
+      "kind": "content",
+      "title": "Pedir trabalho sem contexto",
+      "body": "Mandar apenas 'estou buscando recolocação, segue meu currículo' joga todo o esforço de triagem para quem já tem dezenas de vagas abertas no dia.",
+      "highlight": "Facilitar o trabalho do outro é a regra de ouro."
+    },
+    {
+      "kind": "content",
+      "title": "A campainha com aviso claro",
+      "body": "O recrutador atende quem já avisa na hora: quem é, qual vaga específica chamou atenção e por que o histórico se conecta com aquele desafio.",
+      "highlight": "Objetividade é respeito pelo tempo alheio."
+    },
+    {
+      "kind": "list",
+      "title": "O roteiro de três linhas que funciona",
+      "items": [
+        "Cumprimento direto mencionando o nome da pessoa",
+        "Referência à vaga exata que você viu aberta",
+        "Uma frase com a sua especialidade principal",
+        "Pergunta leve abrindo espaço para envio do CV"
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Qual é a sua maior dúvida ao mandar mensagem para quem recruta?",
+      "body": "Conta aqui nos comentários: o que mais te trava na hora de puxar assunto no LinkedIn?",
+      "show_link": true
+    }
+  ]
+}
