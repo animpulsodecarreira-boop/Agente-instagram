@@ -1,0 +1,25 @@
+{
+  "id": "20261223-2200",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "claro",
+  "variant": 2,
+  "topic": "Como responder perguntas difíceis em entrevistas de emprego",
+  "caption": "Responder perguntas difíceis exige calma e fatos reais. Deixe sua opinião sobre esse assunto nos comentários.\n\n#transicaodecarreira #entrevista #recolocacao #carreira #mercado #entrevistadeemprego",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "entrevista",
+  "angle": "perguntas difíceis",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "lista",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 2: “autoconhecimento” não está no dicionário (sugestões: anteconhecimento)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261223-2200/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261223-2200/reel.mp4"
+}

@@ -1,0 +1,27 @@
+{
+ "formato": "lista",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "3 erros na entrevista que afastam recrutadores",
+  "destaque": "erros",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Culpar a empresa anterior",
+    "apoio": "Mostra falta de controle sobre conflitos."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Inventar defeito bonitinho",
+    "apoio": "Transparece ensaio e falta de autoconhecimento."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Fugir da pergunta técnica",
+    "apoio": "Cria dúvida real sobre a sua capacidade."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}
