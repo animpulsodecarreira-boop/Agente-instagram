@@ -1,0 +1,27 @@
+{
+ "formato": "erro",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "O erro nº 1 na busca de emprego",
+  "destaque": "erro",
+  "cenas": [
+   {
+    "rotulo": "O ERRO",
+    "texto": "Procurar vaga o dia todo sem parar",
+    "apoio": ""
+   },
+   {
+    "rotulo": "POR QUE ATRAPALHA",
+    "texto": "Cansa a mente e reduz o foco",
+    "apoio": ""
+   },
+   {
+    "rotulo": "CORRIJA ASSIM",
+    "texto": "Defina duas horas fixas para as buscas",
+    "apoio": "Separe o tempo de envio de currículos do descanso diário."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
