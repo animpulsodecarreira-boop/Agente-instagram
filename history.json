@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Transição e recolocação de carreira e o diagnóstico gratuito do LinkedIn",
-    "funnel": "fundo",
-    "theme": "geometrico",
-    "variant": 0,
-    "format": "oferta",
-    "hook": "número concreto + promessa moderada (sem garantir resultado)",
-    "cta": "convidar a comentar {kw} para receber o diagnóstico",
-    "keyword": "AJUDA",
-    "cover": "3 passos para organizar as primeiras semanas de recolocação",
-    "opener": "Voltar ao mercado ou mudar de direção profissional costuma trazer aquela sensação de não saber por onde começar a arruma",
-    "story_format": "pergunta",
-    "story_mode": "acompanha",
-    "story_title": "Qual está sendo o seu maior desafio nas primeiras semanas de busca por um novo trabalho?",
-    "pillar": "transicao",
-    "angle": "o que fazer nas primeiras semanas"
-  },
-  {
     "topic": "Sexta feira pós meio dia e hábitos de recarga",
     "funnel": "leve",
     "theme": "claro",
@@ -1555,5 +1538,15 @@
     "angle": "pedir ajuda ou indicação",
     "reel_formato": "antes_depois",
     "cover": "Pedido de indicação: veja a diferença"
+  },
+  {
+    "topic": "Adicionar pessoas desconhecidas no LinkedIn para expandir a rede de contatos",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 0,
+    "pillar": "linkedin",
+    "angle": "rede de contatos",
+    "reel_formato": "resposta_rapida",
+    "cover": "Pode adicionar quem não conhece? Resposta rápida"
   }
 ]

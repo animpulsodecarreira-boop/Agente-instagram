@@ -1,0 +1,27 @@
+{
+ "formato": "resposta_rapida",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pode adicionar quem não conhece? Resposta rápida",
+  "destaque": "quem não conhece",
+  "cenas": [
+   {
+    "rotulo": "RESPOSTA CURTA",
+    "texto": "Pode, e deve fazer isso",
+    "apoio": "O LinkedIn serve para expandir contatos profissionais."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Oportunidades surgem de contatos novos",
+    "apoio": "Quem já te conhece tem o mesmo alcance."
+   },
+   {
+    "rotulo": "DICA",
+    "texto": "Mande uma mensagem curta junto",
+    "apoio": "Diga por que quer se conectar com ela."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
