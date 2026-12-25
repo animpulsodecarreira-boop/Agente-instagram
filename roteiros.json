@@ -251,6 +251,13 @@
    "angulo": "tamanho e formato",
    "tema": "Tamanho e formato do currículo",
    "gancho_estilo": "algo que quase ninguém conta sobre o tema"
+  },
+  {
+   "data": "2026-12-25",
+   "pillar": "linkedin",
+   "angulo": "título e Sobre",
+   "tema": "Título e Sobre do LinkedIn",
+   "gancho_estilo": "erro comum que muita gente comete (sem acusar)"
   }
  ]
 }
