@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Sinais de que o LinkedIn está invisível",
-    "funnel": "topo",
-    "theme": "azul",
-    "variant": 2,
-    "pillar": "linkedin",
-    "angle": null,
-    "reel_formato": "lista",
-    "cover": "3 sinais de que seu LinkedIn está invisível"
-  },
-  {
     "topic": "Transição e recolocação de carreira e o diagnóstico gratuito do LinkedIn",
     "funnel": "fundo",
     "theme": "geometrico",
@@ -1555,5 +1545,15 @@
     "story_title": "Mensagem boa no LinkedIn não pede favor: entrega contexto rápido.",
     "pillar": "linkedin",
     "angle": "mensagens a recrutadores"
+  },
+  {
+    "topic": "Como pedir ajuda ou indicação profissional",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 2,
+    "pillar": "comunicacao",
+    "angle": "pedir ajuda ou indicação",
+    "reel_formato": "antes_depois",
+    "cover": "Pedido de indicação: veja a diferença"
   }
 ]

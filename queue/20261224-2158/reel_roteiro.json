@@ -1,0 +1,24 @@
+{
+ "formato": "antes_depois",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pedido de indicação: veja a diferença",
+  "destaque": "indicação",
+  "cenas": [
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Me indica para alguma vaga na sua empresa",
+    "antes": "Tem trabalho aberto aí?",
+    "apoio": "Fale do seu foco atual"
+   },
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Estou buscando vagas em atendimento ao cliente",
+    "antes": "Se souber de algo me avisa",
+    "apoio": "Facilite para quem vai ajudar"
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
