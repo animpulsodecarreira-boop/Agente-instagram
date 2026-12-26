@@ -1,0 +1,27 @@
+{
+ "formato": "mito",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Cobrar retorno rápido após a entrevista é mito",
+  "destaque": "Mito",
+  "cenas": [
+   {
+    "rotulo": "MITO",
+    "texto": "Cobrar todo dia mostra interesse real",
+    "apoio": ""
+   },
+   {
+    "rotulo": "VERDADE",
+    "texto": "Mensagens frequentes geram pressão desnecessária",
+    "apoio": "O processo seletivo tem prazos internos próprios."
+   },
+   {
+    "rotulo": "NA PRÁTICA",
+    "texto": "Aguarde o prazo combinado antes de perguntar",
+    "apoio": ""
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}
