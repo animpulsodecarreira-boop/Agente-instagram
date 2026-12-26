@@ -1,0 +1,34 @@
+{
+  "topic": "O mistério do café que esfria enquanto você trabalha",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Por que o café da manhã vira um artefato arqueológico gelado na sua mesa?",
+      "body": "Entre uma aba e outra, o líquido quente some da sua memória."
+    },
+    {
+      "kind": "content",
+      "title": "Opção um: Você esquece a xícara na copa",
+      "body": "A xícara fica lá na pia da copa te julgando silenciosamente enquanto você tenta lembrar onde colocou a caneta."
+    },
+    {
+      "kind": "content",
+      "title": "Opção dois: O café vira peso de papel",
+      "body": "Você dá um gole, acha que ainda está fervendo, distrai com uma mensagem e o líquido fica na temperatura ambiente por três horas."
+    },
+    {
+      "kind": "content",
+      "title": "Opção três: A busca pelo micro-ondas",
+      "body": "Esquentar o café pela quarta vez no dia já virou um ritual oficial de sobrevivência corporativa."
+    },
+    {
+      "kind": "cta",
+      "title": "Quantas vezes o seu café esfriou hoje?",
+      "body": "Salve este post para ler na segunda-feira e conta nos comentários qual é o seu nível de xícaras esquecidas.",
+      "show_link": false
+    }
+  ]
+}

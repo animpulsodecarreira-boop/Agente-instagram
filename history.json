@@ -1,22 +1,5 @@
 [
   {
-    "topic": "topo",
-    "funnel": "fundo",
-    "theme": "claro",
-    "variant": 2,
-    "format": "comparativo",
-    "hook": "observação do dia a dia de quem procura emprego",
-    "cta": "convidar a mandar DM com a palavra {kw}",
-    "keyword": "PERFIL",
-    "cover": "Olhar para o topo do perfil e não saber o que colocar ali",
-    "opener": "Ficar encarando o topo do perfil sem saber se o cargo antigo ainda faz sentido ou se a nova direção está clara costuma t",
-    "story_format": "digitar",
-    "story_mode": "acompanha",
-    "story_title": "Abrir o perfil no LinkedIn e ficar encarando a linha do topo sem saber o que escrever",
-    "pillar": "linkedin",
-    "angle": null
-  },
-  {
     "topic": "Tamanho do currículo",
     "funnel": "topo",
     "theme": "azul",
@@ -1541,5 +1524,22 @@
     "story_title": "Pequenas vitórias de sábado",
     "pillar": "leve_fora",
     "angle": "pequenas coisas pelas quais agradecer"
+  },
+  {
+    "topic": "O mistério do café que esfria enquanto você trabalha",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 0,
+    "format": "pergunta_leve",
+    "hook": "comparação inesperada entre duas situações",
+    "cta": "convidar a salvar para ler na segunda-feira",
+    "keyword": "AJUDA",
+    "cover": "Por que o café da manhã vira um artefato arqueológico gelado na sua mesa?",
+    "opener": "A xícara cheia de café fresco às nove da manhã parece uma promessa de que o dia vai ser calmo. Meia hora depois, ela é s",
+    "story_format": "chat",
+    "story_mode": "paralela",
+    "story_title": "Alerta de café",
+    "pillar": "leve_rotina",
+    "angle": "o café que esfria"
   }
 ]
