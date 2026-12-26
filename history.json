@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Sexta feira pós meio dia",
-    "funnel": "topo",
-    "theme": "escuro",
-    "variant": 1,
-    "format": "pergunta",
-    "hook": "alerta curto no imperativo (ex.: 'Pare de...', 'Antes de...')",
-    "cta": "convidar a mandar o post para alguém que está buscando recolocação",
-    "keyword": "QUERO",
-    "cover": "Pare de tentar produzir algo útil na sexta-feira após o meio-dia",
-    "opener": "A sensação de que o relógio emperrou logo depois do almoço é universal. Tentar render algo produtivo nesse momento costu",
-    "story_format": "chat",
-    "story_mode": "paralela",
-    "story_title": "Sexta-feira, 14h",
-    "pillar": "linkedin",
-    "angle": null
-  },
-  {
     "topic": "topo",
     "funnel": "fundo",
     "theme": "claro",
@@ -1541,5 +1524,22 @@
     "angle": "acompanhamento depois da entrevista",
     "reel_formato": "mito",
     "cover": "Cobrar retorno rápido após a entrevista é mito"
+  },
+  {
+    "topic": "Tradutor de corporativês e alívio do fim de semana",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 2,
+    "format": "tradutor_corporativo",
+    "hook": "exagero de brincadeira (deixe claro que é brincadeira)",
+    "cta": "perguntar o que a pessoa vai fazer no fim de semana",
+    "keyword": "CHECK",
+    "cover": "Cientistas afirmam que traduzir o chefe queima 800 calorias por dia",
+    "opener": "Três dias inteiros decifrando o que queriam dizer com \"precisamos construir sinergia\" cansam mais do que subir dez lance",
+    "story_format": "nota",
+    "story_mode": "acompanha",
+    "story_title": "Pequenas vitórias de sábado",
+    "pillar": "leve_fora",
+    "angle": "pequenas coisas pelas quais agradecer"
   }
 ]

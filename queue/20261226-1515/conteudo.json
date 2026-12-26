@@ -1,0 +1,43 @@
+{
+  "topic": "Tradutor de corporativês e alívio do fim de semana",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Cientistas afirmam que traduzir o chefe queima 800 calorias por dia",
+      "body": "É brincadeira, claro. Mas fechar o computador na sexta e não ouvir certas pérolas por dois dias inteiros já merece muita comemoração."
+    },
+    {
+      "kind": "versus",
+      "title": "A clássica sobreprioridade",
+      "left": "Esse projeto agora virou prioridade máxima.",
+      "left_label": "ELE DISSE",
+      "right": "Esquecemos disso na gaveta e precisamos entregar tudo até o fim do dia.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "versus",
+      "title": "O alinhamento desnecessário",
+      "left": "Vamos marcar um papo rápido para alinhar os ponteiros.",
+      "left_label": "ELE DISSE",
+      "right": "Vou falar por quarenta minutos sobre algo que cabia em duas linhas de mensagem.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "versus",
+      "title": "A armadilha da sexta à tarde",
+      "left": "Só para deixar no seu radar para a próxima semana.",
+      "left_label": "ELE DISSE",
+      "right": "Se você puder fazer isso no sábado de manhã, eu vou adorar.",
+      "right_label": "SIGNIFICA"
+    },
+    {
+      "kind": "cta",
+      "title": "A melhor parte é poder desligar",
+      "body": "Dizer tchau para as notificações e aproveitar o tempo livre sem pensar em reunião é um luxo simples. O que você vai fazer de bom neste fim de semana?",
+      "show_link": false
+    }
+  ]
+}
