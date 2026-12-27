@@ -1,0 +1,48 @@
+{
+  "topic": "Mitos engraçados do mundo do trabalho sobre comecar um hobby novo",
+  "funnel": "leve",
+  "theme": "azul",
+  "keyword": "PERFIL",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Time hobby que dura duas semanas ou time que compra tudo e desiste?",
+      "body": "Aquelas teorias sobre comecar algo novo que a gente inventa para fugir da rotina."
+    },
+    {
+      "kind": "versus",
+      "title": "A teoria versus a prática de aprender algo novo no fim de semana",
+      "left": "Voce vai dominar uma habilidade complexa em tres sabados seguidos",
+      "left_label": "O MITO",
+      "right": "Voce vai comprar todo o equipamento necessario e assistir a tres tutoriais no sofa",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "O plano de acao para o tempo livre",
+      "left": "O despertador toca as sete da manha para aproveitar cada minuto do dia livre",
+      "left_label": "O MITO",
+      "right": "O despertador toca, voce olha para o teto e decide que dormir mais um pouco conta como atividade",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "versus",
+      "title": "O foco nas atividades de lazer",
+      "left": "Voce consegue se desligar totalmente do trabalho e focar apenas no novo projeto",
+      "left_label": "O MITO",
+      "right": "Voce passa o hobby inteiro pensando naquela mensagem que podia ter sido resolvida com um emoji",
+      "right_label": "A REALIDADE"
+    },
+    {
+      "kind": "quote",
+      "title": "No fim das contas, tentar coisas novas e dar risada das nossas proprias tentativas e o melhor programa.",
+      "body": "Mesmo que o unico trofeu seja o sofa intacto."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual foi a situacao mais engracada que voce ja viveu no trabalho?",
+      "body": "Conta aqui nos comentarios a historia mais inusitada que aconteceu com voce na semana.",
+      "show_link": false
+    }
+  ]
+}

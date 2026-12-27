@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Como sua rede de contatos no LinkedIn avalia seu perfil",
-    "funnel": "topo",
-    "theme": "geometrico",
-    "variant": 1,
-    "format": "checklist",
-    "hook": "comparação inesperada entre duas coisas",
-    "cta": "convidar a seguir o perfil para a próxima dica",
-    "keyword": "TITULO",
-    "cover": "Cuidar da rede de contatos é como regar uma planta ou deixar secar",
-    "opener": "Olhar para a lista de conexões e perceber que a maioria é formada por pessoas com quem você nunca trocou uma palavra ger",
-    "story_format": "riscar",
-    "story_mode": "paralela",
-    "story_title": "Mensagem para contato",
-    "pillar": "linkedin",
-    "angle": "rede de contatos"
-  },
-  {
     "topic": "Como falar de uma lacuna ou saída da empresa na entrevista de emprego",
     "funnel": "topo",
     "theme": "escuro",
@@ -1548,5 +1531,22 @@
     "story_title": "Qual foi a última vez que você conseguiu passar um dia inteiro sem pensar em trabalho?",
     "pillar": "leve_descanso",
     "angle": "desligar de verdade"
+  },
+  {
+    "topic": "Mitos engraçados do mundo do trabalho sobre comecar um hobby novo",
+    "funnel": "leve",
+    "theme": "azul",
+    "variant": 2,
+    "format": "mitos_trabalho",
+    "hook": "convite para escolher um lado ('time X ou time Y?')",
+    "cta": "convidar a contar nos comentários a situação mais engraçada que já viveu no trabalho (sem citar empresas ou pessoas)",
+    "keyword": "PERFIL",
+    "cover": "Time hobby que dura duas semanas ou time que compra tudo e desiste?",
+    "opener": "Sexta-feira a noite e voce decide que vai virar ceramista, marceneiro ou chef internacional ate domingo a noite. Voce pa",
+    "story_format": "checklist",
+    "story_mode": "paralela",
+    "story_title": "Tentativas de fim de semana:",
+    "pillar": "leve_fora",
+    "angle": "um hobby novo"
   }
 ]
