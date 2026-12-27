@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Tamanho do currículo",
-    "funnel": "topo",
-    "theme": "azul",
-    "variant": 0,
-    "pillar": "curriculo",
-    "angle": null,
-    "reel_formato": "mito",
-    "cover": "Currículo grande impressiona mais? Mito"
-  },
-  {
     "topic": "Como sua rede de contatos no LinkedIn avalia seu perfil",
     "funnel": "topo",
     "theme": "geometrico",
@@ -1541,5 +1531,22 @@
     "story_title": "Alerta de café",
     "pillar": "leve_rotina",
     "angle": "o café que esfria"
+  },
+  {
+    "topic": "Você é do time que desliga de verdade no fim de semana?",
+    "funnel": "leve",
+    "theme": "claro",
+    "variant": 1,
+    "format": "time_quiz",
+    "hook": "confissão leve ('ninguém fala, mas...')",
+    "cta": "pedir uma palavra que resuma a semana da pessoa",
+    "keyword": "QUERO",
+    "cover": "Ninguém fala, mas desligar de verdade no fim de semana é uma arte quase extinta",
+    "opener": "Sábado à tarde e você pega o celular para checar a hora, mas abre o aplicativo de mensagens do trabalho por reflexo. A g",
+    "story_format": "pergunta",
+    "story_mode": "acompanha",
+    "story_title": "Qual foi a última vez que você conseguiu passar um dia inteiro sem pensar em trabalho?",
+    "pillar": "leve_descanso",
+    "angle": "desligar de verdade"
   }
 ]

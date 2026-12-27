@@ -1,0 +1,37 @@
+{
+  "topic": "Você é do time que desliga de verdade no fim de semana?",
+  "funnel": "leve",
+  "theme": "claro",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Ninguém fala, mas desligar de verdade no fim de semana é uma arte quase extinta",
+      "body": "Você é do time que descansa ou do time que continua pensando no trabalho? Vamos descobrir."
+    },
+    {
+      "kind": "content",
+      "title": "Time zera tudo e some",
+      "body": "Notificações silenciadas, e-mail fechado e zero lembrança da senha do computador até segunda-feira de manhã.",
+      "highlight": "Seu lema: o mundo que espere."
+    },
+    {
+      "kind": "content",
+      "title": "Time planejamento invisível",
+      "body": "Diz que vai descansar, mas passa o sábado inteiro organizando a semana mentalmente enquanto lava a louça.",
+      "highlight": "O cérebro não descansa, só muda de cenário."
+    },
+    {
+      "kind": "content",
+      "title": "Time planos mirabolantes",
+      "body": "Cria um roteiro de atividades para o sábado que faria inveja a uma agência de turismo, mas às 14h está no sofá de pijama.",
+      "highlight": "A intenção era ótima."
+    },
+    {
+      "kind": "cta",
+      "title": "Qual time é o seu neste exato momento?",
+      "body": "Conta aqui nos comentários qual palavra resume a sua semana até agora.",
+      "show_link": false
+    }
+  ]
+}

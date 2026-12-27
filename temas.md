@@ -105,11 +105,11 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 
 | Ângulo | Vezes | Última vez |
 |---|---|---|
+| desligar de verdade | 1 | 2026-12-27 |
 | domingo sem a ansiedade de segunda | 1 | 2026-10-31 |
 | dormir sem alarme | 1 | 2026-11-07 |
 | pausa sem culpa | 1 | 2026-12-20 |
 | um passeio sem objetivo | 1 | 2026-12-05 |
-| desligar de verdade | 0 | - |
 | hobby que não precisa dar resultado | 0 | - |
 
 ## Situações do dia a dia no trabalho
