@@ -1,0 +1,27 @@
+{
+ "formato": "pov",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "POV: você aceita um prazo impossivel no trabalho",
+  "destaque": "prazo",
+  "cenas": [
+   {
+    "rotulo": "A VIRADA",
+    "texto": "Dizer sim para tudo gera atraso",
+    "apoio": ""
+   },
+   {
+    "rotulo": "FAÇA ISSO",
+    "texto": "Explique o tempo real de entrega",
+    "apoio": "Mostre as etapas antes de fechar a data."
+   },
+   {
+    "rotulo": "DEPOIS",
+    "texto": "O ritmo fica previsivel para todos",
+    "apoio": "A equipe entende sua capacidade de entrega."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}

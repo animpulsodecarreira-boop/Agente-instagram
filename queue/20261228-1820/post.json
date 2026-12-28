@@ -1,0 +1,29 @@
+{
+  "id": "20261228-1820",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 2,
+  "topic": "Alinhar expectativas salariais e de prazos com segurança",
+  "caption": "Aceitar prazos irreais só traz desgaste para a sua rotina. Defina o que é possivel entregar com segurança. Deixe sua opiniao nos comentarios.\n\n#transicaoprofissional #carreira #rotinadetrabalho #produtividade #desenvolvimentoprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "negociacao",
+  "angle": "alinhar expectativas",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "pov",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “impossivel” não está no dicionário (sugestões: impossível)",
+    "cena 3: “previsivel” não está no dicionário (sugestões: previsível)",
+    "legenda: “possivel” não está no dicionário (sugestões: possível)",
+    "legenda: “opiniao” não está no dicionário (sugestões: opinião)",
+    "legenda: “comentarios” não está no dicionário (sugestões: comentários, comentarmos, comentarias)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261228-1820/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261228-1820/reel.mp4"
+}
