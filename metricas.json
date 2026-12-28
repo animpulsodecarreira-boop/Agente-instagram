@@ -1624,35 +1624,35 @@
    "28": {
     "follow_type": {
      "partes": {
-      "FOLLOWER": 52,
-      "NON_FOLLOWER": 254
+      "FOLLOWER": 51,
+      "NON_FOLLOWER": 224
      },
-     "total": 308
+     "total": 275
     },
     "superficie": {
      "partes": {
-      "CAROUSEL_CONTAINER": 14,
-      "REEL": 302,
+      "CAROUSEL_CONTAINER": 13,
+      "REEL": 268,
       "STORY": 40
      },
-     "total": 308
+     "total": 275
     }
    },
    "7": {
     "follow_type": {
      "partes": {
       "FOLLOWER": 36,
-      "NON_FOLLOWER": 98
+      "NON_FOLLOWER": 97
      },
-     "total": 134
+     "total": 133
     },
     "superficie": {
      "partes": {
-      "CAROUSEL_CONTAINER": 6,
-      "REEL": 120,
+      "CAROUSEL_CONTAINER": 3,
+      "REEL": 119,
       "STORY": 32
      },
-     "total": 134
+     "total": 133
     }
    }
   }
