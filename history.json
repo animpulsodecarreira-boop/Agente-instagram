@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Alinhar expectativas salariais e de prazos com segurança",
-    "funnel": "topo",
-    "theme": "claro",
-    "variant": 0,
-    "pillar": "negociacao",
-    "angle": "alinhar expectativas",
-    "reel_formato": "pare",
-    "cover": "Pare de aceitar prazos sem negociar antes"
-  },
-  {
     "topic": "Mitos sobre o titulo e o Sobre do LinkedIn",
     "funnel": "topo",
     "theme": "azul",
@@ -1541,5 +1531,15 @@
     "angle": "alinhar expectativas",
     "reel_formato": "pov",
     "cover": "POV: você aceita um prazo impossivel no trabalho"
+  },
+  {
+    "topic": "Tamanho e formato do currículo",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 0,
+    "pillar": "curriculo",
+    "angle": "tamanho e formato",
+    "reel_formato": "pergunta_recrutador",
+    "cover": "A pergunta que todo recrutador faz: quantas páginas tem seu currículo"
   }
 ]

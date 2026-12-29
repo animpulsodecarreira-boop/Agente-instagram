@@ -1,0 +1,27 @@
+{
+ "formato": "pergunta_recrutador",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "A pergunta que todo recrutador faz: quantas páginas tem seu currículo",
+  "destaque": "páginas",
+  "cenas": [
+   {
+    "rotulo": "O QUE ELE QUER SABER",
+    "texto": "Se você resume bem sua trajetória",
+    "apoio": "A leitura precisa ser rápida e limpa."
+   },
+   {
+    "rotulo": "COMO RESPONDER",
+    "texto": "Duas páginas no máximo para cargos seniores",
+    "apoio": "Uma página basta se a carreira for curta."
+   },
+   {
+    "rotulo": "EVITE",
+    "texto": "Documentos longos com dados desnecessários",
+    "apoio": "Foque apenas no que importa para a vaga."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
