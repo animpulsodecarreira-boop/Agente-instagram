@@ -51,11 +51,11 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 | Ângulo | Vezes | Última vez |
 |---|---|---|
 | fechar o dia com clareza | 2 | 2026-12-22 |
+| rotina de busca de emprego | 2 | 2026-12-29 |
 | como lidar com distrações | 1 | 2026-12-16 |
 | metas pequenas | 1 | 2026-12-01 |
 | pausas e energia | 1 | 2026-11-26 |
 | prioridades da semana | 1 | 2026-11-26 |
-| rotina de busca de emprego | 1 | 2026-11-19 |
 
 ## Comunicação e presença no trabalho
 

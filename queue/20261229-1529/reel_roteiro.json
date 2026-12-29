@@ -1,0 +1,27 @@
+{
+ "formato": "antes_de",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Antes de abrir as vagas, confira 3 coisas",
+  "destaque": "abrir as vagas",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Defina um horário para parar",
+    "apoio": "Procurar sem limite de tempo esgota suas energias."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Escolha apenas duas funções foco",
+    "apoio": "Candidatar para tudo gera apenas cansaço mental."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Feche as outras abas abertas",
+    "apoio": "Menos distrações deixam a sua rotina mais produtiva."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}

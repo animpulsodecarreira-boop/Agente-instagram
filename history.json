@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Mitos sobre o titulo e o Sobre do LinkedIn",
-    "funnel": "topo",
-    "theme": "azul",
-    "variant": 1,
-    "format": "mito_verdade",
-    "hook": "pergunta direta que gera identificação",
-    "cta": "convidar a salvar para consultar na hora de aplicar a dica",
-    "keyword": "AJUDA",
-    "cover": "Voce ja travou na hora de escrever o seu titulo e o resumo no LinkedIn?",
-    "opener": "Escrever sobre si mesmo no LinkedIn costuma gerar aquela duvida sobre soar arrogante ou simples demais. A verdade e que ",
-    "story_format": "checklist",
-    "story_mode": "paralela",
-    "story_title": "Como esta sua relacao com a segunda-feira?",
-    "pillar": "linkedin",
-    "angle": "título e Sobre"
-  },
-  {
     "topic": "Como organizar o topo do perfil para gerar conversas reais com recrutadores",
     "funnel": "meio",
     "theme": "geometrico",
@@ -1541,5 +1524,15 @@
     "angle": "tamanho e formato",
     "reel_formato": "pergunta_recrutador",
     "cover": "A pergunta que todo recrutador faz: quantas páginas tem seu currículo"
+  },
+  {
+    "topic": "Checagens essenciais antes de abrir vagas de emprego",
+    "funnel": "topo",
+    "theme": "claro",
+    "variant": 1,
+    "pillar": "produtividade",
+    "angle": "rotina de busca de emprego",
+    "reel_formato": "antes_de",
+    "cover": "Antes de abrir as vagas, confira 3 coisas"
   }
 ]
