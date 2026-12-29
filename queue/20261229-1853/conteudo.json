@@ -1,0 +1,52 @@
+{
+  "topic": "Como dizer não com educação no ambiente profissional",
+  "funnel": "topo",
+  "theme": "azul",
+  "keyword": "TITULO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Você trava na hora de recusar uma demanda extra no trabalho?",
+      "body": "Dizer não sem parecer inflexível exige técnica e clareza."
+    },
+    {
+      "kind": "versus",
+      "title": "O pedido surge bem na hora de ir embora",
+      "left": "Não posso, tenho compromisso.",
+      "left_label": "O ERRO",
+      "right": "Posso olhar isso logo cedo amanhã para garantir atenção total?",
+      "right_label": "MELHOR"
+    },
+    {
+      "kind": "versus",
+      "title": "O acúmulo de tarefas já passou do limite",
+      "left": "Estou muito ocupado, pede para outro.",
+      "left_label": "O ERRO",
+      "right": "Para abraçar isso agora, qual das entregas atuais deve ficar para depois?",
+      "right_label": "MELHOR"
+    },
+    {
+      "kind": "versus",
+      "title": "Um convite para algo fora do seu escopo",
+      "left": "Isso não é minha função.",
+      "left_label": "O ERRO",
+      "right": "Meu foco atual está nas entregas do projeto X, mas posso indicar quem apoia nisso.",
+      "right_label": "MELHOR"
+    },
+    {
+      "kind": "list",
+      "title": "Resumo para manter a sua rotina organizada",
+      "items": [
+        "Foque na solução e não apenas na recusa",
+        "Ofereça alternativas reais de prazo",
+        "Proteja sua agenda sem criar atritos"
+      ]
+    },
+    {
+      "kind": "cta",
+      "title": "Conhece alguém que aceita tudo e vive sobrecarregado?",
+      "body": "Envie este post para quem está buscando recolocação e precisa impor limites com segurança.",
+      "show_link": false
+    }
+  ]
+}
