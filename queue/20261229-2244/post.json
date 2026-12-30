@@ -1,0 +1,29 @@
+{
+  "id": "20261229-2244",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "geometrico",
+  "variant": 0,
+  "topic": "Sinais de confusao no titulo e Sobre do LinkedIn",
+  "caption": "Um perfil confuso dificulta a leitura de quem contrata. Deixe claro o seu foco profissional. Comente abaixo o que achou.\n\n#transicaoprofissional #recolocacao #carreira #linkedin #posicionamento #curriculo",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "título e Sobre",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "pare",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 1: “unica” não está no dicionário (sugestões: única, unida, unia)",
+    "cena 1: “funcao” não está no dicionário (sugestões: nunca, fundo, função)",
+    "cena 1: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "cena 2: “rapido” não está no dicionário (sugestões: rápido, rapado, rapino)",
+    "cena 2: “Titulos” não está no dicionário (sugestões: títulos, titulo, titulas)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261229-2244/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261229-2244/reel.mp4"
+}

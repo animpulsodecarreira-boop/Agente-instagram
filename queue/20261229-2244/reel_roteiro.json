@@ -1,0 +1,27 @@
+{
+ "formato": "pare",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Pare de misturar cargos diferentes no seu LinkedIn",
+  "destaque": "diferentes",
+  "cenas": [
+   {
+    "rotulo": "FAÇA ASSIM",
+    "texto": "Escolha uma unica funcao principal",
+    "apoio": "Mostre exatamente o que voce faz hoje."
+   },
+   {
+    "rotulo": "POR QUÊ",
+    "texto": "Quem le precisa entender rapido",
+    "apoio": "Titulos confusos afastam quem busca profissionais."
+   },
+   {
+    "rotulo": "HOJE",
+    "texto": "Atualize o topo em cinco minutos",
+    "apoio": "Deixe claro o seu foco atual."
+   }
+  ],
+  "chamada": "Comenta CHECK e eu te mando"
+ }
+}

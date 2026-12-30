@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Título do LinkedIn com mais do que o cargo",
-    "funnel": "topo",
-    "theme": "escuro",
-    "variant": 0,
-    "pillar": "linkedin",
-    "angle": null,
-    "reel_formato": "pare",
-    "cover": "Pare de usar só o cargo no título"
-  },
-  {
     "topic": "Foto, banner e primeira impressão no LinkedIn",
     "funnel": "topo",
     "theme": "claro",
@@ -1534,5 +1524,15 @@
     "story_title": "Lembrete da semana",
     "pillar": "negociacao",
     "angle": "dizer não com educação"
+  },
+  {
+    "topic": "Sinais de confusao no titulo e Sobre do LinkedIn",
+    "funnel": "topo",
+    "theme": "geometrico",
+    "variant": 0,
+    "pillar": "linkedin",
+    "angle": "título e Sobre",
+    "reel_formato": "pare",
+    "cover": "Pare de misturar cargos diferentes no seu LinkedIn"
   }
 ]
