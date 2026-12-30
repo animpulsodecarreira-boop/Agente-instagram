@@ -1,0 +1,39 @@
+{
+  "topic": "Como explicar lacunas no historico do curriculo usando um caso hipotetico",
+  "funnel": "meio",
+  "theme": "claro",
+  "keyword": "CHECK",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Tentar esconder uma pausa na carreira costuma piorar a sua história.",
+      "body": "Imagine um exemplo prático de como transformar essa fase em clareza."
+    },
+    {
+      "kind": "content",
+      "title": "O caso de Julia",
+      "body": "Por exemplo: Julia ficou um ano e meio fora do mercado cuidando da familia e atualizando conhecimentos por conta propria."
+    },
+    {
+      "kind": "content",
+      "title": "O receio comum",
+      "body": "No começo, ela tentou espremer as datas para sumir com o espaço em branco, achando que isso eliminaria qualquer dúvida."
+    },
+    {
+      "kind": "content",
+      "title": "A mudança de rumo",
+      "body": "Quando ajudamos Julia a olhar para os bastidores dessa fase, vimos que o melhor caminho era nomear o período com simplicidade e verdade."
+    },
+    {
+      "kind": "quote",
+      "title": "Uma pausa bem explicada demonstra maturidade e clareza sobre o seu momento profissional.",
+      "body": "O seu currículo ganha força quando assume a própria narrativa sem rodeios."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ver como estruturar o seu histórico com mais clareza?",
+      "body": "Mande uma mensagem na DM com a palavra CHECK para conversarmos sobre o seu caso.",
+      "show_link": false
+    }
+  ]
+}
