@@ -1,22 +1,5 @@
 [
   {
-    "topic": "Foto, banner e primeira impressão no LinkedIn",
-    "funnel": "topo",
-    "theme": "claro",
-    "variant": 1,
-    "format": "mini_aula",
-    "hook": "número concreto + promessa moderada (sem garantir resultado)",
-    "cta": "fazer uma pergunta que a pessoa responde nos comentários (ex.: qual é a sua maior dúvida sobre o tema?)",
-    "keyword": "PERFIL",
-    "cover": "3 segundos para a primeira impressão no LinkedIn",
-    "opener": "Abrir o perfil e dar de cara com aquela foto antiga ou com o fundo azul padrão do LinkedIn é mais comum do que parece. A",
-    "story_format": "pergunta",
-    "story_mode": "paralela",
-    "story_title": "Qual foi a última vez que você atualizou a sua foto ou o banner do LinkedIn?",
-    "pillar": "linkedin",
-    "angle": "foto, banner e primeira impressão"
-  },
-  {
     "topic": "Como lidar com lacunas no histórico ao montar o currículo",
     "funnel": "meio",
     "theme": "azul",
@@ -1534,5 +1517,15 @@
     "angle": "título e Sobre",
     "reel_formato": "pare",
     "cover": "Pare de misturar cargos diferentes no seu LinkedIn"
+  },
+  {
+    "topic": "Erros na foto e no banner do LinkedIn que prejudicam a primeira impressao",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 1,
+    "pillar": "linkedin",
+    "angle": "foto, banner e primeira impressão",
+    "reel_formato": "lista",
+    "cover": "3 erros na primeira impressao do seu perfil"
   }
 ]

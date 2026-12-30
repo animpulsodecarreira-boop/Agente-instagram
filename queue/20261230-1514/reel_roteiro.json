@@ -1,0 +1,27 @@
+{
+ "formato": "lista",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "3 erros na primeira impressao do seu perfil",
+  "destaque": "primeira impressao",
+  "cenas": [
+   {
+    "rotulo": "1",
+    "texto": "Foto escura ou muito antiga",
+    "apoio": "A imagem e o primeiro contato visual de quem busca profissionais."
+   },
+   {
+    "rotulo": "2",
+    "texto": "Banner sem nenhuma informacao util",
+    "apoio": "O fundo do perfil desperdiça espaço que poderia mostrar sua area."
+   },
+   {
+    "rotulo": "3",
+    "texto": "Perfil fechado para novos contatos",
+    "apoio": "Dificulta a aproximação de quem quer falar com voce."
+   }
+  ],
+  "chamada": "Salva para consultar depois"
+ }
+}

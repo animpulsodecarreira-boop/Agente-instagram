@@ -1,0 +1,33 @@
+{
+  "id": "20261230-1514",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "escuro",
+  "variant": 1,
+  "topic": "Erros na foto e no banner do LinkedIn que prejudicam a primeira impressao",
+  "caption": "O topo do seu perfil e o cartao de visitas para quem busca novos profissionais. Pequenos detalhes visuais ajudam a passar mais clareza sobre quem voce e. Deixe sua opiniao nos comentarios.\n\n#transicaoprofissional #recolocacao #linkedin #carreira #mercadodetrabalho #posicionamentoprofissional",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "linkedin",
+  "angle": "foto, banner e primeira impressão",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "lista",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “impressao” não está no dicionário (sugestões: impressão, impresso, impressa)",
+    "cena 1: “contato” não está no dicionário (sugestões: contacto, contrato, contado)",
+    "cena 2: “informacao” não está no dicionário (sugestões: informação, informado, informada)",
+    "cena 2: “util” não está no dicionário (sugestões: útil, til)",
+    "cena 2: “area” não está no dicionário (sugestões: arma, área, areia)",
+    "cena 3: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "legenda: “cartao” não está no dicionário (sugestões: carta, cartão, cartas)",
+    "legenda: “opiniao” não está no dicionário (sugestões: opinião)",
+    "legenda: “comentarios” não está no dicionário (sugestões: comentários, comentarias, comentarmos)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261230-1514/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261230-1514/reel.mp4"
+}
