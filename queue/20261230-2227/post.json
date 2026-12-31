@@ -1,0 +1,31 @@
+{
+  "id": "20261230-2227",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "azul",
+  "variant": 0,
+  "topic": "Como falar em reunioes de trabalho sem parecer inseguro",
+  "caption": "Falar em reuniao exige firmeza na voz e escolha certa de palavras. Deixe o excesso de rodeios de lado e assuma seu espaco. Comente se voce costuma comecar pedindo desculpas.\n\n#reunioes #comunicacao #carreira #trabalho #profissional #postura",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "comunicacao",
+  "angle": "reuniões",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "erro",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "gancho: “reunioes” não está no dicionário (sugestões: reuniões, reunires)",
+    "cena 1: “Comecar” não está no dicionário (sugestões: começar, cometar)",
+    "cena 2: “opiniao” não está no dicionário (sugestões: opinião)",
+    "legenda: “reuniao” não está no dicionário (sugestões: reunião, reunido, reuniam)",
+    "legenda: “espaco” não está no dicionário (sugestões: espaço, especo, escaco)",
+    "legenda: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "legenda: “comecar” não está no dicionário (sugestões: começar, cometar)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261230-2227/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261230-2227/reel.mp4"
+}

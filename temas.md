@@ -63,10 +63,10 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 |---|---|---|
 | mensagens objetivas | 2 | 2026-12-22 |
 | pedir ajuda ou indicação | 2 | 2026-12-24 |
+| reuniões | 2 | 2026-12-30 |
 | falar de conquistas sem exagero | 1 | 2026-12-12 |
 | feedback | 1 | 2026-12-15 |
 | networking sem constrangimento | 1 | 2026-11-30 |
-| reuniões | 1 | 2026-11-27 |
 
 ## Negociação e limites
 
