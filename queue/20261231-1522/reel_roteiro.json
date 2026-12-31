@@ -1,0 +1,24 @@
+{
+ "formato": "antes_depois",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Palavras-chave: veja a diferença",
+  "destaque": "Palavras-chave",
+  "cenas": [
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Gestão de equipes ágeis, OKRs e Scrum",
+    "antes": "Trabalho com gestão de pessoas e metas",
+    "apoio": "Troque termos genéricos por ferramentas e métodos."
+   },
+   {
+    "rotulo": "ANTES / DEPOIS",
+    "texto": "Fluxo de caixa, DRE e conciliação bancária",
+    "antes": "Responsável por rotinas financeiras da empresa",
+    "apoio": "Use termos exatos que aparecem nas vagas."
+   }
+  ],
+  "chamada": "Manda para quem precisa ver"
+ }
+}
