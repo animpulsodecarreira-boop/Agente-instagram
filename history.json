@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Como organizar a rotina diaria de envio de curriculos e busca de emprego",
-    "funnel": "topo",
-    "theme": "claro",
-    "variant": 2,
-    "pillar": "produtividade",
-    "angle": "rotina de busca de emprego",
-    "reel_formato": "pov",
-    "cover": "POV: voce envia curriculos o dia todo sem retorno"
-  },
-  {
     "topic": "Como contar a historia da transicao de carreira na entrevista",
     "funnel": "topo",
     "theme": "azul",
@@ -1527,5 +1517,22 @@
     "angle": "palavras-chave",
     "reel_formato": "antes_depois",
     "cover": "Palavras-chave: veja a diferença"
+  },
+  {
+    "topic": "Sinais de que a descrição de experiências no LinkedIn esconde o valor profissional",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 2,
+    "format": "tres_sinais",
+    "hook": "número concreto + promessa moderada (sem garantir resultado)",
+    "cta": "convidar a seguir o perfil para a próxima dica",
+    "keyword": "AJUDA",
+    "cover": "3 sinais de que o seu histórico no LinkedIn esconde seu valor real",
+    "opener": "Abrir o próprio perfil e encontrar uma lista fria de deveres diários é mais comum do que parece.",
+    "story_format": "pergunta",
+    "story_mode": "paralela",
+    "story_title": "Qual mania antiga de trabalho você abandonou e hoje vive com muito mais paz?",
+    "pillar": "linkedin",
+    "angle": "experiências e conquistas"
   }
 ]

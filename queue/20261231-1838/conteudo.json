@@ -1,0 +1,47 @@
+{
+  "topic": "Sinais de que a descrição de experiências no LinkedIn esconde o valor profissional",
+  "funnel": "topo",
+  "theme": "escuro",
+  "keyword": "AJUDA",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "3 sinais de que o seu histórico no LinkedIn esconde seu valor real",
+      "body": "Quem bate o olho nas suas experiências entende o que você entregou ou só lê uma rotina burocrática?"
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 1: Copiar o descritivo formal do RH",
+      "body": "Escrever apenas 'responsável pelo fechamento mensal e conciliação' mostra apenas o que qualquer pessoa naquela cadeira faria.",
+      "highlight": "Mostre o desafio que você assumiu e como deixou a área melhor."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 2: Tratar projeto grande como tarefa comum",
+      "body": "Implementou um software novo ou refez o fluxo de atendimento? Colocar isso em uma linha perdida faz um trabalho complexo de meses parecer uma terça-feira qualquer.",
+      "highlight": "Dê nome aos projetos e destaque o antes e o depois."
+    },
+    {
+      "kind": "content",
+      "title": "Sinal 3: Esconder o tamanho real do desafio",
+      "body": "Dizer apenas 'liderança de equipe' é vago. Treinar 3 iniciantes exige uma habilidade; conduzir 20 analistas seniores em reestruturação exige outra completamente diferente.",
+      "highlight": "Contexto simples evita que o leitor subestime sua bagagem."
+    },
+    {
+      "kind": "check",
+      "title": "Checagem rápida da sua experiência atual",
+      "items": [
+        "Fica claro o que você construiu e não só o que cumpriu",
+        "Há destaque para projetos com início, meio e entrega",
+        "Quem lê de fora entende o porte da sua responsabilidade"
+      ],
+      "note": "Se faltar algum item, seu perfil está mostrando bem menos do que você realmente entrega."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer ajustar seu posicionamento sem enrolação?",
+      "body": "Siga o perfil para acompanhar as próximas dicas práticas de LinkedIn e carreira.",
+      "show_link": true
+    }
+  ]
+}
