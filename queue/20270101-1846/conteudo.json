@@ -1,0 +1,41 @@
+{
+  "topic": "Abordagem estratégica a recrutadores no LinkedIn",
+  "funnel": "fundo",
+  "theme": "geometrico",
+  "keyword": "QUERO",
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "Pare de mandar seu currículo direto na primeira mensagem",
+      "body": "Veja como duas pessoas abordam o mesmo recrutador e geram reações totalmente opostas."
+    },
+    {
+      "kind": "versus",
+      "title": "O primeiro contato na caixa de entrada",
+      "left": "Texto padrão de quatro parágrafos, PDF anexado e pedido genérico para avaliar o currículo.",
+      "left_label": "JEITO A",
+      "right": "Duas linhas citando a vaga específica aberta, uma pergunta sobre o processo e perfil impecável.",
+      "right_label": "JEITO B"
+    },
+    {
+      "kind": "versus",
+      "title": "A postura diante do processo",
+      "left": "Passa a impressão de desespero e joga todo o trabalho de triagem nas costas de quem lê.",
+      "left_label": "JEITO A",
+      "right": "Facilita a vida do recrutador, demonstra foco claro e gera curiosidade para abrir o perfil.",
+      "right_label": "JEITO B"
+    },
+    {
+      "kind": "content",
+      "title": "A mensagem abre a porta, mas o perfil sustenta",
+      "body": "Quem recruta recebe dezenas de mensagens por dia. O que faz alguém responder não é o anexo, mas a clareza imediata do que você resolve quando visitam sua página.",
+      "highlight": "Seu perfil precisa trabalhar antes da conversa começar."
+    },
+    {
+      "kind": "cta",
+      "title": "Quer destravar suas abordagens no LinkedIn?",
+      "body": "Mande uma mensagem direta com a palavra QUERO para receber um diagnóstico gratuito do seu perfil e saber exatamente onde ajustar seu posicionamento.",
+      "show_link": true
+    }
+  ]
+}
