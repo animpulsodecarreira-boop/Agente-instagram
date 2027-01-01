@@ -1,0 +1,27 @@
+{
+ "formato": "mito",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "Disseram que sua experiência antiga não serve para a nova área. Será?",
+  "destaque": "experiência",
+  "cenas": [
+   {
+    "rotulo": "MITO",
+    "texto": "Experiência passada não conta na nova área",
+    "apoio": ""
+   },
+   {
+    "rotulo": "VERDADE",
+    "texto": "Competências de gestão servem em qualquer setor",
+    "apoio": "Organizar rotinas e resolver conflitos vale em qualquer lugar."
+   },
+   {
+    "rotulo": "NA PRÁTICA",
+    "texto": "Mostre o que você já sabe fazer bem",
+    "apoio": ""
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}

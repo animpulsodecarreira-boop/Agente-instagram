@@ -39,10 +39,10 @@ Quantas vezes cada ângulo de cada pilar já saiu. O robô sempre escolhe o meno
 
 | Ângulo | Vezes | Última vez |
 |---|---|---|
+| habilidades transferíveis | 3 | 2027-01-01 |
 | reorganizar a rotina de busca | 3 | 2026-12-24 |
 | reposicionar a experiência anterior | 3 | 2026-12-21 |
 | como contar a história da transição | 2 | 2026-12-10 |
-| habilidades transferíveis | 2 | 2026-12-03 |
 | lidar com a ansiedade da busca | 2 | 2026-12-18 |
 | o que fazer nas primeiras semanas | 2 | 2026-12-08 |
 

@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Como transformar o histórico de experiências em conquistas reais no LinkedIn",
-    "funnel": "topo",
-    "theme": "geometrico",
-    "variant": 1,
-    "pillar": "linkedin",
-    "angle": "experiências e conquistas",
-    "reel_formato": "antes_de",
-    "cover": "Antes de atualizar o LinkedIn, confira 3 coisas"
-  },
-  {
     "topic": "Uso estratégico de palavras-chave no LinkedIn e a oferta do diagnóstico gratuito",
     "funnel": "fundo",
     "theme": "escuro",
@@ -1534,5 +1524,15 @@
     "angle": "perguntas para fazer ao recrutador",
     "reel_formato": "resposta_rapida",
     "cover": "O que perguntar ao recrutador no fim da entrevista?"
+  },
+  {
+    "topic": "Habilidades transferíveis na transição de carreira",
+    "funnel": "topo",
+    "theme": "azul",
+    "variant": 1,
+    "pillar": "transicao",
+    "angle": "habilidades transferíveis",
+    "reel_formato": "mito",
+    "cover": "Disseram que sua experiência antiga não serve para a nova área. Será?"
   }
 ]
