@@ -1,0 +1,30 @@
+{
+  "id": "20261231-2244",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "claro",
+  "variant": 0,
+  "topic": "Perguntas para fazer ao recrutador no fim da entrevista",
+  "caption": "Saber o que perguntar no fim da conversa muda a sua postura na entrevista. Deixe nos comentarios qual pergunta voce sempre faz.\n\n#transicaodecarreira #recolocacaoprofissional #entrevista #mercadodetrabalho #carreira",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "entrevista",
+  "angle": "perguntas para fazer ao recrutador",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "resposta_rapida",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 1: “voce” não está no dicionário (sugestões: você, doce, vice)",
+    "cena 2: “Voce” não está no dicionário (sugestões: você, doce, vice)",
+    "cena 3: “sao” não está no dicionário (sugestões: ao, são, sai)",
+    "cena 3: “proximas” não está no dicionário (sugestões: próximas, aproximas, proximal)",
+    "cena 3: tom (jargão): “alinhar expectativas”",
+    "legenda: “comentarios” não está no dicionário (sugestões: comentários, comentarias, comentarmos)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261231-2244/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20261231-2244/reel.mp4"
+}
