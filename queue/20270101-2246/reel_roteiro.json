@@ -1,0 +1,30 @@
+{
+ "formato": "pov",
+ "origem": "gemini",
+ "estilo": "palco",
+ "roteiro": {
+  "gancho": "POV: você trava na pergunta fale sobre você",
+  "destaque": "trava",
+  "cenas": [
+   {
+    "rotulo": "A VIRADA",
+    "texto": "Recrutador nao quer ouvir sua vida inteira",
+    "antes": "",
+    "apoio": "O foco e a sua trajetoria profissional recente."
+   },
+   {
+    "rotulo": "FAÇA ISSO",
+    "texto": "Resuma atual cargo, grandes entregas e objetivo",
+    "antes": "",
+    "apoio": "Use dois minutos no maximo para essa parte."
+   },
+   {
+    "rotulo": "DEPOIS",
+    "texto": "A conversa flui direto para o seu trabalho",
+    "antes": "",
+    "apoio": "Mostra objetividade e clareza na apresentacao."
+   }
+  ],
+  "chamada": "Segue para mais dicas de carreira"
+ }
+}

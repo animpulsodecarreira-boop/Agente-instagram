@@ -1,0 +1,30 @@
+{
+  "id": "20270101-2246",
+  "status": "reel_only",
+  "saida": "reel_direto",
+  "funnel": "topo",
+  "theme": "escuro",
+  "variant": 0,
+  "topic": "Como responder à pergunta fale sobre você na entrevista",
+  "caption": "A pergunta fale sobre você parece simples mas costuma gerar duvidas. Resumir a carreira com foco no objetivo ajuda a iniciar a conversa com mais segurança. Deixe nos comentarios qual parte dessa resposta e mais dificil para você.\n\n#transicaodecarreira #entrevista #recolocacao #mercadodetrabalho #carreira",
+  "slides": 0,
+  "stories": 0,
+  "pillar": "entrevista",
+  "angle": "'fale sobre você'",
+  "reel_status": "pending",
+  "reel_modo": "direto",
+  "reel_formato": "pov",
+  "reel_origem": "gemini",
+  "reel_estilo": "palco",
+  "reel_narracao": "voz Orus (gemini-3.8-flash-tts)",
+  "revisao": [
+    "cena 1: “nao” não está no dicionário (sugestões: não, no, na)",
+    "cena 1: “trajetoria” não está no dicionário (sugestões: trajetória)",
+    "cena 2: “maximo” não está no dicionário (sugestões: máximo)",
+    "cena 3: “apresentacao” não está no dicionário (sugestões: apresentação, apresentado, apresentada)",
+    "legenda: “comentarios” não está no dicionário (sugestões: comentários, comentarmos, comentarias)",
+    "legenda: “dificil” não está no dicionário (sugestões: difícil)"
+  ],
+  "reel_capa_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20270101-2246/reel_capa.png",
+  "reel_url": "https://agente-instagram-aprovacao.animpulsodecarreira.workers.dev/m/posts/20270101-2246/reel.mp4"
+}

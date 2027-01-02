@@ -1,15 +1,5 @@
 [
   {
-    "topic": "Como pedir ajuda ou indicação profissional sem parecer inconveniente",
-    "funnel": "topo",
-    "theme": "claro",
-    "variant": 0,
-    "pillar": "comunicacao",
-    "angle": "pedir ajuda ou indicação",
-    "reel_formato": "pare",
-    "cover": "Pare de pedir indicação sem contexto"
-  },
-  {
     "topic": "Tamanho ideal do resumo profissional no currículo",
     "funnel": "topo",
     "theme": "azul",
@@ -1534,5 +1524,15 @@
     "story_title": "Recrutador não tem tempo para decifrar mensagens longas",
     "pillar": "linkedin",
     "angle": "mensagens a recrutadores"
+  },
+  {
+    "topic": "Como responder à pergunta fale sobre você na entrevista",
+    "funnel": "topo",
+    "theme": "escuro",
+    "variant": 0,
+    "pillar": "entrevista",
+    "angle": "'fale sobre você'",
+    "reel_formato": "pov",
+    "cover": "POV: você trava na pergunta fale sobre você"
   }
 ]
